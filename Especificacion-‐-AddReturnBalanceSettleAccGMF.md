@@ -281,7 +281,7 @@ graph LR
       <NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/">
          <v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
             <ifx:Status>
-               <ifx:StatusCode>?</ifx:StatusCode>
+               <ifx:StatusCode>0</ifx:StatusCode>
                <ifx:Severity>Info</ifx:Severity>
                <ifx:StatusDesc>Transaccion Exitosa</ifx:StatusDesc>
                <ifx:AdditionalStatus>
@@ -346,7 +346,7 @@ graph LR
       <NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/">
          <v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
             <ifx:Status>
-               <ifx:StatusCode>?</ifx:StatusCode>
+               <ifx:StatusCode>100</ifx:StatusCode>
                <ifx:Severity>Error</ifx:Severity>
                <ifx:StatusDesc>No es posible procesar la transacción. Comuníquese con la Entidad.</ifx:StatusDesc>
                <ifx:AdditionalStatus>
