@@ -273,9 +273,7 @@ graph LR
 |---|---|---|---|---|
 | soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFResponse/v1:RtnBcSettleAccGMFRs/ifx:ProductId/ifx:CommisionValue | String|  | X | Valor de Comision  |
 
-
-
-### Ejemplo Mensaje de Respuesta Error de Negocio
+### Ejemplo Mensaje de Respuesta Exitosa
 
 ```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
@@ -283,15 +281,15 @@ graph LR
       <NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/">
          <v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
             <ifx:Status>
-               <ifx:StatusCode>100</ifx:StatusCode>
-               <ifx:Severity>Error</ifx:Severity>
-               <ifx:StatusDesc>No es posible procesar la transacción. Comuníquese con la Entidad.</ifx:StatusDesc>
+               <ifx:StatusCode>0</ifx:StatusCode>
+               <ifx:Severity>Info</ifx:Severity>
+               <ifx:StatusDesc>Transaccion Exitosa</ifx:StatusDesc>
                <ifx:AdditionalStatus>
-                  <ifx:StatusCode>18</ifx:StatusCode>
-                  <ifx:StatusDesc>DE-TUD-018::La fecha de inicio de producto es posterior a la fecha de alta</ifx:StatusDesc>
+                  <ifx:StatusCode>03</ifx:StatusCode>
+                  <ifx:StatusDesc>GW-SAV-03::La transacción ha finalizado correctamente</ifx:StatusDesc>
                </ifx:AdditionalStatus>
             </ifx:Status>
-            <ifx:RqUID>1743004514758</ifx:RqUID>
+            <ifx:RqUID>1743196487005</ifx:RqUID>
             <ifx:MsgRqHdr>
                <ifx:ClientApp>
                   <ifx:Org>BPOP</ifx:Org>
@@ -302,7 +300,7 @@ graph LR
                <ifx:BankInfo>
                   <ifx:BankId>0002</ifx:BankId>
                   <ifx:Name>BPOP</ifx:Name>
-                  <ifx:BranchId>089</ifx:BranchId>
+                  <ifx:BranchId>025</ifx:BranchId>
                </ifx:BankInfo>
                <v2:ClientDt>2024-03-08T10:00:00</v2:ClientDt>
                <v2:IPAddr>1</v2:IPAddr>
@@ -314,7 +312,7 @@ graph LR
                </ifx:UserId>
                <v2:Reverse>false</v2:Reverse>
                <v2:Language>ES</v2:Language>
-               <v2:NextDay>2025-03-26T10:55:15.675747-05:00</v2:NextDay>
+               <v2:NextDay>2025-03-28T16:14:47.483479-05:00</v2:NextDay>
             </ifx:MsgRqHdr>
             <ifx:MsgRsHdr>
                <ifx:TxCostAmt>
@@ -323,7 +321,7 @@ graph LR
                      <ifx:CurCode>COP</ifx:CurCode>
                   </ifx:CurAmt>
                </ifx:TxCostAmt>
-               <ifx:EffDt>2025-03-26T10:55:15.675747-05:00</ifx:EffDt>
+               <ifx:EffDt>2025-03-28T16:14:47.483479-05:00</ifx:EffDt>
                <ifx:RemainRec>false</ifx:RemainRec>
             </ifx:MsgRsHdr>
             <ifx:CustId>
@@ -332,13 +330,15 @@ graph LR
                   <ifx:IdentSerialNum>79641609</ifx:IdentSerialNum>
                </ifx:GovIssueIdent>
             </ifx:CustId>
+            <ifx:ProductId>
+               <ifx:CommisionValue>0</ifx:CommisionValue>
+            </ifx:ProductId>
          </v1:RtnBcSettleAccGMFRs>
       </NS1:addRtnBcSettleAccGMFResponse>
    </soapenv:Body>
 </soapenv:Envelope>
-
-
 ```
+
 ### Códigos IFX de respuesta y error
 | Código  | Severidad | Descripción  | 
 |:-------------:|:-------------:|-------------|
