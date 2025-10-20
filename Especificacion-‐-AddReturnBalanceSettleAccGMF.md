@@ -406,7 +406,7 @@ graph LR
 ### Códigos IFX de respuesta y error
 | Código  | Severidad | Descripción  | 
 |:-------------:|:-------------:|-------------|
-| 100      | error     | No es posible procesar la transacción. Comuniquese con la entidad |
+| 0     | info     | Transacción Exitosa |
 | 2323      | error     | Error al validar numero de cuenta. |
 
 ### Códigos HTTP de respuesta
