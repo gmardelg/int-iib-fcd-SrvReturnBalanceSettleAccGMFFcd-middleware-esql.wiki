@@ -273,71 +273,7 @@ graph LR
 |---|---|---|---|---|
 | soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFResponse/v1:RtnBcSettleAccGMFRs/ifx:ProductId/ifx:CommisionValue | String|  | X | Valor de Comision  |
 
-### Ejemplo Mensaje de Respuesta Exitosa
 
-```xml
-<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
-   <soapenv:Body>
-      <NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/">
-         <v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
-            <ifx:Status>
-               <ifx:StatusCode>0</ifx:StatusCode>
-               <ifx:Severity>Info</ifx:Severity>
-               <ifx:StatusDesc>Transaccion Exitosa</ifx:StatusDesc>
-               <ifx:AdditionalStatus>
-                  <ifx:StatusCode>03</ifx:StatusCode>
-                  <ifx:StatusDesc>GW-SAV-03::La transacción ha finalizado correctamente</ifx:StatusDesc>
-               </ifx:AdditionalStatus>
-            </ifx:Status>
-            <ifx:RqUID>1743196487005</ifx:RqUID>
-            <ifx:MsgRqHdr>
-               <ifx:ClientApp>
-                  <ifx:Org>BPOP</ifx:Org>
-                  <ifx:Name>CANALES</ifx:Name>
-                  <ifx:Version>1</ifx:Version>
-               </ifx:ClientApp>
-               <v2:Channel>CANALES</v2:Channel>
-               <ifx:BankInfo>
-                  <ifx:BankId>0002</ifx:BankId>
-                  <ifx:Name>BPOP</ifx:Name>
-                  <ifx:BranchId>025</ifx:BranchId>
-               </ifx:BankInfo>
-               <v2:ClientDt>2024-03-08T10:00:00</v2:ClientDt>
-               <v2:IPAddr>1</v2:IPAddr>
-               <ifx:UserId>
-                  <ifx:GovIssueIdent>
-                     <ifx:GovIssueIdentType>CC</ifx:GovIssueIdentType>
-                     <ifx:IdentSerialNum>79641609B</ifx:IdentSerialNum>
-                  </ifx:GovIssueIdent>
-               </ifx:UserId>
-               <v2:Reverse>false</v2:Reverse>
-               <v2:Language>ES</v2:Language>
-               <v2:NextDay>2025-03-28T16:14:47.483479-05:00</v2:NextDay>
-            </ifx:MsgRqHdr>
-            <ifx:MsgRsHdr>
-               <ifx:TxCostAmt>
-                  <ifx:CurAmt>
-                     <ifx:Amt>0</ifx:Amt>
-                     <ifx:CurCode>COP</ifx:CurCode>
-                  </ifx:CurAmt>
-               </ifx:TxCostAmt>
-               <ifx:EffDt>2025-03-28T16:14:47.483479-05:00</ifx:EffDt>
-               <ifx:RemainRec>false</ifx:RemainRec>
-            </ifx:MsgRsHdr>
-            <ifx:CustId>
-               <ifx:GovIssueIdent>
-                  <ifx:GovIssueIdentType>1</ifx:GovIssueIdentType>
-                  <ifx:IdentSerialNum>79641609</ifx:IdentSerialNum>
-               </ifx:GovIssueIdent>
-            </ifx:CustId>
-            <ifx:ProductId>
-               <ifx:CommisionValue>0</ifx:CommisionValue>
-            </ifx:ProductId>
-         </v1:RtnBcSettleAccGMFRs>
-      </NS1:addRtnBcSettleAccGMFResponse>
-   </soapenv:Body>
-</soapenv:Envelope>
-```
 
 ### Ejemplo Mensaje de Respuesta Error de Negocio
 
