@@ -267,6 +267,11 @@ graph LR
 | soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFResponse/v1:RtnBcSettleAccGMFRs/ifx:MsgRqHdr/ifx:Language | String | X |  | Es un eco del campo **Language** del mensaje de solicitud. |
 | soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFResponse/v1:RtnBcSettleAccGMFRs/ifx:MsgRqHdr/ifx:NextDay | String | X |  | Es un eco del campo **NextDay** del mensaje de solicitud. |
 
+### Descripción Mensaje De Salida  Body
+
+|  Xpath Campo | Tipo (Longitud)  | Obligatorio  |  Opcional | Descripción  |
+|---|---|---|---|---|
+| soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFResponse/v1:RtnBcSettleAccGMFRs/ifx:ProductId/ifx:CommisionValue | String|  | X | Valor de Comision  |
 
 ### Ejemplo Mensaje de Respuesta Exitosa
 
