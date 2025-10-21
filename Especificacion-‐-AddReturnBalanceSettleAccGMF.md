@@ -110,7 +110,7 @@ graph LR
     Orc[SrvReturnBalanceSettleAccGMFOrch]
     ATM[SrvReturnBalanceSettleAccGMF]
     ATM2[SrvReturnBalanceSettleAccGMFAST]
-    ATM3[SrvReturnBalanceSettleAccGMFRev]
+    ATM3[SrvReturnBalanceSettleAccGMFRevr2]
     Adp[AdaptadorJMS FC]
     FC[Flexcube]
     AST[AST]
@@ -146,6 +146,7 @@ graph LR
 |---|---|---|
 | Fachada | SrvReturnBalanceSettleAccGMFFcd | Aplicación para exponer la funcionalidad  |
 | Atómico (específico) | SrvReturnBalanceSettleAccGMF | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  |
+| Atómico (específico) | SrvReturnBalanceSettleAccGMFRevr2 | Reverso devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  |
 | Atómico (específico) | SrvReturnBalanceSettleAccGMFAST | Actualizacion de devolución de Saldo GMF |
 | Atómico (Orquestador) | SrvReturnBalanceSettleAccGMFOrch | Aplicación para orquestar la funcionalidad  |
 | Atómico (Adaptador) | AdapterJMSFC_CORE |  Adaptador de conexión JMS de Flexcube |
