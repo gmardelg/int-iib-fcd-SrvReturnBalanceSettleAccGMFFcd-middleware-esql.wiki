@@ -140,6 +140,8 @@ graph LR
 
 ```
 
+### Descripcion del Diagrama de interaccion de Componentes
+
 
 
 ## Especificación Detallada del Servicio
