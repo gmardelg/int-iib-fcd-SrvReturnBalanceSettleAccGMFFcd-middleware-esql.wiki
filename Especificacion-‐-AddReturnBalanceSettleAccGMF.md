@@ -100,7 +100,7 @@ sequenceDiagram
 ```
 
 ### Diagrama de Componentes
-| id  | estado | componente | 
+| Tipo  | Nombre | Descripcion | Id | Estado |
 |---|---|---|
 | Fachada | SrvReturnBalanceSettleAccGMFFcd | Aplicación para exponer la funcionalidad  |
 | Atómico (específico) | SrvReturnBalanceSettleAccGMF | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  |
