@@ -110,7 +110,7 @@ graph LR
     Orc[SrvReturnBalanceSettleAccGMFOrch]
     ATM[SrvReturnBalanceSettleAccGMF]
     ATM2[SrvReturnBalanceSettleAccGMFAST]
-    ATM3[SrvReturnBalanceSettleAccGMFRevr2]
+    ATM3[SrvReturnBalanceSettleAccGMFRev]
     Adp[AdaptadorJMS FC]
     FC[Flexcube]
     AST[AST]
@@ -146,7 +146,7 @@ graph LR
 |---|---|---|
 | Fachada | SrvReturnBalanceSettleAccGMFFcd | Aplicación para exponer la funcionalidad  |
 | Atómico (específico) | SrvReturnBalanceSettleAccGMF | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  |
-| Atómico (específico) | SrvReturnBalanceSettleAccGMFRevr2 | Reverso devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  |
+| Atómico (específico) | SrvReturnBalanceSettleAccGMFRev | Reverso devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  |
 | Atómico (específico) | SrvReturnBalanceSettleAccGMFAST | Actualizacion de devolución de Saldo GMF |
 | Atómico (Orquestador) | SrvReturnBalanceSettleAccGMFOrch | Aplicación para orquestar la funcionalidad  |
 | Atómico (Adaptador) | AdapterJMSFC_CORE |  Adaptador de conexión JMS de Flexcube |
@@ -179,8 +179,7 @@ graph LR
 
 |  Xpath Campo | Tipo (Longitud)  | Obligatorio  |  Opcional | Descripción  |
 |---|---|---|---|---|
-| soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:ProductId/ifx:Concept | String | X | Tipo Concepto, Se Usara solo dos valores estandar: SE: Saldo Efectivo, DD:Debito DIAN  | 
- |
+| soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:ProductId/ifx:Concept | String | X |  |  Tipo Concepto, Se Usara solo dos valores estandar: SE: Saldo Efectivo, DD:Debito DIAN|
 | soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:ProductId/ifx:AccountNumber | String | X |   | Número de Cuenta |
 | soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:ProductId/ifx:Amt | Decimal | X |   | Monto de la transacción |
 | soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:ProductId/ifx:BranchId | String | X |   | Oficina de la cuenta principal de la transacción |
