@@ -144,12 +144,11 @@ graph LR
 
 | Tipo  | Nombre | Descripcion |
 |---|---|---|
-| Fachada |  | Aplicación para exponer la funcionalidad  |
+| Fachada | SrvReturnBalanceSettleAccGMFFcd | Aplicación para exponer la funcionalidad  |
 | Atómico (específico) | SrvReturnBalanceSettleAccGMF | Devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  |
-| Atómico (específico) | SrvReturnBalanceSettleAccGMFRev | Reverso devolución de Saldo GMF a clientes con cuentas saldadas o por saldar  |
 | Atómico (específico) | SrvReturnBalanceSettleAccGMFAST | Actualizacion de devolución de Saldo GMF |
-| Atómico (Orquestador) |  | Aplicación para orquestar la funcionalidad  |
-| Atómico (Adaptador) | AdapterJMSFC_CORE |  |
+| Atómico (Orquestador) | SrvReturnBalanceSettleAccGMFOrch | Aplicación para orquestar la funcionalidad  |
+| Atómico (Adaptador) | AdapterJMSFC_CORE |  Adaptador de conexión JMS de Flexcube |
 
 ## Especificación Detallada del Servicio
 
