@@ -36,7 +36,8 @@
 | Tiene más de un componente simple | Si |
 
 ## Descripción del Servicio
-👀🥸#$%&/%$#"$%&/&%$
+
+Permite hacer la devolución de Saldo GMF a clientes con cuentas saldadas o por saldar desde el canal SOFIA a través de la convivencia de los diferentes aplicativos (FC y AST) que intervienen en estos procesos.
 
 ### Diagrama de Arquitectura
 
