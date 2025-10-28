@@ -412,5 +412,4 @@ graph LR
 
 | Código  | Descripción  | 
 |:-------------:|-------------|
-| 200     | Transacción Exitosa |
 
