@@ -408,3 +408,9 @@ graph LR
 | 100      | error     | No es posible procesar la transacción. Comuniquese con la entidad |
 | 2323      | error     | Error al validar numero de cuenta. |
 
+### Códigos HTTP de respuesta
+
+| Código  | Descripción  | 
+|:-------------:|-------------|
+| 500 	  | Error interno en el servidor |
+
