@@ -412,5 +412,5 @@ graph LR
 
 | Código  | Descripción  | 
 |:-------------:|-------------|
-| 500 	  | Error interno en el servidor |
+| 200     | Transacción Exitosa |
 
