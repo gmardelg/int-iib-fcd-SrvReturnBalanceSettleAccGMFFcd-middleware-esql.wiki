@@ -41,7 +41,41 @@ Permite hacer la devolución de Saldo GMF a clientes con cuentas saldadas o por 
 
 ### Diagrama de Arquitectura
 
-![Diagrama de Arquitectura.](./Recursos/DiagramaArq.png)
+```mermaid
+graph LR
+    SOFIA[SOFIA]
+    WDP1[WebSphere<br/>DataPower]
+    IIB[IIB ESB]
+    WSRR[WSRR]
+    BDBUS[(BD BUS)]
+    FlexCube[FlexCube]
+    WDP2[WebSphere<br/>DataPower]
+    AST[AST]
+
+    SOFIA -->|https| WDP1
+    WDP1 -->|https| IIB
+    IIB -->|JMS| FlexCube
+    IIB -->|HTTPS| WSRR
+    IIB -->|ODBC| BDBUS
+    IIB -->|https| WDP2
+    WDP2 -->|https| AST
+
+    subgraph ESB[" "]
+        IIB
+        WSRR
+        BDBUS
+    end
+
+    style ESB fill:#d4f1d4,stroke:#2d882d,stroke-width:3px,stroke-dasharray: 5 5
+    style IIB fill:#2d882d,stroke:#1a5c1a,color:#fff
+    style SOFIA fill:#2c5282,stroke:#1a365d,color:#fff
+    style WSRR fill:#3b82f6,stroke:#1e40af,color:#fff
+    style BDBUS fill:#38bdf8,stroke:#0284c7,color:#fff
+    style FlexCube fill:#cbd5e1,stroke:#64748b
+    style AST fill:#2c5282,stroke:#1a365d,color:#fff
+    style WDP1 fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
+    style WDP2 fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
+```
 
 ### Diagrama de Secuencia
 
