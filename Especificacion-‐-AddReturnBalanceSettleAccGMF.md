@@ -447,5 +447,5 @@ graph LR
 | Código  | Descripción  | 
 |:-------------:|-------------|
 | 200     | Transacción Exitosa |
-| 500 	  | Error interno en el servidor |
+| 501 	  | no implementado |
 
