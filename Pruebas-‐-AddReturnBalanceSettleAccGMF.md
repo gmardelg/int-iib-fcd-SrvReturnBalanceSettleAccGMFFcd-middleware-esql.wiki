@@ -862,7 +862,40 @@
 
 ## CP05 - ERROR CONEXION
 
-
+Objetivo:
+ 
+	Asegurar que en los documentos ubicados en la raíz del repositorio de la wiki que comiencen con la palabra "Pruebas" y tengan extensión ".md" exista la sección "## CP05 - ERROR CONEXION" y que en su tabla, el campo "Mensaje de Respuesta" contenga tramas de respuesta coherentes con un caso de error de conexión, utilizando para la validación el valor del campo "StatusDesc" tanto en XML (<ifx:StatusDesc></ifx:StatusDesc>) como en formato JSON ("StatusDesc":"...").
+ 
+Documento objetivo:
+ 
+	- Cada uno de los documentos de "Pruebas*.md" ubicados en la raíz del repositorio de la wiki.[3]
+ 
+Sección específica dentro del documento "Pruebas":
+ 
+	- Sección "## CP05 - ERROR CONEXION".
+ 
+Validaciones a realizar:
+ 
+	1. En los documentos "Pruebas" debe existir la sección "## CP05 - ERROR CONEXION" que haga referencia a un caso de error de conexión.
+	
+		1.1 En la sección "## CP05 - ERROR CONEXION" debe existir una tabla que contenga la fecha en la que se ejecutó la prueba, la url de la prueba, el mensaje inyectado por SoapUI, mensaje de respuesta, la traza del servicio, el estado de la prueba y las observaciones.
+	
+		1.2 En el mensaje de respuesta, en el campo "Mensaje de Respuesta", se debe extraer y validar el campo "StatusDesc" de acuerdo con las siguientes reglas:
+			- Si la trama de respuesta está en formato XML, se debe extraer el valor de la etiqueta <ifx:StatusDesc></ifx:StatusDesc>.
+			- Si la trama de respuesta está en formato JSON, se debe extraer el valor de "StatusDesc": "..." (puede estar dentro de objetos anidados).
+			- El valor extraído debe ser coherente con el título de la sección ("ERROR CONEXION") y evidenciar explícitamente un error de conexión; esto significa que la descripción debe indicar claramente un problema de comunicación o conexión (por ejemplo: "Error de conexión", "No se pudo establecer conexión", "Host no disponible", "Fallo de comunicación con el servidor", u otros equivalentes).
+ 
+Rechazar validación:
+ 
+	- Si no existe la sección "## CP05 - ERROR CONEXION" en el documento "Pruebas".
+	- Si no existe una tabla con los valores de la fecha en la que se ejecutó la prueba, la url de la prueba, el mensaje inyectado por SoapUI, mensaje de respuesta, la traza del servicio, el estado de la prueba y las observaciones en la sección "## CP05 - ERROR CONEXION".
+	- Si en el mensaje de respuesta, en el campo "StatusDesc" (en XML o JSON) de la tabla de la sección "## CP05 - ERROR CONEXION" hay una descripción que sea incoherente, no hay descripción o no evidencia un error de conexión.
+ 
+Aprobar validación:
+ 
+	- Si existe la sección "## CP05 - ERROR CONEXION" en el documento "Pruebas" y hace referencia a un caso de error de conexión.
+	- Si existe una tabla con los valores de la fecha en la que se ejecutó la prueba, la url de la prueba, el mensaje inyectado por SoapUI, mensaje de respuesta, la traza del servicio, el estado de la prueba y las observaciones en la sección "## CP05 - ERROR CONEXION".
+	- Si en el mensaje de respuesta, en el campo "StatusDesc" (tanto en XML como en JSON) de la tabla de la sección "## CP05 - ERROR CONEXION" hay una descripción que sea coherente y evidencia un error de conexión.
 
 ## CP06 - ERROR APLICACION
 
