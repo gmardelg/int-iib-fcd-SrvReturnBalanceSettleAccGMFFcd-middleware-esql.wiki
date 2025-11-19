@@ -862,40 +862,146 @@
 
 ## CP05 - ERROR CONEXION
 
-Objetivo:
- 
-	Asegurar que en los documentos ubicados en la raíz del repositorio de la wiki que comiencen con la palabra "Pruebas" y tengan extensión ".md" exista la sección "## CP05 - ERROR CONEXION" y que en su tabla, el campo "Mensaje de Respuesta" contenga tramas de respuesta coherentes con un caso de error de conexión, utilizando para la validación el valor del campo "StatusDesc" tanto en XML (<ifx:StatusDesc></ifx:StatusDesc>) como en formato JSON ("StatusDesc":"...").
- 
-Documento objetivo:
- 
-	- Cada uno de los documentos de "Pruebas*.md" ubicados en la raíz del repositorio de la wiki.[3]
- 
-Sección específica dentro del documento "Pruebas":
- 
-	- Sección "## CP05 - ERROR CONEXION".
- 
-Validaciones a realizar:
- 
-	1. En los documentos "Pruebas" debe existir la sección "## CP05 - ERROR CONEXION" que haga referencia a un caso de error de conexión.
-	
-		1.1 En la sección "## CP05 - ERROR CONEXION" debe existir una tabla que contenga la fecha en la que se ejecutó la prueba, la url de la prueba, el mensaje inyectado por SoapUI, mensaje de respuesta, la traza del servicio, el estado de la prueba y las observaciones.
-	
-		1.2 En el mensaje de respuesta, en el campo "Mensaje de Respuesta", se debe extraer y validar el campo "StatusDesc" de acuerdo con las siguientes reglas:
-			- Si la trama de respuesta está en formato XML, se debe extraer el valor de la etiqueta <ifx:StatusDesc></ifx:StatusDesc>.
-			- Si la trama de respuesta está en formato JSON, se debe extraer el valor de "StatusDesc": "..." (puede estar dentro de objetos anidados).
-			- El valor extraído debe ser coherente con el título de la sección ("ERROR CONEXION") y evidenciar explícitamente un error de conexión; esto significa que la descripción debe indicar claramente un problema de comunicación o conexión (por ejemplo: "Error de conexión", "No se pudo establecer conexión", "Host no disponible", "Fallo de comunicación con el servidor", u otros equivalentes).
- 
-Rechazar validación:
- 
-	- Si no existe la sección "## CP05 - ERROR CONEXION" en el documento "Pruebas".
-	- Si no existe una tabla con los valores de la fecha en la que se ejecutó la prueba, la url de la prueba, el mensaje inyectado por SoapUI, mensaje de respuesta, la traza del servicio, el estado de la prueba y las observaciones en la sección "## CP05 - ERROR CONEXION".
-	- Si en el mensaje de respuesta, en el campo "StatusDesc" (en XML o JSON) de la tabla de la sección "## CP05 - ERROR CONEXION" hay una descripción que sea incoherente, no hay descripción o no evidencia un error de conexión.
- 
-Aprobar validación:
- 
-	- Si existe la sección "## CP05 - ERROR CONEXION" en el documento "Pruebas" y hace referencia a un caso de error de conexión.
-	- Si existe una tabla con los valores de la fecha en la que se ejecutó la prueba, la url de la prueba, el mensaje inyectado por SoapUI, mensaje de respuesta, la traza del servicio, el estado de la prueba y las observaciones en la sección "## CP05 - ERROR CONEXION".
-	- Si en el mensaje de respuesta, en el campo "StatusDesc" (tanto en XML como en JSON) de la tabla de la sección "## CP05 - ERROR CONEXION" hay una descripción que sea coherente y evidencia un error de conexión.
+<table border="1" cellspacing="0" cellpadding="5">
+  <thead>
+    <tr>
+      <th rowspan="2">ID<br>CasoPrueba</th>
+      <th colspan="3">Caso de Prueba – Error de Conexion</th>
+      <th colspan="2">Fecha de Ejecución : 02/04/2025</th>
+    </tr>
+    <tr>
+      <td colspan="3">
+        URL de prueba:
+        <a href="#">https://10.200.157.5:9023/accounts/SSL/ReturnBalanceSettleAccGMF</a>
+      </td>
+      <th>ESTADO PRUEBA</th>
+      <th>OBSERVACIONES</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="2">1</td>
+      <td rowspan="2">
+      <details>
+        Mensaje inyectado por SoapUI:<br/>
+        <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+&lt;XMLNSC&gt;
+	&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
+		&lt;NS1:RtnBcSettleAccGMFRq&gt;
+			&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;1743630430592&lt;/ifx:RqUID&gt;
+			&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
+				&lt;ifx:ClientApp&gt;
+					&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
+					&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
+					&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
+				&lt;/ifx:ClientApp&gt;
+				&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;
+				&lt;ifx:BankInfo&gt;
+					&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
+					&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
+					&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
+				&lt;/ifx:BankInfo&gt;
+				&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
+				&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;
+				&lt;ifx:UserId&gt;
+					&lt;ifx:GovIssueIdent&gt;
+						&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
+						&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
+					&lt;/ifx:GovIssueIdent&gt;
+				&lt;/ifx:UserId&gt;
+				&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;
+				&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;
+				&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
+			&lt;/ifx:MsgRqHdr&gt;
+			&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
+				&lt;ifx:GovIssueIdent&gt;
+					&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
+					&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
+				&lt;/ifx:GovIssueIdent&gt;
+			&lt;/ifx:CustId&gt;
+			&lt;NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;
+				&lt;NS2:Concept&gt;SE&lt;/NS2:Concept&gt;
+				&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;
+				&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;
+			&lt;/NS2:ProductId&gt;
+		&lt;/NS1:RtnBcSettleAccGMFRq&gt;
+	&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;
+&lt;/XMLNSC&gt;
+        </pre>
+        </details>
+      </td>
+      <td>Mensaje de Respuesta</td>
+      <td>
+      <details>
+      Mensaje de Respuesta por SOAPUI: <br/>
+      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+      &lt;XMLNSC&gt;
+	&lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
+		&lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
+			&lt;ifx:Status&gt;
+				&lt;ifx:StatusCode&gt;300&lt;/ifx:StatusCode&gt;
+				&lt;ifx:ServerStatusCode&gt;300&lt;/ifx:ServerStatusCode&gt;
+				&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;
+				&lt;ifx:StatusDesc&gt;No es posible procesar la transaccion - Problemas tecnicos. Por favor intente mas tarde.&lt;/ifx:StatusDesc&gt;
+				&lt;ifx:ServerStatusDesc&gt;ERROR&lt;/ifx:ServerStatusDesc&gt;
+				&lt;ifx:AdditionalStatus&gt;
+					&lt;ifx:StatusCode&gt;91&lt;/ifx:StatusCode&gt;
+					&lt;ifx:ServerStatusCode&gt;91&lt;/ifx:ServerStatusCode&gt;
+					&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;
+					&lt;ifx:StatusDesc&gt;User exception thrown by throw node :  - FCUBSRTService_CreateTransaction FC - TimeOut recibiendo mensaje de respuesta de Adaptador de Integracion. - &lt;/ifx:StatusDesc&gt;
+				&lt;/ifx:AdditionalStatus&gt;
+			&lt;/ifx:Status&gt;
+			&lt;ifx:RqUID&gt;1743630430592&lt;/ifx:RqUID&gt;
+			&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
+				&lt;ifx:ClientApp&gt;
+					&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
+					&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
+					&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
+				&lt;/ifx:ClientApp&gt;
+				&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;
+				&lt;ifx:BankInfo&gt;
+					&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
+					&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
+					&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
+				&lt;/ifx:BankInfo&gt;
+				&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
+				&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;
+				&lt;ifx:UserId&gt;
+					&lt;ifx:GovIssueIdent&gt;
+						&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
+						&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
+					&lt;/ifx:GovIssueIdent&gt;
+				&lt;/ifx:UserId&gt;
+				&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;
+				&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;
+				&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
+			&lt;/ifx:MsgRqHdr&gt;
+			&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
+				&lt;ifx:GovIssueIdent&gt;
+					&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
+					&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
+				&lt;/ifx:GovIssueIdent&gt;
+			&lt;/ifx:CustId&gt;
+		&lt;/v1:RtnBcSettleAccGMFRs&gt;
+	&lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
+&lt;/XMLNSC&gt;
+  </details>
+  </td>
+      <td rowspan="2">Funciona</td>
+      <td rowspan="2"> Se inhabilita el adaptador de FC</td>
+    </tr>
+    <tr>
+      <td>Trazabilidad</td>
+      <td>
+      <details>
+      Traza del Servicio: <br/>
+      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+      &lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;NS1:RtnBcSettleAccGMFRq&gt;&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;1743630430592&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS2:Concept&gt;SE&lt;/NS2:Concept&gt;&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;&lt;/NS2:ProductId&gt;&lt;/NS1:RtnBcSettleAccGMFRq&gt;&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743630430592&lt;/MSGID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743630430592&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743630430592&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;&lt;ifx:Status&gt;&lt;ifx:StatusCode&gt;300&lt;/ifx:StatusCode&gt;&lt;ifx:ServerStatusCode&gt;300&lt;/ifx:ServerStatusCode&gt;&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;&lt;ifx:StatusDesc&gt;No es posible procesar la transaccion - Problemas tecnicos. Por favor intente mas tarde.&lt;/ifx:StatusDesc&gt;&lt;ifx:ServerStatusDesc&gt;ERROR&lt;/ifx:ServerStatusDesc&gt;&lt;ifx:AdditionalStatus&gt;&lt;ifx:StatusCode&gt;91&lt;/ifx:StatusCode&gt;&lt;ifx:ServerStatusCode&gt;91&lt;/ifx:ServerStatusCode&gt;&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;&lt;ifx:StatusDesc&gt;User exception thrown by throw node :  - FCUBSRTService_CreateTransaction FC - TimeOut recibiendo mensaje de respuesta de Adaptador de Integracion. - &lt;/ifx:StatusDesc&gt;&lt;/ifx:AdditionalStatus&gt;&lt;/ifx:Status&gt;&lt;ifx:RqUID&gt;1743630430592&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;/v1:RtnBcSettleAccGMFRs&gt;&lt;/NS1:addRtnBcSettleAccGMFResponse&gt;&lt;/XMLNSC&gt;
+      </details>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## CP06 - ERROR APLICACION
 
