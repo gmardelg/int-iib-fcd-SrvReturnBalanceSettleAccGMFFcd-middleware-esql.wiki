@@ -718,7 +718,8 @@
     </tr>
     <tr>
       <td colspan="3">
-        
+        URL de prueba:
+
       </td>
       <th>ESTADO PRUEBA</th>
       <th>OBSERVACIONES</th>
