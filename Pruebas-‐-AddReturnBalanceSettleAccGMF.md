@@ -719,7 +719,7 @@
     <tr>
       <td colspan="3">
         URL de prueba:
-
+<p>google.com</p>
       </td>
       <th>ESTADO PRUEBA</th>
       <th>OBSERVACIONES</th>
