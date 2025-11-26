@@ -141,7 +141,7 @@
 </details>
 </td>
       <td rowspan="2">Funciona</td>
-      <td rowspan="2"></td>
+      <td rowspan="2">Funciona la petición para el caso exitoso</td>
     </tr>
     <tr>
       <td>Trazabilidad</td>
@@ -285,7 +285,7 @@
 </details>
 </td>
       <td rowspan="2">No Funciona</td>
-      <td rowspan="2"></td>
+      <td rowspan="2">No funciona la petición para el caso exitoso</td>
     </tr>
     <tr>
       <td>Trazabilidad</td>
