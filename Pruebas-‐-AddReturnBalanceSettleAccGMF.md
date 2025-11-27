@@ -844,7 +844,7 @@
   </details>
   </td>
       <td rowspan="2">Funciona</td>
-      <td rowspan="2"> Se elimina el campo de oficina</td>
+      <td rowspan="2">cuyhvjhviuduy</td>
     </tr>
     <tr>
       <td>Trazabilidad</td>
@@ -1131,7 +1131,7 @@
 </details>
 </td>
       <td rowspan="2">Funciona</td>
-      <td rowspan="2">Se inhibe objeto MQ</td>
+      <td rowspan="2">?</td>
     </tr>
     <tr>
       <td>Trazabilidad</td>
