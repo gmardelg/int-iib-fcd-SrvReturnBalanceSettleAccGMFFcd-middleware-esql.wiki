@@ -986,7 +986,7 @@
   </details>
   </td>
       <td rowspan="2">Funciona</td>
-      <td rowspan="2"> Se inhabilita el adaptador de FC</td>
+      <td rowspan="2"> ?</td>
     </tr>
     <tr>
       <td>Trazabilidad</td>
