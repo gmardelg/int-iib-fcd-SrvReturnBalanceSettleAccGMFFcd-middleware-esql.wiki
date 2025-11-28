@@ -58,7 +58,7 @@ Para el montaje de los servicios de SrvReturnBalanceSettleAccGMFFcd que cubren l
 
 - Cada archivo .bar generado se debe configurar con 25 instancias adicionales.
 - Para realizar la instalación se debe validar que el directorio donde se requieran colocar los archivos ejecutables, tenga permisos de ejecución del usuario mqsi.
-- El componente se debe desplegar en el grupo de ejecución: 
+- El componente se debe desplegar en el grupo de ejecución: NombreGrupoEjecucion
 
 
 ## Configuración de Objetos MQ
