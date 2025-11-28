@@ -65,7 +65,7 @@ Para el montaje de los servicios de SrvReturnBalanceSettleAccGMFFcd que cubren l
 
 Utilizando una herramienta de transferencia de archivos remota (p.e: WinSCP) conectarse al servidor de IIB con el usuario mqsi y copiar los scripts de configuración de objetos MQ: 
 
-MQ-SrvReturnBalanceSettleAccGMFFcd.mq y Verify\_MQ-SrvReturnBalanceSettleAccGMFFcd.mq que se encuentran en el directorio /FOLDERPATH/MQ.
+Verify\_MQ-SrvReturnBalanceSettleAccGMFFcd.mq que se encuentran en el directorio /FOLDERPATH/MQ.
 
 1. Utilizando la consolaSSH (Putty) asignar permisos (775) sobre los scripts en el servidor.
 1. Utilizando la consolaSSH (Putty) ejecutar los siguientes comandos como usuario mqsi:
