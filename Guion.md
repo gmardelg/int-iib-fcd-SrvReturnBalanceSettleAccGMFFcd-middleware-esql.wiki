@@ -110,7 +110,17 @@ para el caso puntual del archivo de configuración QuerySecureCustomerData.xml h
 
 ## Despliegue de los Componentes de la Solución
 
+(configuración bar en propiedades que lo requiera)
 
+Utilizando una herramienta de transferencia de archivos remota (Ej, WinSCP) conectarse al servidor de IIB con el usuario mqsi y copiar el archivo de despliegue SrvReturnBalanceSettleAccGMFFcd.bar que se encuentran en el directorio /FOLDERPATH/BAR.
+
+Utilizando la consolaSSH (Putty)  asignar permisos (775) sobre cada archivo de despliegue en el servidor.
+
+Utilizando la consola SSH (Putty) ejecutar los siguientes comandos como usuario mqsi: 
+
+mqsideploy BROKERNAME -e GRUPOEJECUCION -a /FOLDERPATH/SrvReturnBalanceSettleAccGMFFcd.bar -w 200 | tee BAR\_SrvReturnBalanceSettleAccGMFFcd.log
+
+Descargar los archivos BAR\_SrvReturnBalanceSettleAccGMFFcd.log y que se generan como soporte de evidencias.
 
 ## Configuración Consumo de Servicios REST
 
