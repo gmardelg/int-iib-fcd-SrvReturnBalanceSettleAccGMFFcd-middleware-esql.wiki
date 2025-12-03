@@ -124,11 +124,7 @@ Descargar los archivos BAR\_SrvReturnBalanceSettleAccGMFFcd.log y que se generan
 
 ## Configuración Consumo de Servicios REST
 
-La activación del consumo de servicios REST en el Broker viene deshabilitada por defecto, es decir, si se despliega una aplicación REST en un servidor de integración que no tenga cierta configuración previa, esta toma otros puertos diferentes a los que tiene asignados para los nodos SOAP HTTPS. En este orden, será necesario ejecutar los siguientes comandos para que el servicio REST desplegado en cierto servidor de integración tome los mismos puertos utilizados por peticiones SOAP HTTPS. A continuación, los comandos que se deben ejecutar para que la activación del consumo de servicios REST quede habilitada:
-
-mqsichangeproperties BROKERNAME -e GRUPOEJECUCION -o ExecutionGroup -n httpNodesUseEmbeddedListener -v true
-
-mqsichangeproperties BROKERNAME -e GRUPOEJECUCION -o HTTPSConnector -n corsEnabled -v true
+N/A
 
 # DESCRIPCIÓN DEL PROCEDIMIENTO DE REVERSO
 
