@@ -89,7 +89,7 @@ Ingresar a WSRRURL con WSRRUSER y cargar el documento XML en la opción de Docum
 
 Cargar o realizar upload de los archivos de configuración ubicados en la ruta /FOLDERPATH/Config y completar la información solicitada con los siguientes datos:
 
-|Name| {"repo_name": "int-iib-fcd-SrvReturnBalanceSettleAccGMFFcd-middleware-esql", "branch": "test/1.7-no-file", "owner": "gmardelg", "pr_number": 22} |
+|Name| addRtnBcSettleAccGMF.xml |
 | - | - |
 |Description|Devolucion de Saldos GMF|
 |Namespace|N/A|
