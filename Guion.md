@@ -87,8 +87,6 @@ N/A
 
 Ingresar a WSRRURL con WSRRUSER y cargar el documento XML en la opción de Documentos XML en WSRR (véase siguiente figura).
 
-Actualizar el MPG con la nueva versión del servicio antes de continuar con el despliegue.
-
 Cargar o realizar upload de los archivos de configuración ubicados en la ruta /FOLDERPATH/Config y completar la información solicitada con los siguientes datos:
 
 |Name| addRtnBcSettleAccGMF.xml |
