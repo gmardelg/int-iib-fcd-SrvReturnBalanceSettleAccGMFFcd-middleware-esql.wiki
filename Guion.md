@@ -89,11 +89,11 @@ Ingresar a WSRRURL con WSRRUSER y cargar el documento XML en la opción de Docum
 
 Cargar o realizar upload de los archivos de configuración ubicados en la ruta /FOLDERPATH/Config y completar la información solicitada con los siguientes datos:
 
-|Name| addRtnBcSettleAccGMF.xml |
+|Name|  |
 | - | - |
-|Description|Devolucion de Saldos GMF|
-|Namespace|N/A|
-|Version|1\.0|
+|Description||
+|Namespace||
+|Version||
 
 Antes de realizar el cargue de Archivo(s) de Configuración de cada servicio/operación, se sugiere validar su contenido -Archivos de Configuración ubicados en la ruta especificada en el numeral 2.1 del presente documento- por si se debe ajustar los valores de los parámetros requeridos para el consumo del respectivo servicio específico de acuerdo con el ambiente (QA y Producción). 
 
