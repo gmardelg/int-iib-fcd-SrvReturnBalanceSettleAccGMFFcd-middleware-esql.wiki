@@ -274,9 +274,6 @@ graph LR
 
 ### Descripción Mensaje de Salida
 
-### Descripción Mensaje De Salida  Header
-
-#### Información Estado Transacción – Inicio
 
 | XPath Campo | Tipo (Longitud) | Obligatorio | Opcional | Descripción |
 |-------------|------------------|-----|-------------|-------------|
