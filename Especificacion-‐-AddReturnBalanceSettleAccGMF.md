@@ -190,6 +190,8 @@ graph LR
 
 ### Descripción Mensaje de Entrada Header
 
+### Tabla de Campos XML
+
 |  Xpath Campo | Tipo (Longitud)  | Obligatorio  |  Opcional | Descripción  |
 |---|---|---|---|---|
 | soapenv:Envelope/soapenv:Body/v1:addRtnBcSettleAccGMFRequest/v1:RtnBcSettleAccGMFRq/ifx:RqUID | String | X |   | Identificador único de la transacción  |
@@ -274,6 +276,7 @@ graph LR
 
 ### Descripción Mensaje de Salida
 
+### Tabla de Campos XML - Respuesta
 
 | XPath Campo | Tipo (Longitud) | Obligatorio | Opcional | Descripción |
 |-------------|------------------|-----|-------------|-------------|
