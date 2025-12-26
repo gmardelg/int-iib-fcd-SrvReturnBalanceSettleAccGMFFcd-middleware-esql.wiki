@@ -675,7 +675,19 @@
       <details>
       Mensaje de Respuesta por SOAPUI:<br/>
       <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-    
+      &lt;env:Envelope xmlns:mgmt="http://www.datapower.com/schemas/management" xmlns:date="http://exslt.org/dates-and-times" xmlns:dpquery="http://www.datapower.com/param/query" xmlns:env="http://schemas.xmlsoap.org/soap/envelope/"&gt;
+   &lt;env:Body&gt;
+      &lt;env:Fault&gt;
+         &lt;faultcode&gt;env:Server&lt;/faultcode&gt;
+         &lt;faultstring&gt;0x00230001: https://10.213.130.25:55544/services/fiduciaria: cvc-particle 3.1: in element {urn://grupoaval.com/inquiries/v1/}RtnBcSettleAccGMFRq of type {urn://grupoaval.com/accounts/v1/}RtnBcSettleAccGMFRq_Type, found &lt;ifx:MsgRqHdr&gt; (in namespace urn://grupoaval.com/xsd/ifx/), but next item should be {urn://grupoaval.com/xsd/ifx/}RqUID&lt;/faultstring&gt;
+         &lt;detail&gt;
+            &lt;errorCode&gt;0x00230001&lt;/errorCode&gt;
+            &lt;errorMessage&gt;https://10.213.130.25:55544/services/fiduciaria: cvc-particle 3.1: in element {urn://grupoaval.com/inquiries/v1/}RtnBcSettleAccGMFRq of type {urn://grupoaval.com/accounts/v1/}RtnBcSettleAccGMFRq_Type, found &lt;ifx:MsgRqHdr&gt; (in namespace urn://grupoaval.com/xsd/ifx/), but next item should be {urn://grupoaval.com/xsd/ifx/}RqUID&lt;/errorMessage&gt;
+            &lt;RqUID/&gt;
+         &lt;/detail&gt;
+      &lt;/env:Fault&gt;
+   &lt;/env:Body&gt;
+&lt;/env:Envelope&gt;
   </details>
   </td>
       <td rowspan="2">No Funciona, puesto que no deja trazabilidad</td>
