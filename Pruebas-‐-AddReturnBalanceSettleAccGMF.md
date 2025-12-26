@@ -623,50 +623,7 @@
       <details>
         Mensaje inyectado por SoapUI:<br/>
         <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-&lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-   &lt;soapenv:Header/&gt;
-   &lt;soapenv:Body&gt;
-      &lt;v1:addRtnBcSettleAccGMFRequest&gt;
-         &lt;v1:RtnBcSettleAccGMFRq&gt;
-               &lt;ifx:MsgRqHdr&gt;
-               &lt;ifx:ClientApp&gt;
-                  &lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-                  &lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-                  &lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-               &lt;/ifx:ClientApp&gt;
-               &lt;v2:Channel&gt;CANALES&lt;/v2:Channel&gt;
-               &lt;ifx:BankInfo&gt;
-                  &lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-                  &lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-                  &lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-               &lt;/ifx:BankInfo&gt;
-               &lt;v2:ClientDt&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-               &lt;v2:IPAddr&gt;1&lt;/v2:IPAddr&gt;
-               &lt;ifx:UserId&gt;
-                  &lt;ifx:GovIssueIdent&gt;
-                     &lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-                     &lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-                  &lt;/ifx:GovIssueIdent&gt;
-               &lt;/ifx:UserId&gt;
-               &lt;v2:Reverse&gt;false&lt;/v2:Reverse&gt;
-               &lt;v2:Language&gt;ES&lt;/v2:Language&gt;
-               &lt;v2:NextDay&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-            &lt;/ifx:MsgRqHdr&gt;
-            &lt;ifx:CustId&gt;
-               &lt;ifx:GovIssueIdent&gt;
-                  &lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-                  &lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-               &lt;/ifx:GovIssueIdent&gt;
-            &lt;/ifx:CustId&gt;
-            &lt;ifx:ProductId&gt;
-               &lt;ifx:Concept&gt;SE&lt;/ifx:Concept&gt;
-               &lt;ifx:AccountNumber&gt;500a800124811&lt;/ifx:AccountNumber&gt;
-               &lt;ifx:Amt&gt;1000&lt;/ifx:Amt&gt;
-            &lt;/ifx:ProductId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRq&gt;
-      &lt;/v1:addRtnBcSettleAccGMFRequest&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
+
         </pre>
         </details>
       </td>
