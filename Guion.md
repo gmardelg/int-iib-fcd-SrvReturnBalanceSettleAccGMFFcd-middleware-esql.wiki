@@ -26,6 +26,7 @@ NOTA: Para la correcta ejecución de los comandos que hacen parte del guión de 
 
 BROKERNAME: Reemplazar por el nombre de la instancia de IBM Integration Bus creada para el ambiente donde se ejecutarán los comandos.
 
+GRUPOEJECUCION: Reemplazar por el nombre del grupo de ejecución donde se desplegaran las aplicaciones.
 
 WSRRURL: Reemplazar por la URL del ambiente de WSRR donde se realizará el despliegue.
 
