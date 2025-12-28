@@ -17,6 +17,7 @@ SOAP/HTTPS
 ## Respositorios servicios atomicos de la funcionalidad:
 
 [int-iib-orch-SrvReturnBalanceSettleAccGMFOrch-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-orch-SrvReturnBalanceSettleAccGMFOrch-middleware-esql/wiki)
+[int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql/wiki)
 [int-iib-srv-SrvReturnBalanceSettleAccGMFAST-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-srv-SrvReturnBalanceSettleAccGMFAST-middleware-esql/wiki)
 [int-iib-srv-SrvReturnBalanceSettleAccGMFRev-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-srv-SrvReturnBalanceSettleAccGMFRev-middleware-esql/wiki)
 
