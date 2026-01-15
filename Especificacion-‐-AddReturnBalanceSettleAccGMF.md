@@ -40,145 +40,136 @@
 Permite hacer la devolución de Saldo GMF a clientes con cuentas saldadas o por saldar desde el canal SOFIA a través de la convivencia de los diferentes aplicativos (FC y AST) que intervienen en estos procesos.
 
 ### Diagrama de Arquitectura
-
+ 
 ```mermaid
-architecture-beta
-    group canal(cloud)[Canal]
-    group banco_popular(cloud)[BANCO POPULAR]
-    group backends(cloud)[Backends]
- 
-    group seguridad_front(internet)[Seguridad Front] in banco_popular
-    group seguridad_back(internet)[Seguridad Backend] in banco_popular
-    group integracion(server)[Integracion y Auditoria] in banco_popular
- 
-    service sofia(server)[SOFIA] in canal
-    service Datapower_Front(internet)[Datapower Front] in seguridad_front
-    service Datapower_Back(internet)[Datapower Legacy] in seguridad_back
-    service ESB(server)[ESB] in integracion
-    service DB_Auditoria(database)[DB Auditoria] in integracion
-    service WSRR(disk)[WSRR] in integracion
- 
-    service Flexcube(cloud)[Flexcube] in backends
-    service Convenio(cloud)[Convenio] in backends
- 
-    sofia:R --> L:Datapower_Front
-    Datapower_Front:R --> T:ESB
-    ESB:L --> T:DB_Auditoria
-    ESB:B --> T:WSRR
-    ESB:R --> L:Flexcube
-    ESB:R --> L:Datapower_Back
-    Datapower_Back:R --> L:Convenio
-```
-
-### Diagrama de Secuencia
-
-```mermaid
----
-
-config:
-
-  theme: redux
-
-  look: neo
-
----
-
-sequenceDiagram
-
-title Secuencia integración Rollback
- 
-
-participant Datapower_Front
-
-participant ESB
-
-participant WSRR
-
-participant DB_Auditoria
-
-participant Datapower_Back
-
-participant Convenio
-
-participant Flexcube
- 
-SOFIA ->> Datapower_Front: Request HTTP
-
-Datapower_Front ->> ESB: RollbackbillAgreementPayment
- 
-ESB ->> WSRR: Lookup servicio
-
-WSRR -->> ESB: Metadata endpoint
- 
-ESB ->> DB_Auditoria: Registrar transacción
- 
-ESB ->> Datapower_Back: Reversar notificación
-
-Datapower_Back ->> Convenio: POST /Rollback
-
-Convenio -->> Datapower_Back: Response
-
-Datapower_Back -->> ESB: Response
- 
-alt Reverso exitoso
-
-    ESB ->> Flexcube: ReverseUPTransaction
-
-    Flexcube -->> ESB: Response OK
-
-    ESB -->> Datapower_Front: Response OK
-
-    Datapower_Front -->> SOFIA: HTTP 200
-
-else Error convenio
-
-    ESB -->> Datapower_Front: Error
-
-    Datapower_Front -->> SOFIA: Error
-
-end
-
- ```
-
-### Diagrama de Componentes
-
-```mermaid
-
----
-config:
-  theme: redux
-  look: neo
----
 graph LR
     SOFIA[SOFIA]
+    WDP1[WebSphere<br/>DataPower]
+    IIB[IIB ESB]
+    WSRR[WSRR]
+    BDBUS[(BD BUS)]
+    FlexCube[FlexCube]
+    WDP2[WebSphere<br/>DataPower]
+    AST[AST]
  
-    
-    App_Orq[SrvBillAgreementStandardPaymentOrqREST]
-    App_Rollback[SrvBillAgreementStandardRollbackREST]
-    App_ReverseFC[SrvReverseUPTransactionStandard]
-    App_Fc[SrvBillAgreementStandardPaymentFcdREST]
+    SOFIA -->|https| WDP1
+    WDP1 -->|https| IIB
+    IIB -->|JMS| FlexCube
+    IIB -->|HTTPS| WSRR
+    IIB -->|ODBC| BDBUS
+    IIB -->|https| WDP2
+    WDP2 -->|https| AST
  
-    SOFIA -->|HTTPS| Datapower_Front
-    Datapower_Front -->|Request| ESB
+    subgraph ESB[" "]
+        IIB
+        WSRR
+        BDBUS
+    end
  
-    ESB -->|Lookup| WSRR
-    ESB -->|Persistencia| DB_Auditoria
+    style ESB fill:#d4f1d4,stroke:#2d882d,stroke-width:3px,stroke-dasharray: 5 5
+    style IIB fill:#2d882d,stroke:#1a5c1a,color:#fff
+    style SOFIA fill:#2c5282,stroke:#1a365d,color:#fff
+    style WSRR fill:#3b82f6,stroke:#1e40af,color:#fff
+    style BDBUS fill:#38bdf8,stroke:#0284c7,color:#fff
+    style FlexCube fill:#cbd5e1,stroke:#64748b
+    style AST fill:#2c5282,stroke:#1a365d,color:#fff
+    style WDP1 fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
+    style WDP2 fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
+```
  
-    ESB -->|Orquestación| App_Orq
-    App_Orq -->|MQ| App_Rollback
-    App_Orq -->|MQ| App_ReverseFC
-    App_Orq -->|MQ| App_Fc
+### Diagrama de Secuencia
  
-    App_Rollback -->|REST| Datapower_Back
-    Datapower_Back -->|REST| Convenio
+```mermaid
+sequenceDiagram
+    %% Definición de participantes
+    participant SOFIA
+    participant DataPower_Interno
+    participant BUS
+    participant DataPower_Int
+    participant AST
+    participant FLEXCUBE
  
-    App_ReverseFC -->|REST| Flexcube
+    %% Inicio del flujo principal
+    SOFIA->>DataPower_Interno: Cobro de Saldo por devolución de GMF
+    DataPower_Interno->>BUS: <<Request - XML SOAP>>
+    BUS->>FLEXCUBE: <<JMS>> FCUB8RTService_CreateTransaction
+ 
+    %% Error inicial Flexcube
+    rect rgb(255,235,235)
+    note right of AST: [Error]
+    FLEXCUBE-->>BUS: Respuesta de la transacción 
+    BUS-->>DataPower_Interno: Declinación técnica Flexcube Error de Negocio: Estado del productos, fondos, entre otros
+    DataPower_Interno-->>SOFIA: Respuesta de la transacción
+    end
+ 
+    %% Flujo exitoso Flexcube
+    rect rgb(235,245,255)
+    note right of BUS: SI [TX Flexcube = Exitosa y Concepto = DD]
+    FLEXCUBE-->>BUS: Respuesta exitosa
+ 
+    BUS->>DataPower_Int: Conexión segura - Actualizacion Estado Cobro Devolución GMF <rest>: gmf/v0/gmf/update
+    DataPower_Int->>AST: <rest>: gmf/v0/gmf/update
+ 
+        %% Error AST
+        rect rgb(255,235,235)
+        note right of AST: [Error]
+        AST-->>DataPower_Int: <rest>> Declinación técnica AST Error de Negocio: Dato no encontrado, entre otros
+        DataPower_Int-->>BUS: <rest>> Declinación técnica AST Error de Negocio: Dato no encontrado, entre otros
+        BUS->>FLEXCUBE: <<JMS>> FCUB8RTService_ReverseTransaction
+        FLEXCUBE-->>BUS: Respuesta exitosa
+        BUS-->>DataPower_Interno: Respuesta de la transacción
+        DataPower_Interno-->>SOFIA: Respuesta de la transacción
+        end
+ 
+        %% Flujo exitoso AST
+        rect rgb(235,245,255)
+        AST-->>BUS: Respuesta exitosa AST
+        BUS-->>DataPower_Interno: <<Response - XML SOAP>>
+        DataPower_Interno-->>SOFIA: Respuesta de la transacción
+        end
+ 
+    end
+ 
+ 
+```
+ 
+### Diagrama de Componentes
+ 
+```mermaid
+ 
+graph LR
+    SOFIA[SOFIA]
+    Server[Datapower_Interno]
+    Fcd[SrvReturnBalanceSettleAccGMFFcd]
+    Orc[SrvReturnBalanceSettleAccGMFOrch]
+    ATM[SrvReturnBalanceSettleAccGMF]
+    ATM2[SrvReturnBalanceSettleAccGMFAST]
+    ATM3[SrvReturnBalanceSettleAccGMFRev]
+    Adp[AdaptadorJMS FC]
+    FC[Flexcube]
+    AST[AST]
+    Server1[Datapower_Int]
+ 
+    SOFIA -->| HTTPS/Soap| Server
+    Server -->|Peticion/Respuesta | Fcd
+    Fcd -->|MQ| Orc
+    Orc -->|MQ| ATM
+    ATM -->|Peticion/Respuesta Original| Adp
+    Adp -->|Peticion/Respuesta Original| FC
+    Orc -->|MQ| ATM2
+    ATM2 -->|Peticion/Respuesta| Server1
+    Server1 -->|Peticion/Respuesta | AST
+    Orc -->|MQ| ATM3
+    ATM3 -->|Peticion/Respuesta Reverse| Adp
+    Adp -->|Peticion/Respuesta Reverse | FC
  
     subgraph ESB
-        App_Orq
-        App_Rollback
-        App_ReverseFC
-        App_Fc
+        Fcd
+        Orc
+        ATM  
+        ATM2
+        ATM3        
+        Adp
     end
  
 ```
