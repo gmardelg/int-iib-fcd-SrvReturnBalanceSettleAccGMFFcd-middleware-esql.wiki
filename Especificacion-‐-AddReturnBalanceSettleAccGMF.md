@@ -44,80 +44,93 @@ Permite hacer la devolución de Saldo GMF a clientes con cuentas saldadas o por 
 ```mermaid
 graph LR
     SOFIA[SOFIA]
-    DataPower_Interno[DataPower<br/>Interno]
-    IIB[IIB ESB/BUS]
+    WDP1[WebSphere<br/>DataPower]
+    IIB[IIB ESB]
+    WSRR[WSRR]
+    BDBUS[(BD BUS)]
     FlexCube[FlexCube]
-    DataPower_Int[DataPower<br/>Int]
+    WDP2[WebSphere<br/>DataPower]
     AST[AST]
-
-    SOFIA -->|HTTPS/SOAP| DataPower_Interno
-    DataPower_Interno -->|MQ| IIB
+ 
+    SOFIA -->|https| WDP1
+    WDP1 -->|https| IIB
     IIB -->|JMS| FlexCube
-    IIB -->|HTTPS/REST| DataPower_Int
-    DataPower_Int -->|HTTPS/REST| AST
-
+    IIB -->|HTTPS| WSRR
+    IIB -->|ODBC| BDBUS
+    IIB -->|https| WDP2
+    WDP2 -->|https| AST
+ 
     subgraph ESB[" "]
         IIB
+        WSRR
+        BDBUS
     end
-
+ 
     style ESB fill:#d4f1d4,stroke:#2d882d,stroke-width:3px,stroke-dasharray: 5 5
     style IIB fill:#2d882d,stroke:#1a5c1a,color:#fff
     style SOFIA fill:#2c5282,stroke:#1a365d,color:#fff
+    style WSRR fill:#3b82f6,stroke:#1e40af,color:#fff
+    style BDBUS fill:#38bdf8,stroke:#0284c7,color:#fff
     style FlexCube fill:#cbd5e1,stroke:#64748b
     style AST fill:#2c5282,stroke:#1a365d,color:#fff
-    style DataPower_Interno fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
-    style DataPower_Int fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
-
+    style WDP1 fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
+    style WDP2 fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
 ```
  
 ### Diagrama de Secuencia
  
 ```mermaid
 sequenceDiagram
+    %% Definición de participantes
     participant SOFIA
     participant DataPower_Interno
     participant BUS
     participant DataPower_Int
     participant AST
     participant FLEXCUBE
-
+ 
+    %% Inicio del flujo principal
     SOFIA->>DataPower_Interno: Cobro de Saldo por devolución de GMF
-    DataPower_Interno->>BUS: Request - XML SOAP
-    BUS->>FLEXCUBE: JMS: FCUB8RTService_CreateTransaction
-
+    DataPower_Interno->>BUS: <<Request - XML SOAP>>
+    BUS->>FLEXCUBE: <<JMS>> FCUB8RTService_CreateTransaction
+ 
+    %% Error inicial Flexcube
     rect rgb(255,235,235)
-    note right of FLEXCUBE: [Error Flexcube]
-    FLEXCUBE-->>BUS: Respuesta de la transacción
-    BUS-->>DataPower_Interno: Declinación técnica Flexcube
+    note right of AST: [Error]
+    FLEXCUBE-->>BUS: Respuesta de la transacción 
+    BUS-->>DataPower_Interno: Declinación técnica Flexcube Error de Negocio: Estado del productos, fondos, entre otros
     DataPower_Interno-->>SOFIA: Respuesta de la transacción
     end
-
+ 
+    %% Flujo exitoso Flexcube
     rect rgb(235,245,255)
-    note right of BUS: [TX Flexcube Exitosa]
+    note right of BUS: SI [TX Flexcube = Exitosa y Concepto = DD]
     FLEXCUBE-->>BUS: Respuesta exitosa
-
-    BUS->>DataPower_Int: REST: gmf/v0/gmf/update
-    DataPower_Int->>AST: REST: gmf/v0/gmf/update
-
+ 
+    BUS->>DataPower_Int: Conexión segura - Actualizacion Estado Cobro Devolución GMF <rest>: gmf/v0/gmf/update
+    DataPower_Int->>AST: <rest>: gmf/v0/gmf/update
+ 
+        %% Error AST
         rect rgb(255,235,235)
-        note right of AST: [Error AST]
-        AST-->>DataPower_Int: REST: Declinación técnica AST
-        DataPower_Int-->>BUS: REST: Declinación técnica AST
-        BUS->>FLEXCUBE: JMS: FCUB8RTService_ReverseTransaction
+        note right of AST: [Error]
+        AST-->>DataPower_Int: <rest>> Declinación técnica AST Error de Negocio: Dato no encontrado, entre otros
+        DataPower_Int-->>BUS: <rest>> Declinación técnica AST Error de Negocio: Dato no encontrado, entre otros
+        BUS->>FLEXCUBE: <<JMS>> FCUB8RTService_ReverseTransaction
         FLEXCUBE-->>BUS: Respuesta exitosa
-        BUS-->>DataPower_Interno: Response - XML SOAP
+        BUS-->>DataPower_Interno: Respuesta de la transacción
         DataPower_Interno-->>SOFIA: Respuesta de la transacción
         end
-
+ 
+        %% Flujo exitoso AST
         rect rgb(235,245,255)
-        note right of AST: [AST Exitoso]
-        AST-->>DataPower_Int: Respuesta exitosa AST
-        DataPower_Int-->>BUS: Respuesta exitosa
-        BUS-->>DataPower_Interno: Response - XML SOAP
+        AST-->>BUS: Respuesta exitosa AST
+        BUS-->>DataPower_Interno: <<Response - XML SOAP>>
         DataPower_Interno-->>SOFIA: Respuesta de la transacción
         end
-
+ 
     end
+ 
+ 
 ```
  
 ### Diagrama de Componentes
@@ -126,39 +139,40 @@ sequenceDiagram
  
 graph LR
     SOFIA[SOFIA]
-    DataPower_Interno[DataPower_Interno]
+    Server[Datapower_Interno]
     Fcd[SrvReturnBalanceSettleAccGMFFcd]
     Orc[SrvReturnBalanceSettleAccGMFOrch]
     ATM[SrvReturnBalanceSettleAccGMF]
     ATM2[SrvReturnBalanceSettleAccGMFAST]
     ATM3[SrvReturnBalanceSettleAccGMFRev]
     Adp[AdaptadorJMS FC]
-    FC[FlexCube]
+    FC[Flexcube]
     AST[AST]
-    DataPower_Int[DataPower_Int]
-
-    SOFIA -->|HTTPS/SOAP| DataPower_Interno
-    DataPower_Interno -->|MQ| Fcd
+    Server1[Datapower_Int]
+ 
+    SOFIA -->| HTTPS/Soap| Server
+    Server -->|Peticion/Respuesta | Fcd
     Fcd -->|MQ| Orc
     Orc -->|MQ| ATM
-    ATM -->|JMS| Adp
-    Adp -->|JMS| FC
+    ATM -->|Peticion/Respuesta Original| Adp
+    Adp -->|Peticion/Respuesta Original| FC
     Orc -->|MQ| ATM2
-    ATM2 -->|HTTPS/REST| DataPower_Int
-    DataPower_Int -->|HTTPS/REST| AST
+    ATM2 -->|Peticion/Respuesta| Server1
+    Server1 -->|Peticion/Respuesta | AST
     Orc -->|MQ| ATM3
-    ATM3 -->|JMS| Adp
-
-    subgraph ESB[BUS/ESB]
+    ATM3 -->|Peticion/Respuesta Reverse| Adp
+    Adp -->|Peticion/Respuesta Reverse | FC
+ 
+    subgraph ESB
         Fcd
         Orc
-        ATM
+        ATM  
         ATM2
-        ATM3
+        ATM3        
         Adp
-    end 
+    end
+ 
 ```
-
 ### Descripcion del Diagrama de interaccion de Componentes
 
 
