@@ -87,7 +87,14 @@ sequenceDiagram
 
 title Secuencia integración Rollback
  
-actor SOFIA
+SOFIA
+Datapower_Front
+ESB
+WSRR
+DB_Auditoria
+Datapower_Back
+Convenio
+Flexcube
 
 participant Datapower_Front
 
@@ -146,67 +153,49 @@ end
 ```mermaid
 
 ---
-
 config:
-
   theme: redux
-
   look: neo
-
 ---
-
 graph LR
-
     SOFIA[SOFIA]
-
-    Datapower_Front[Datapower Front]
-
-    Datapower_Back[Datapower Legacy]
-
-    ESB[ESB]
  
-    Flexcube[Flexcube]
-
-    Convenio[Convenio]
- 
+SOFIA
+Datapower_Front
+ESB
+WSRR
+DB_Auditoria
+Datapower_Back
+Convenio
+Flexcube 
+    
     App_Orq[SrvBillAgreementStandardPaymentOrqREST]
-
     App_Rollback[SrvBillAgreementStandardRollbackREST]
-
     App_ReverseFC[SrvReverseUPTransactionStandard]
-
     App_Fc[SrvBillAgreementStandardPaymentFcdREST]
  
     SOFIA -->|HTTPS| Datapower_Front
-
     Datapower_Front -->|Request| ESB
  
+    ESB -->|Lookup| WSRR
+    ESB -->|Persistencia| DB_Auditoria
+ 
     ESB -->|Orquestación| App_Orq
-
     App_Orq -->|MQ| App_Rollback
-
     App_Orq -->|MQ| App_ReverseFC
-
     App_Orq -->|MQ| App_Fc
  
     App_Rollback -->|REST| Datapower_Back
-
     Datapower_Back -->|REST| Convenio
  
     App_ReverseFC -->|REST| Flexcube
  
     subgraph ESB
-
         App_Orq
-
         App_Rollback
-
         App_ReverseFC
-
         App_Fc
-
     end
-
  
 ```
 
