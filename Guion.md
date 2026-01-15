@@ -53,8 +53,8 @@ Para el montaje de los servicios de SrvReturnBalanceSettleAccGMFFcd que cubren l
 
 |Componente|Descripción|Ruta del Guion de instalación|Servidor de Integración en el cual desplegar|
 | :-: | :-: | :-: | :-: |
-|<p>GlobalCacheJava</p><p>GlobalCache</p>|Librerías comunes de la nueva arquitectura| svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTO_CORE/FABRICA/ASSIST/Commons_IBUS10/GlobalCache||
-|Commons |Librerías comunes de la nueva arquitectura| svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTO_CORE/FABRICA/ASSIST/Commons_IBUS10/Commons||
+|<p>GlobalCacheJava</p><p>GlobalCache</p>|Librerías comunes de la nueva arquitectura| svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTO_CORE/FABRICA/ASSIST/Commons_IBUS10/GlobalCache|CANALES<br>CANALES|
+|Commons |Librerías comunes de la nueva arquitectura| svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTO_CORE/FABRICA/ASSIST/Commons_IBUS10/Commons|CANALES|
 
 - Cada archivo .bar generado se debe configurar con 25 instancias adicionales.
 - Para realizar la instalación se debe validar que el directorio donde se requieran colocar los archivos ejecutables, tenga permisos de ejecución del usuario mqsi.
