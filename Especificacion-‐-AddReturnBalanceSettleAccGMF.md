@@ -66,7 +66,9 @@ graph LR
     style FlexCube fill:#cbd5e1,stroke:#64748b
     style AST fill:#2c5282,stroke:#1a365d,color:#fff
     style DataPower_Interno fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
-    style DataPower_Int fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5```
+    style DataPower_Int fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
+
+```
  
 ### Diagrama de Secuencia
  
