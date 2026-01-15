@@ -87,14 +87,6 @@ sequenceDiagram
 
 title Secuencia integración Rollback
  
-SOFIA
-Datapower_Front
-ESB
-WSRR
-DB_Auditoria
-Datapower_Back
-Convenio
-Flexcube
 
 participant Datapower_Front
 
@@ -160,14 +152,6 @@ config:
 graph LR
     SOFIA[SOFIA]
  
-SOFIA
-Datapower_Front
-ESB
-WSRR
-DB_Auditoria
-Datapower_Back
-Convenio
-Flexcube 
     
     App_Orq[SrvBillAgreementStandardPaymentOrqREST]
     App_Rollback[SrvBillAgreementStandardRollbackREST]
