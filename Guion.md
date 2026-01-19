@@ -16,8 +16,7 @@
 
 ## Descripción de Entrega o Cambio
 
-aregsetnrstjnryjmsyjwtsyjtyjtyj
-
+Guion de montaje para el paso entre ambientes del Banco Popular para el requerimiento que corresponde al servicio de SrvReturnBalanceSettleAccGMFFcd, Devolución de saldo GMF a clientes con cuentas saldadas o por saldar .
 
 ## Glosario
 
