@@ -1143,7 +1143,7 @@
 &lt;!-- REQUEST 1 (Cliente → Sistema) --&gt;
 &lt;XMLNSC&gt;
   &lt;ifx:IFX xmlns:ifx=&quot;http://www.ifxforum.org/ifx&quot;&gt;
-    &lt;ifx:RqUID&gt;12345-ABCDE-67890-FGHIJ&lt;/ifx:RqUID&gt;
+    &lt;ifx:RqUID&gt;1743630430592&lt;/ifx:RqUID&gt;
     &lt;ifx:SignonRq&gt;
       &lt;ifx:ClientDt&gt;2026-01-20&lt;/ifx:ClientDt&gt;
       &lt;ifx:CustId&gt;
@@ -1165,7 +1165,7 @@
 &lt;!-- REQUEST 2 (Sistema → Proveedor) --&gt;
 &lt;XMLNSC&gt;
   &lt;FCUBS_REQ_ENV xmlns=&quot;http://fcubs.ofss.com/service/FCUBSRTService&quot;&gt;
-    &lt;MSGID&gt;12345-ABCDE-67890-FGHIJ&lt;/MSGID&gt;
+    &lt;MSGID&gt;1743630430592&lt;/MSGID&gt;
     &lt;Header&gt;
       &lt;RequestHeader&gt;
         &lt;MessageKey&gt;
@@ -1183,7 +1183,7 @@
 &lt;!-- RESPONSE 2 (Proveedor → Sistema) --&gt;
 &lt;XMLNSC&gt;
   &lt;FCUBS_RES_ENV xmlns=&quot;http://fcubs.ofss.com/service/FCUBSRTService&quot;&gt;
-    &lt;MSGID&gt;12345-ABCDE-67890-FGHIJ&lt;/MSGID&gt;
+    &lt;MSGID&gt;1743630430592&lt;/MSGID&gt;
     &lt;Header&gt;
       &lt;ResponseHeader&gt;
         &lt;Status&gt;ERROR&lt;/Status&gt;
@@ -1203,7 +1203,7 @@
 &lt;!-- RESPONSE 1 (Sistema → Cliente) --&gt;
 &lt;XMLNSC&gt;
   &lt;ifx:IFX xmlns:ifx=&quot;http://www.ifxforum.org/ifx&quot;&gt;
-    &lt;ifx:RqUID&gt;12345-ABCDE-67890-FGHIJ&lt;/ifx:RqUID&gt;
+    &lt;ifx:RqUID&gt;1743630430592&lt;/ifx:RqUID&gt;
     &lt;ifx:SignonRs&gt;
       &lt;ifx:Status&gt;
         &lt;ifx:StatusCode&gt;1&lt;/ifx:StatusCode&gt;
