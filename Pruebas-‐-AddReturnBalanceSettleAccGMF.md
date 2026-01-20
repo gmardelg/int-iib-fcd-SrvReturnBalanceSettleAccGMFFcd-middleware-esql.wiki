@@ -1169,7 +1169,7 @@
     &lt;Header&gt;
       &lt;RequestHeader&gt;
         &lt;MessageKey&gt;
-          &lt;RequestUUID&gt;TXN-001&lt;/RequestUUID&gt;
+          &lt;TransactionId&gt;TXN-001&lt;/TransactionId&gt;
         &lt;/MessageKey&gt;
       &lt;/RequestHeader&gt;
     &lt;/Header&gt;
