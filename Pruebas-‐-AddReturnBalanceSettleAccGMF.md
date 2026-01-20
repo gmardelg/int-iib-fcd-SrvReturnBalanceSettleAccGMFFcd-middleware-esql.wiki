@@ -1139,9 +1139,91 @@
       <td>
       <details>
       Traza del Servicio: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-          <XMLNSC><NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"><NS1:RtnBcSettleAccGMFRq><ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/">1743631141714</ifx:RqUID><ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"><ifx:ClientApp><ifx:Org>BPOP</ifx:Org><ifx:Name>CANALES</ifx:Name><ifx:Version>1</ifx:Version></ifx:ClientApp><v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">CANALES</v2:Channel><ifx:BankInfo><ifx:BankId>0002</ifx:BankId><ifx:Name>BPOP</ifx:Name><ifx:BranchId>025</ifx:BranchId></ifx:BankInfo><v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">2024-03-08T10:00:00</v2:ClientDt><v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">1</v2:IPAddr><ifx:UserId><ifx:GovIssueIdent><ifx:GovIssueIdentType>CC</ifx:GovIssueIdentType><ifx:IdentSerialNum>79641609B</ifx:IdentSerialNum></ifx:GovIssueIdent></ifx:UserId><v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">false</v2:Reverse><v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">ES</v2:Language><v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">2021-07-16T17:14:59.489-05:00</v2:NextDay></ifx:MsgRqHdr><ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"><ifx:GovIssueIdent><ifx:GovIssueIdentType>1</ifx:GovIssueIdentType><ifx:IdentSerialNum>79641609</ifx:IdentSerialNum></ifx:GovIssueIdent></ifx:CustId><NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"><NS2:Concept>SE</NS2:Concept><NS2:AccountNumber>********4811</NS2:AccountNumber><NS2:Amt>1000</NS2:Amt></NS2:ProductId></NS1:RtnBcSettleAccGMFRq></NS1:addRtnBcSettleAccGMFRequest></XMLNSC>
+<pre>
+&lt;!-- REQUEST 1 (Cliente → Sistema) --&gt;
+&lt;XMLNSC&gt;
+  &lt;ifx:IFX xmlns:ifx=&quot;http://www.ifxforum.org/ifx&quot;&gt;
+    &lt;ifx:RqUID&gt;12345-ABCDE-67890-FGHIJ&lt;/ifx:RqUID&gt;
+    &lt;ifx:SignonRq&gt;
+      &lt;ifx:ClientDt&gt;2026-01-20&lt;/ifx:ClientDt&gt;
+      &lt;ifx:CustId&gt;
+        &lt;ifx:SPName&gt;Sistema Cliente&lt;/ifx:SPName&gt;
+      &lt;/ifx:CustId&gt;
+    &lt;/ifx:SignonRq&gt;
+  &lt;/ifx:IFX&gt;
+  &lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1=&quot;urn://grupoaval.com/accounts/v1/&quot;&gt;
+    &lt;Header&gt;
+      &lt;TransactionId&gt;TXN-001&lt;/TransactionId&gt;
+    &lt;/Header&gt;
+    &lt;Body&gt;
+      &lt;AccountNumber&gt;123456789&lt;/AccountNumber&gt;
+      &lt;Amount&gt;1000.00&lt;/Amount&gt;
+    &lt;/Body&gt;
+  &lt;/NS1:addRtnBcSettleAccGMFRequest&gt;
+&lt;/XMLNSC&gt;
+
+&lt;!-- REQUEST 2 (Sistema → Proveedor) --&gt;
+&lt;XMLNSC&gt;
+  &lt;FCUBS_REQ_ENV xmlns=&quot;http://fcubs.ofss.com/service/FCUBSRTService&quot;&gt;
+    &lt;MSGID&gt;12345-ABCDE-67890-FGHIJ&lt;/MSGID&gt;
+    &lt;Header&gt;
+      &lt;RequestHeader&gt;
+        &lt;MessageKey&gt;
+          &lt;RequestUUID&gt;TXN-001&lt;/RequestUUID&gt;
+        &lt;/MessageKey&gt;
+      &lt;/RequestHeader&gt;
+    &lt;/Header&gt;
+    &lt;Body&gt;
+      &lt;AccountNumber&gt;123456789&lt;/AccountNumber&gt;
+      &lt;TransactionAmount&gt;1000.00&lt;/TransactionAmount&gt;
+    &lt;/Body&gt;
+  &lt;/FCUBS_REQ_ENV&gt;
+&lt;/XMLNSC&gt;
+
+&lt;!-- RESPONSE 2 (Proveedor → Sistema) --&gt;
+&lt;XMLNSC&gt;
+  &lt;FCUBS_RES_ENV xmlns=&quot;http://fcubs.ofss.com/service/FCUBSRTService&quot;&gt;
+    &lt;MSGID&gt;12345-ABCDE-67890-FGHIJ&lt;/MSGID&gt;
+    &lt;Header&gt;
+      &lt;ResponseHeader&gt;
+        &lt;Status&gt;ERROR&lt;/Status&gt;
+        &lt;StatusCode&gt;APP_ERROR_001&lt;/StatusCode&gt;
+        &lt;StatusDesc&gt;Error en la aplicación del proveedor&lt;/StatusDesc&gt;
+      &lt;/ResponseHeader&gt;
+    &lt;/Header&gt;
+    &lt;Body&gt;
+      &lt;ErrorDetails&gt;
+        &lt;ErrorCode&gt;INSUFFICIENT_FUNDS&lt;/ErrorCode&gt;
+        &lt;ErrorMessage&gt;Fondos insuficientes en la cuenta&lt;/ErrorMessage&gt;
+      &lt;/ErrorDetails&gt;
+    &lt;/Body&gt;
+  &lt;/FCUBS_RES_ENV&gt;
+&lt;/XMLNSC&gt;
+
+&lt;!-- RESPONSE 1 (Sistema → Cliente) --&gt;
+&lt;XMLNSC&gt;
+  &lt;ifx:IFX xmlns:ifx=&quot;http://www.ifxforum.org/ifx&quot;&gt;
+    &lt;ifx:RqUID&gt;12345-ABCDE-67890-FGHIJ&lt;/ifx:RqUID&gt;
+    &lt;ifx:SignonRs&gt;
+      &lt;ifx:Status&gt;
+        &lt;ifx:StatusCode&gt;1&lt;/ifx:StatusCode&gt;
+        &lt;ifx:StatusDesc&gt;Error&lt;/ifx:StatusDesc&gt;
+      &lt;/ifx:Status&gt;
+    &lt;/ifx:SignonRs&gt;
+  &lt;/ifx:IFX&gt;
+  &lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1=&quot;urn://grupoaval.com/accounts/v1/&quot;&gt;
+    &lt;Header&gt;
+      &lt;TransactionId&gt;TXN-001&lt;/TransactionId&gt;
+      &lt;Status&gt;ERROR&lt;/Status&gt;
+    &lt;/Header&gt;
+    &lt;Body&gt;
+      &lt;ErrorCode&gt;APP_ERROR_001&lt;/ErrorCode&gt;
+      &lt;ErrorMessage&gt;Error en la aplicación: Fondos insuficientes&lt;/ErrorMessage&gt;
+    &lt;/Body&gt;
+  &lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
+&lt;/XMLNSC&gt;
 </pre>
+
       </details>
       </td>
     </tr>
