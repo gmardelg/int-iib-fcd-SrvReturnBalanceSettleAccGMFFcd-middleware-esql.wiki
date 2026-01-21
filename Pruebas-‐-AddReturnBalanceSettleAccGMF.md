@@ -1179,7 +1179,48 @@
     &lt;/Body&gt;
   &lt;/FCUBS_REQ_ENV&gt;
 &lt;/XMLNSC&gt;
+&lt;!-- RESPONSE 2 (Proveedor → Sistema) --&gt;
+&lt;XMLNSC&gt;
+  &lt;FCUBS_RES_ENV xmlns=&quot;http://fcubs.ofss.com/service/FCUBSRTService&quot;&gt;
+    &lt;MSGID&gt;1743630430592&lt;/MSGID&gt;
+    &lt;Header&gt;
+      &lt;ResponseHeader&gt;
+        &lt;Status&gt;ERROR&lt;/Status&gt;
+        &lt;StatusCode&gt;APP_ERROR_001&lt;/StatusCode&gt;
+        &lt;StatusDesc&gt;Error en la aplicación del proveedor&lt;/StatusDesc&gt;
+      &lt;/ResponseHeader&gt;
+    &lt;/Header&gt;
+    &lt;Body&gt;
+      &lt;ErrorDetails&gt;
+        &lt;ErrorCode&gt;INSUFFICIENT_FUNDS&lt;/ErrorCode&gt;
+        &lt;ErrorMessage&gt;Fondos insuficientes en la cuenta&lt;/ErrorMessage&gt;
+      &lt;/ErrorDetails&gt;
+    &lt;/Body&gt;
+  &lt;/FCUBS_RES_ENV&gt;
+&lt;/XMLNSC&gt;
 
+&lt;!-- RESPONSE 1 (Sistema → Cliente) --&gt;
+&lt;XMLNSC&gt;
+  &lt;ifx:IFX xmlns:ifx=&quot;http://www.ifxforum.org/ifx&quot;&gt;
+    &lt;ifx:RqUID&gt;1743630430592&lt;/ifx:RqUID&gt;
+    &lt;ifx:SignonRs&gt;
+      &lt;ifx:Status&gt;
+        &lt;ifx:StatusCode&gt;1&lt;/ifx:StatusCode&gt;
+        &lt;ifx:StatusDesc&gt;Error&lt;/ifx:StatusDesc&gt;
+      &lt;/ifx:Status&gt;
+    &lt;/ifx:SignonRs&gt;
+  &lt;/ifx:IFX&gt;
+  &lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1=&quot;urn://grupoaval.com/accounts/v1/&quot;&gt;
+    &lt;Header&gt;
+      &lt;TransactionId&gt;TXN-001&lt;/TransactionId&gt;
+      &lt;Status&gt;ERROR&lt;/Status&gt;
+    &lt;/Header&gt;
+    &lt;Body&gt;
+      &lt;ErrorCode&gt;APP_ERROR_001&lt;/ErrorCode&gt;
+      &lt;ErrorMessage&gt;Error en la aplicación: Fondos insuficientes&lt;/ErrorMessage&gt;
+    &lt;/Body&gt;
+  &lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
+&lt;/XMLNSC&gt;
 
 </pre>
 
