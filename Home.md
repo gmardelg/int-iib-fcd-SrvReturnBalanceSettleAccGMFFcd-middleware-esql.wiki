@@ -14,7 +14,7 @@ Permite hacer la devolución de Saldo GMF a clientes con cuentas saldadas o por 
 
 SOAP/HTTPS
 
-## Respositorios servicios atomicos de la funcionalidad:
+## Repositorios servicios atomicos de la funcionalidad:
 
 [int-iib-orch-SrvReturnBalanceSettleAccGMFOrch-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-orch-SrvReturnBalanceSettleAccGMFOrch-middleware-esql/wiki)
 [int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql/wiki)
