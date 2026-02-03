@@ -18,105 +18,226 @@
   - [Códigos IFX de respuesta y error](#códigos-ifx-de-respuesta-y-error)
 
 ## Introducción
- 
+
 ### Información General
- 
-| Campo | Valor |
-|:------|:------|
-| **Nombre Servicio** | SrvCreateContactAccountAST |
-| **Nombre Técnico** | SrvCreateContactAccountAST<br>SrvCreateContactAccountASTFcdRest|
-| **Operaciones del Servicio** | postCreateContactAccount |
-| **Contexto del Servicio** | /customerManagement/v1/Affiliation/CreateContact |
-| **Protocolo** | HTTPS |
-| **Proyecto** | Best in Class - Agenda para Transferencias y Transferencias sin Inscripción|
-| **Consumidor (Frontend)** | ADL (PB, BM) |
-| **Proveedor (Backend)** | AST |
-| **Contiene Reverso Manual** | No |
-| **Contiene Reverso Automático** | No |
-| **Contiene Orquestaciones** | No |
-| **Tiene más de un componente simple** | No |
- 
----
- 
+
+| Nombre Servicio  | ReturnBalanceSettleAccGMF  |
+|---|---|
+| Nombre Técnico | SrvReturnBalanceSettleAccGMF |
+| Operaciones del Servicio | AddReturnBalanceSettleAccGMF |
+| Contexto del Servicio | accounts/SSL/ReturnBalanceSettleAccGMF |
+| Proyecto  | GMF |
+| Consumidor (Frontend)  | SOFIA |
+| Proveedor (Backend) | Flexcube y AST |
+| Contiene Reverso Manual | No |
+| Contiene Reverso Automático | Si |
+| Contiene Orquestaciones | Si |
+| Tiene más de un componente simple | Si |
+
 ## Descripción del Servicio
- 
-El servicio **SrvCreateContactAccountAST** es una API **REST** que permite la creación de un contacto en la agenda de AST para posteriormente poder realizar transferencias con y sin inscripción.  
-El servicio expone un método `POST` para recibir los datos del contacto destino a crear e invoca a los sistemas backend (AST), retornando un Id de Contacto asociado a la creación, el cual mediante operaciones posteriores permitirá hacer la administración de ese contacto.
- 
----
- 
+
+Permite hacer la devolución de Saldo GMF a clientes con cuentas saldadas o por saldar desde el canal SOFIA a través de la convivencia de los diferentes aplicativos (FC y AST) que intervienen en estos procesos.
+
 ### Diagrama de Arquitectura
+
 ```mermaid
-architecture-beta
- 
-    group canal(cloud)[Canal]
-    group banco_popular(cloud)[BANCO POPULAR]
-   
- 
-    group seguridad_front(internet)[Seguridad Front] in banco_popular
-    group integracion(server)[Integracion y Auditoria] in banco_popular
-    group seguridad_back(server)[Integracion y Auditoria] in banco_popular
-    group backends(cloud)[Backends] in banco_popular
-    service canal1(server)[ADL] in canal
-    service dp_front(internet)[Datapower Front] in seguridad_front
-    service bus(server)[ESB] in integracion
-    service auditoria(database)[BD Auditoria] in integracion
-    service wsrr(disk)[WSRR] in integracion
-    service dp_back(internet)[Datapower Legacy] in seguridad_back
-    service backend2(cloud)[AST] in backends
- 
-    canal1:R <--> L:dp_front
-    dp_front:B <--> T:bus
-    bus:B --> T:auditoria
-    bus:B --> T:wsrr
-    bus:R <--> L:dp_back
-    dp_back:R <--> L:backend2
-```
----
- 
-### Diagrama de Secuencia
-```mermaid
-sequenceDiagram
-    participant ADL
-    participant DP_EXT as DP-EXT-BPOP
-    participant BUS as BUS (IIB)
-    participant DP_INT as DP-INT-BPOP
-    participant AST
-   
-    ADL->>DP_EXT: Creación contacto
-    DP_EXT->>BUS: Servicio: SrvCreateContactAccountAST <br/>Operación: postCreateContactAccount
-    BUS->>DP_INT: createContact
-    DP_INT->>AST: createContact
-    AST-->>DP_INT: return
-    DP_INT-->>BUS: return
-    BUS-->>DP_EXT: return
-    DP_EXT-->>ADL: return
-```
----
- 
-### Diagrama de Componentes
- 
-```mermaid
+
 graph LR
-    Canal[«Canal»<br/>ADL]
-    DP_Ext[«Datapower»<br/>Externo]
-    Fcd[«Fcd»<br/>SrvCreateContactAccountASTFcdRest]
-    Atm[«Atm»<br/>SrvCreateContactAccountAST]
-    AST[«Proveedor»<br/>AST]
-    DP_Int[«Datapower»<br/>Interno]
-   
-    Canal <-->|HTTPS/REST| DP_Ext
-    DP_Ext <-->|Petición/Respuesta| Fcd
-    Fcd <-->|MQ| Atm
-    Atm <-->|REST / Post| DP_Int
-    DP_Int <-->|Petición/Respuesta| AST
-   
-    subgraph ESB
-        Fcd
-        Atm
+
+    SOFIA[SOFIA]
+
+    DataPower_Interno[DataPower<br/>Interno]
+
+    IIB[IIB ESB/BUS]
+
+    FlexCube[FlexCube]
+
+    DataPower_Int[DataPower<br/>Int]
+
+    AST[AST]
+ 
+    SOFIA -->|HTTPS/SOAP| DataPower_Interno
+
+    DataPower_Interno -->|MQ| IIB
+
+    IIB -->|JMS| FlexCube
+
+    IIB -->|HTTPS/REST| DataPower_Int
+
+    DataPower_Int -->|HTTPS/REST| AST
+ 
+    subgraph ESB[" "]
+
+        IIB
+
     end
+ 
+    style ESB fill:#d4f1d4,stroke:#2d882d,stroke-width:3px,stroke-dasharray: 5 5
+
+    style IIB fill:#2d882d,stroke:#1a5c1a,color:#fff
+
+    style SOFIA fill:#2c5282,stroke:#1a365d,color:#fff
+
+    style FlexCube fill:#cbd5e1,stroke:#64748b
+
+    style AST fill:#2c5282,stroke:#1a365d,color:#fff
+
+    style DataPower_Interno fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
+
+    style DataPower_Int fill:#f8f9fa,stroke:#495057,stroke-dasharray: 5 5
+ 
 ```
----
+
+### Diagrama de Secuencia
+
+```mermaid
+
+sequenceDiagram
+
+    participant SOFIA
+
+    participant DataPower_Interno
+
+    participant BUS
+
+    participant DataPower_Int
+
+    participant AST
+
+    participant FLEXCUBE
+ 
+    SOFIA->>DataPower_Interno: Cobro de Saldo por devolución de GMF
+
+    DataPower_Interno->>BUS: Request - XML SOAP
+
+    BUS->>FLEXCUBE: JMS: FCUB8RTService_CreateTransaction
+ 
+    rect rgb(255,235,235)
+
+    note right of FLEXCUBE: [Error Flexcube]
+
+    FLEXCUBE-->>BUS: Respuesta de la transacción
+
+    BUS-->>DataPower_Interno: Declinación técnica Flexcube
+
+    DataPower_Interno-->>SOFIA: Respuesta de la transacción
+
+    end
+ 
+    rect rgb(235,245,255)
+
+    note right of BUS: [TX Flexcube Exitosa]
+
+    FLEXCUBE-->>BUS: Respuesta exitosa
+ 
+    BUS->>DataPower_Int: REST: gmf/v0/gmf/update
+
+    DataPower_Int->>AST: REST: gmf/v0/gmf/update
+ 
+        rect rgb(255,235,235)
+
+        note right of AST: [Error AST]
+
+        AST-->>DataPower_Int: REST: Declinación técnica AST
+
+        DataPower_Int-->>BUS: REST: Declinación técnica AST
+
+        BUS->>FLEXCUBE: JMS: FCUB8RTService_ReverseTransaction
+
+        FLEXCUBE-->>BUS: Respuesta exitosa
+
+        BUS-->>DataPower_Interno: Response - XML SOAP
+
+        DataPower_Interno-->>SOFIA: Respuesta de la transacción
+
+        end
+ 
+        rect rgb(235,245,255)
+
+        note right of AST: [AST Exitoso]
+
+        AST-->>DataPower_Int: Respuesta exitosa AST
+
+        DataPower_Int-->>BUS: Respuesta exitosa
+
+        BUS-->>DataPower_Interno: Response - XML SOAP
+
+        DataPower_Interno-->>SOFIA: Respuesta de la transacción
+
+        end
+ 
+    end
+
+```
+
+### Diagrama de Componentes
+
+```mermaid
+
+graph LR
+
+    SOFIA[SOFIA]
+
+    DataPower_Interno[DataPower_Interno]
+
+    Fcd[SrvReturnBalanceSettleAccGMFFcd]
+
+    Orc[SrvReturnBalanceSettleAccGMFOrch]
+
+    ATM[SrvReturnBalanceSettleAccGMF]
+
+    ATM2[SrvReturnBalanceSettleAccGMFAST]
+
+    ATM3[SrvReturnBalanceSettleAccGMFRev]
+
+    Adp[AdaptadorJMS FC]
+
+    FC[FlexCube]
+
+    AST[AST]
+
+    DataPower_Int[DataPower_Int]
+ 
+    SOFIA -->|HTTPS/SOAP| DataPower_Interno
+
+    DataPower_Interno -->|MQ| Fcd
+
+    Fcd -->|MQ| Orc
+
+    Orc -->|MQ| ATM
+
+    ATM -->|JMS| Adp
+
+    Adp -->|JMS| FC
+
+    Orc -->|MQ| ATM2
+
+    ATM2 -->|HTTPS/REST| DataPower_Int
+
+    DataPower_Int -->|HTTPS/REST| AST
+
+    Orc -->|MQ| ATM3
+
+    ATM3 -->|JMS| Adp
+ 
+    subgraph ESB[BUS/ESB]
+
+        Fcd
+
+        Orc
+
+        ATM
+
+        ATM2
+
+        ATM3
+
+        Adp
+
+    end 
+ 
+ 
+```
 
 ### Descripcion del Diagrama de interaccion de Componentes
 
