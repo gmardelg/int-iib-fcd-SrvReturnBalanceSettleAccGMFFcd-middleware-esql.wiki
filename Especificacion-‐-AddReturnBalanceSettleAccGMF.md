@@ -23,7 +23,7 @@
 
 | Nombre Servicio  | ReturnBalanceSettleAccGMF  |
 |---|---|
-| Nombre Técnico | SrvCreateContactAccountAST |
+| Nombre Técnico | SrvReturnBalanceSettleAccGMF |
 | Operaciones del Servicio | AddReturnBalanceSettleAccGMF |
 | Contexto del Servicio | accounts/SSL/ReturnBalanceSettleAccGMF |
 | Proyecto  | GMF |
