@@ -39,11 +39,9 @@
 Permite hacer la devolución de Saldo GMF a clientes con cuentas saldadas o por saldar desde el canal SOFIA a través de la convivencia de los diferentes aplicativos (FC y AST) que intervienen en estos procesos.
 
 ### Diagrama de Arquitectura
- 
 ```mermaid
 architecture-beta
- 
-   
+
     group banco_popular(cloud)[BANCO POPULAR]
     group backends(cloud)[Backend] in banco_popular
     group canal(cloud)[Canal] in banco_popular
@@ -55,25 +53,20 @@ architecture-beta
     service auditoria(database)[BD Auditoria] in integracion
     service wsrr(disk)[WSRR] in integracion
     service backend1(cloud)[Flexcube] in backends
- 
     canal1:R --> L:dp_front
     dp_front:B --> T:bus
     bus:L --> R:auditoria
     bus:B --> T:wsrr
     bus:R --> L:backend1
 ```
- 
 ### Diagrama de Secuencia
- 
 ```mermaid
 sequenceDiagram
     title Secuencia de integración - Sofia > BUS > Flexcube
- 
     actor Sofia
-    participant Dp as Datapower
+    participant Dp as Datapower Front
     participant Bus as ESB
     participant B1 as Flexcube
- 
     Sofia->>Dp: Request
     Dp->>Bus: Request
     Bus->>B1: Request
@@ -81,18 +74,15 @@ sequenceDiagram
     Bus-->>Dp: Response
     Dp-->>Sofia: Response
 ```
- 
 ### Diagrama de Componentes
- 
 ```mermaid
 graph LR
     Client[Sofia]
-    Server[Datapower]
+    Server[Datapower Front]
     Client -->| HTTPS/Soap | Server
     Server -->|SSL| SrvCreateOverdraftLineSoap_Fcd
     SrvCreateOverdraftLineSoap_Fcd -->|MQ| App1[SrvCreateOverdraftLineFlexcube]
     App1 -->|JMS| Flexcube
- 
     subgraph ESB
         SrvCreateOverdraftLineSoap_Fcd
         App1
