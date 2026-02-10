@@ -1,27 +1,23 @@
 # Servicio
-
-### *SrvReturnBalanceSettleAccGMFFcd* 
-
+ 
+### SrvCreateOverdraftLineSoap_Fcd
+ 
 ## Funcionalidad
-
-Permite hacer la devolución de Saldo GMF a clientes con cuentas saldadas o por saldar desde el canal SOFIA a través de la convivencia de los diferentes aplicativos (FC y AST) que intervienen en estos procesos.
-
+ 
+Encarga de exponer el Servicio que permite la creación de linea de sobre giro desde el canal Sofia.
+ 
 ## Ruta contrato de exposicion
-
-
-
+ 
+CreateOverdraftLine.wsdl
+ 
 ## Protocolo
-
+ 
 SOAP/HTTPS
-
+ 
 ## Repositorios servicios atomicos de la funcionalidad:
-
-[int-iib-orch-SrvReturnBalanceSettleAccGMFOrch-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-orch-SrvReturnBalanceSettleAccGMFOrch-middleware-esql/wiki)
-[int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-srv-SrvReturnBalanceSettleAccGMF-middleware-esql/wiki)
-[int-iib-srv-SrvReturnBalanceSettleAccGMFAST-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-srv-SrvReturnBalanceSettleAccGMFAST-middleware-esql/wiki)
-[int-iib-srv-SrvReturnBalanceSettleAccGMFRev-middleware-esql.wiki](https://github.com/BancoPopular/int-iib-srv-SrvReturnBalanceSettleAccGMFRev-middleware-esql/wiki)
-
-
+ 
+[iib-srv-SrvCreateOverdraftLineFlexcube](https://github.com/BancoPopular/iib-srv-SrvCreateOverdraftLineFlexcube-middleware-esql/wiki)
+ 
 ## Fecha Elaboracion
-
-12/06/25
+ 
+2026-01-28
