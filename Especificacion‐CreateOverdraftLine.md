@@ -144,7 +144,7 @@ WSDL: CreateOverdraftLine.wsdl
 | ifx:BranchId | string |  | X | Numero de Oficina del Cupo de Sobregiro |
 | ifx:Desc | string |  | X | Descripción de Línea de Sobregiro |
 | ifx:MaxAmt | decimal |  | X | Monto Limite del Cupo de Sobregiro |
-| ifx:Amt | decimal | X |  | Monto de Cupo de Sobregiro Aprobado |
+| ifx:Amt | decimal |  | X | Monto de Cupo de Sobregiro Aprobado |
 | ifx:TotalAmt | decimal |  | X | Cupo de Sobre Canje Se debe enviar siempre cero o bien omitir este campo para el cupo principal |
 | ifx:Active | string |  | X | Señal que indica si el cupo esta disponible |
 | ifx:CreatedDt | dateTime |  | X | Fecha de inicio de linea de sobregiro |
