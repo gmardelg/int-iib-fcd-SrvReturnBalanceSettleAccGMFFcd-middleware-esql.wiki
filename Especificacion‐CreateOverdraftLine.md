@@ -123,7 +123,7 @@ WSDL: CreateOverdraftLine.wsdl
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Org | string |  | X | Nombre de la Organizacion |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Name | string |  | X | Nombre del Cliente |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Version | string |  | X | Versión del aplicativo |
-| ifx:MsgRqHdr/v2:Channel | long |  | X | Nombre del canal o aplicación consumidora |
+| ifx:MsgRqHdr/v2:Channel | string |  | X | Nombre del canal o aplicación consumidora |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankIdType | string |  | X | Señal que indica la jornada Jornada normal (1), Jornada adicional (2) |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankId | string |  | X | Código del banco |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:Name | string |  | X | Nombre del Banco |
