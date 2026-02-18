@@ -119,10 +119,10 @@ WSDL: CreateOverdraftLine.wsdl
  
 | Xpath Campo | Tipo (Longitud) | Obligatorio | Opcional | Descripción |
 |-------------|-----------------|-------------|----------|-------------|
-| ifx:RqUID | string | X |  | Identificador único de la transacción |
+| ifx:RqUID | long | X |  | Identificador único de la transacción |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Org | string |  | X | Nombre de la Organizacion |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Name | string |  | X | Nombre del Cliente |
-| ifx:MsgRqHdr/ifx:ClientApp/ifx:Version | string |  | X | Versión del aplicativo |
+| ifx:MsgRqHdr/ifx:ClientApp/ifx:Version | long |  | X | Versión del aplicativo |
 | ifx:MsgRqHdr/v2:Channel | string |  | X | Nombre del canal o aplicación consumidora |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankIdType | string |  | X | Señal que indica la jornada Jornada normal (1), Jornada adicional (2) |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankId | string |  | X | Código del banco |
