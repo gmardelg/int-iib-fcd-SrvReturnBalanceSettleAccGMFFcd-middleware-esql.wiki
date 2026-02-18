@@ -220,7 +220,7 @@ WSDL: CreateOverdraftLine.wsdl
 | ifx:Status/ifx:StatusDesc | string |  | X | Descripción del estado de la consulta, si fue exitosa u ocurrió algún error |
 | ifx:Status/ifx:AdditionalStatus/ifx:StatusCode | string | X |  | Código de respuesta de la transacción en el BackEnd |
 | ifx:Status/ifx:AdditionalStatus/ifx:StatusDesc | string |  | X | Descripción de respuesta de la transacción en el BackEnd|
-| ifx:RqUID | string | X |  | Numero de la transaccion |
+| ifx:RqUID | long | X |  | Numero de la transaccion |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Org | string |  | X | Es un eco del campo Org del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Name | string |  | X | Es un eco del campo Name del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Version | string |  | X | Es un eco del campo Version del mensaje de solicitud |
