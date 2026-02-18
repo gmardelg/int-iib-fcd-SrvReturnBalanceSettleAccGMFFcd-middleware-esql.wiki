@@ -215,10 +215,10 @@ WSDL: CreateOverdraftLine.wsdl
 | Xpath : soapenv:Body/v1:CreateOverdraftLineResponse/v1:CreateOverdraftLineRs/ |
 | Xpath Campo | Tipo (Longitud) | Obligatorio | Opcional | Descripción |
 |-------------|-----------------|-------------|----------|-------------|
-| ifx:Status/ifx:StatusCode | long | X |  | Código de respuesta de transacción |
+| ifx:Status/ifx:StatusCode | string | X |  | Código de respuesta de transacción |
 | ifx:Status/ifx:Severity | string |  | X | Severidad del error |
 | ifx:Status/ifx:StatusDesc | string |  | X | Descripción del estado de la consulta, si fue exitosa u ocurrió algún error |
-| ifx:Status/ifx:AdditionalStatus/ifx:StatusCode | long | X |  | Código de respuesta de la transacción en el BackEnd |
+| ifx:Status/ifx:AdditionalStatus/ifx:StatusCode | string | X |  | Código de respuesta de la transacción en el BackEnd |
 | ifx:Status/ifx:AdditionalStatus/ifx:StatusDesc | string |  | X | Descripción de respuesta de la transacción en el BackEnd|
 | ifx:RqUID | string | X |  | Numero de la transaccion |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Org | string |  | X | Es un eco del campo Org del mensaje de solicitud |
