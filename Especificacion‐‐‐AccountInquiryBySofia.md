@@ -281,18 +281,18 @@ XPath base: soapenv:Body/v1:getAccountResponse/v1:AcctInqRs/
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankIdType | string |  | X | Es un eco del campo BankIdType del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankId | string | X |  | Es un eco del campo BankId del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefType | string | X |  | Es un eco del campo RefType del mensaje de solicitud |
-| ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefId | string |  | X | Es un eco del campo RefId del mensaje de solicitud |
+| ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefId | string | X |  | Es un eco del campo RefId del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:Name | string |  | X | Es un eco del campo Name del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchId | string |  | X | Es un eco del campo BranchId del mensaje de solicitud |
-| ifx:MsgRqHdr/v2:ClientDt | dateTime |  | X | Es un eco del campo ClientDt del mensaje de solicitud |
+| ifx:MsgRqHdr/v2:ClientDt | string |  | X | Es un eco del campo ClientDt del mensaje de solicitud |
 | ifx:MsgRqHdr/v2:IPAddr | string |  | X | Es un eco del campo IPAddr del mensaje de solicitud |
-| ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string |  | X | Es un eco del campo GovIssueIdentType del mensaje de solicitud |
-| ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:IdentSerialNum | string |  | X | Es un eco del campo IdentSerialNum del mensaje de solicitud |
+| ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string | X |  | Es un eco del campo GovIssueIdentType del mensaje de solicitud |
+| ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:IdentSerialNum | string | X |  | Es un eco del campo IdentSerialNum del mensaje de solicitud |
 | ifx:MsgRqHdr/v2:KeyAcctId | string |  | X | Es un eco del campo KeyAcctId del mensaje de solicitud |
 | ifx:MsgRqHdr/v2:Reverse | boolean | X |  | Es un eco del campo Reverse del mensaje de solicitud |
 | ifx:MsgRqHdr/v2:Language | string | X |  | Es un eco del campo Languaje del mensaje de solicitud |
-| ifx:MsgRqHdr/v2:NextDay | dateTime |  | X | Es un eco del campo NextDay del mensaje de solicitud |
-| ifx:MsgRsHdr/ifx:TxCostAmt/ifx:CurAmt/ifx:Amt | decimal |  | X | Es un eco del campo Amt del mensaje de solicitud |
+| ifx:MsgRqHdr/v2:NextDay | string |  | X | Es un eco del campo NextDay del mensaje de solicitud |
+| ifx:MsgRsHdr/ifx:TxCostAmt/ifx:CurAmt/ifx:Amt | decimal | X |  | Es un eco del campo Amt del mensaje de solicitud |
 | ifx:MsgRsHdr/ifx:TxCostAmt/ifx:CurAmt/ifx:CurCode | string |  | X | Es un eco del campo CurCode del mensaje de solicitud |
 | ifx:MsgRsHdr/ifx:EffDt | string |  | X | Es un eco del campo EffDt del mensaje de solicitud |
 | ifx:MsgRsHdr/ifx:RemainRec | boolean |  | X | Es un eco del campo RemainRec del mensaje de solicitud|
