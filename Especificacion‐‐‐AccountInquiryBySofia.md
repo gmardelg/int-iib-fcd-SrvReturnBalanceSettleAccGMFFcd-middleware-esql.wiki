@@ -281,7 +281,7 @@ XPath base: soapenv:Body/v1:getAccountResponse/v1:AcctInqRs/
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankIdType | string |  | X | Es un eco del campo BankIdType del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankId | string | X |  | Es un eco del campo BankId del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefType | string | X |  | Es un eco del campo RefType del mensaje de solicitud |
-| ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefId | string | X |  | Es un eco del campo RefId del mensaje de solicitud |
+| ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefId | string |  | X | Es un eco del campo RefId del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:Name | string |  | X | Es un eco del campo Name del mensaje de solicitud |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchId | string |  | X | Es un eco del campo BranchId del mensaje de solicitud |
 | ifx:MsgRqHdr/v2:ClientDt | dateTime |  | X | Es un eco del campo ClientDt del mensaje de solicitud |
