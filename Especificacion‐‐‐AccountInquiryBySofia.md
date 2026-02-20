@@ -204,8 +204,8 @@ XPath Base: soapenv:Body/v1:getAccountRequest/v1:AcctInqRq/
 | ifx:MsgRqHdr/v2:Reverse | boolean | X |  | Indicador de Reverso (por defecto tendrá el valor Constante false). Cuando se deba enviar un reverso manual será necesario enviar el valor true. |
 | ifx:MsgRqHdr/v2:Language | string | X |  | Idioma (por defecto tendrá el valor Constante ES). |
 | ifx:MsgRqHdr/v2:NextDay | string |  | X | Fecha del día siguiente en formato timestamp con milisegundos. |
-| ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string |  | X | Tipo de documento del cliente. |
-| ifx:CustId/ifx:GovIssueIdent/ifx:IdentSerialNum | string |  | X | Número de documento del cliente. Se debe incluir el dígito de chequeo si este aplica (si el cliente es de Tipo de identificación 3) |
+| ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string | X |  | Tipo de documento del cliente. |
+| ifx:CustId/ifx:GovIssueIdent/ifx:IdentSerialNum | string | X |  | Número de documento del cliente. Se debe incluir el dígito de chequeo si este aplica (si el cliente es de Tipo de identificación 3) |
 
 
 ### Ejemplo Mensaje de Entrada
