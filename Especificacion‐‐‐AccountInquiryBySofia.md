@@ -185,7 +185,7 @@ XPath Base: soapenv:Body/v1:getAccountRequest/v1:AcctInqRq/
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankIdType | string |  | X | Señal que indica la jornada. Jornada normal (1), Jornada adicional (2) |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankId | string | X |  | Código Banco. Constante 0002 |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefType | string | X |  | Etiqueta asociada a datos de Referencia. |
-| ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefId | string |  | X | Valor asociado a datos de Referencia. |
+| ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefId | string | X |  | Valor asociado a datos de Referencia. |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:Name | string |  | X | Nombre del Banco. |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchId | string |  | X | Identificador de la Oficina donde se realizó la solicitud (campo requerido por el Back-end y para efecto de trazabilidad). |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchName | string |  | X | Nombre de la Oficina. |
@@ -193,17 +193,17 @@ XPath Base: soapenv:Body/v1:getAccountRequest/v1:AcctInqRq/
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:StateProv | string |  | X | Estado / Provincia / Departamento. |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:PostalCode | string |  | X | Código Postal. |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:Country | string |  | X | País. |
-| ifx:MsgRqHdr/v2:ClientDt | dateTime |  | X | Fecha y hora en que se realiza la transacción, con formato timestamp con milisegundos. |
+| ifx:MsgRqHdr/v2:ClientDt | string |  | X | Fecha y hora en que se realiza la transacción, con formato timestamp con milisegundos. |
 | ifx:MsgRqHdr/v2:IPAddr | string |  | X | IP desde donde se consume el servicio. |
 | ifx:MsgRqHdr/v2:SessKey | string |  | X | Clave. |
 | ifx:MsgRqHdr/ifx:UserId/ifx:CustPermId | string |  | X | Id permanente del Usuario |
 | ifx:MsgRqHdr/ifx:UserId/ifx:CustLoginId | string |  | X | Id login usuario |
-| ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string |  | X | Tipo de documento del usuario u operador que consume el servicio. |
-| ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:IdentSerialNum | string |  | X | Número de documento del operador que consume el servicio. |
+| ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string | X |  | Tipo de documento del usuario u operador que consume el servicio. |
+| ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:IdentSerialNum | string | X |  | Número de documento del operador que consume el servicio. |
 | ifx:MsgRqHdr/v2:KeyAcctId | string |  | X | Valor señal de supervisión. Puede tomar los valores SI(1) o NO(2) |
 | ifx:MsgRqHdr/v2:Reverse | boolean | X |  | Indicador de Reverso (por defecto tendrá el valor Constante false). Cuando se deba enviar un reverso manual será necesario enviar el valor true. |
 | ifx:MsgRqHdr/v2:Language | string | X |  | Idioma (por defecto tendrá el valor Constante ES). |
-| ifx:MsgRqHdr/v2:NextDay | dateTime |  | X | Fecha del día siguiente en formato timestamp con milisegundos. |
+| ifx:MsgRqHdr/v2:NextDay | string |  | X | Fecha del día siguiente en formato timestamp con milisegundos. |
 | ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string |  | X | Tipo de documento del cliente. |
 | ifx:CustId/ifx:GovIssueIdent/ifx:IdentSerialNum | string |  | X | Número de documento del cliente. Se debe incluir el dígito de chequeo si este aplica (si el cliente es de Tipo de identificación 3) |
 
