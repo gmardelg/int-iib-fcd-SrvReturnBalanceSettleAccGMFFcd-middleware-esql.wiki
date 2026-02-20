@@ -296,8 +296,8 @@ XPath base: soapenv:Body/v1:getAccountResponse/v1:AcctInqRs/
 | ifx:MsgRsHdr/ifx:TxCostAmt/ifx:CurAmt/ifx:CurCode | string |  | X | Es un eco del campo CurCode del mensaje de solicitud |
 | ifx:MsgRsHdr/ifx:EffDt | string |  | X | Es un eco del campo EffDt del mensaje de solicitud |
 | ifx:MsgRsHdr/ifx:RemainRec | boolean |  | X | Es un eco del campo RemainRec del mensaje de solicitud|
-| ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string |  | X | Es un eco del campo GovIssueIdenType del mensaje de solicitud |
-| ifx:CustId/ifx:GovIssueIdent/ifx:IdentSerialNum | string |  | X | Es un eco del campo IdentSerialNum del mensaje de solicitud|
+| ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string | X |  | Es un eco del campo GovIssueIdenType del mensaje de solicitud |
+| ifx:CustId/ifx:GovIssueIdent/ifx:IdentSerialNum | string | X |  | Es un eco del campo IdentSerialNum del mensaje de solicitud|
 | ifx:BranchId | string |  | X | Oficina de Vinculación |
 | ifx:ProductId[]/ifx:AccountNumber | string |  | X | Número de cuenta |
 | ifx:ProductId[]/ifx:ClientID | string |  | X | Número de cliente Flexcube |
