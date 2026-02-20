@@ -185,7 +185,7 @@ XPath Base: soapenv:Body/v1:getAccountRequest/v1:AcctInqRq/
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankIdType | string |  | X | Señal que indica la jornada. Jornada normal (1), Jornada adicional (2) |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankId | string | X |  | Código Banco. Constante 0002 |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefType | string | X |  | Etiqueta asociada a datos de Referencia. |
-| ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefId | string | X |  | Valor asociado a datos de Referencia. |
+| ifx:MsgRqHdr/ifx:BankInfo/ifx:RefInfo/ifx:RefId | string |  | X | Valor asociado a datos de Referencia. |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:Name | string |  | X | Nombre del Banco. |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchId | string |  | X | Identificador de la Oficina donde se realizó la solicitud (campo requerido por el Back-end y para efecto de trazabilidad). |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchName | string |  | X | Nombre de la Oficina. |
