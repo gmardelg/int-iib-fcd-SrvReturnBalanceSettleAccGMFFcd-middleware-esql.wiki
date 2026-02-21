@@ -262,7 +262,7 @@ XPath base: soapenv:Body/v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs
 | ifx:MsgRqHdr/v2:Reverse | boolean | X |  | Es un eco del campo Reverse del mensaje de solicitud.(False) |
 | ifx:MsgRqHdr/v2:Language | string | X |  |  Es un eco del campo Language del mensaje de solicitud. |
 | ifx:MsgRqHdr/v2:NextDay | dateTime |  | X | Es un eco del campo NextDay del mensaje de solicitud.  |
-| ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string | X |  | Es un eco del campo GovIssueIdentType del mensaje de solicitud. |
+| ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string | X |  |  |
 | ifx:CustId/ifx:GovIssueIdent/ifx:IdentSerialNum | string | X |  | Es un eco del campo IdentSerialNum del mensaje de solicitud. |
  
  
