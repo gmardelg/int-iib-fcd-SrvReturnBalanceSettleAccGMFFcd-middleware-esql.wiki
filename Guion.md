@@ -18,6 +18,8 @@
 
 ### Guion de montaje para el paso entre ambientes del Banco Popular para el requerimiento que corresponde al servicio de SrvReturnBalanceSettleAccGMFFcd, Devolución de saldo GMF a clientes con cuentas saldadas o por saldar .
 
+
+
 ## Glosario
 
 NOTA: Para la correcta ejecución de los comandos que hacen parte del guión de montaje y sus anexos, se debe realizar el reemplazo de las siguientes palabras clave con el valor adecuado para cada ambiente:
@@ -51,12 +53,12 @@ Para el montaje de los servicios de SrvReturnBalanceSettleAccGMFFcd que cubren l
 
 |Componente|Descripción|Ruta del Guion de instalación|Servidor de Integración en el cual desplegar|
 | :-: | :-: | :-: | :-: |
-|<p>GlobalCacheJava</p><p>GlobalCache</p>|Librerías comunes de la nueva arquitectura| svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTO_CORE/FABRICA/ASSIST/Commons_IBUS10/GlobalCache|CANALES<br>CANALES|
-|Commons |Librerías comunes de la nueva arquitectura| svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTO_CORE/FABRICA/ASSIST/Commons_IBUS10/Commons|CANALES|
+|<p>GlobalCacheJava</p><p>GlobalCache</p>|Librerías comunes de la nueva arquitectura| svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTO_CORE/FABRICA/ASSIST/Commons_IBUS10/GlobalCache||
+|Commons |Librerías comunes de la nueva arquitectura| svn://10.200.156.33/REPOSITORIO_SISTEMAS_INTEGRACION/BUS/PROYECTO_CORE/FABRICA/ASSIST/Commons_IBUS10/Commons||
 
 - Cada archivo .bar generado se debe configurar con 25 instancias adicionales.
 - Para realizar la instalación se debe validar que el directorio donde se requieran colocar los archivos ejecutables, tenga permisos de ejecución del usuario mqsi.
-- El componente se debe desplegar en el grupo de ejecución: NombreGrupoEjecucion
+- El componente se debe desplegar en el grupo de ejecución: 
 
 
 ## Configuración de Objetos MQ
@@ -73,7 +75,7 @@ runmqsc QMNAME  < /FOLDERPATH/MQ-SrvReturnBalanceSettleAccGMFFcd.mq |tee MQ-SrvR
 runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMFFcd.mq |tee MQ\_Verify-SrvReturnBalanceSettleAccGMFFcd.log
 
 1. Verificar que los dos scripts no generen errores.
-1. Descargar los archivos MQ-SrvReturnBalanceSettleAccGMFFcd.log y MQ\_Verify-SrvReturnBalanceSettleAccGMFFcd.log que se generen en el punto 2 como soporte de evidencias del despliegue.
+1. Descargar los archivos MQ-SrvReturnBalanceSettleAccGMFFcd.log y MQ\_Verify-SrvReturnBalanceSettleAccGMFFcd.log que se generan en el punto 2 como soporte de evidencias del despliegue.
 
 ## Configuración Base de Datos
 
@@ -83,7 +85,26 @@ N/A
 
 ## Despliegue de Componente de Configuración en WSRR
 
-N/A
+Ingresar a WSRRURL con WSRRUSER y cargar el documento XML en la opción de Documentos XML en WSRR (véase siguiente figura).
+
+Cargar o realizar upload de los archivos de configuración ubicados en la ruta /FOLDERPATH/Config y completar la información solicitada con los siguientes datos:
+
+|Name| addRtnBcSettleAccGMF.xml |
+| - | - |
+|Description|Devolucion de Saldos GMF|
+|Namespace|N/A|
+|Version|1\.0|
+
+Antes de realizar el cargue de Archivo(s) de Configuración de cada servicio/operación, se sugiere validar su contenido -Archivos de Configuración ubicados en la ruta especificada en el numeral 2.1 del presente documento- por si se debe ajustar los valores de los parámetros requeridos para el consumo del respectivo servicio específico de acuerdo con el ambiente (QA y Producción). 
+
+para el caso puntual del archivo de configuración QuerySecureCustomerData.xml habría que ajustar las propiedades.
+
+|Ambiente|Propiedad|
+| - | - |
+|MPG o WSP| mpg.iib.to.ast.gmf.lgy.int |
+|Desarrollo|https://10.213.130.25:55639|
+|QA||
+|PRD||
 
 ## Despliegue de los Componentes de la Solución
 
