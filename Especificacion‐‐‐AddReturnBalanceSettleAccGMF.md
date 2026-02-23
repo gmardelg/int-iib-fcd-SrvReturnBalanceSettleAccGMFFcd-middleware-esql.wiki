@@ -20,7 +20,7 @@
 
 ## Introducción
 
-### Información General
+### Informacion General
 
 | Nombre Servicio  | ReturnBalanceSettleAccGMF  |
 |---|---|
