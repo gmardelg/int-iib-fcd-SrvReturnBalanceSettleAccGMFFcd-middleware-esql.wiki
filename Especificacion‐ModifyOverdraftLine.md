@@ -1,14 +1,14 @@
 # Tabla de Contenido
- 
+
 - [Introduccion](#introduccion)
   - [Informacion General](#informacion-general)
- 
+
 - [Descripcion del Servicio](#descripcion-del-servicio)
   - [Diagrama de Integracion](#diagrama-de-integracion)
   - [Diagrama de Secuencia](#diagrama-de-secuencia)
   - [Diagrama de Componentes](#diagrama-de-componentes)
   - [Descripcion del Diagrama de interaccion de Componentes](#descripcion-del-diagrama-de-interaccion-de-componentes)
- 
+
 - [Especificacion Detallada del Servicio](#especificacion-detalada-del-servicio)
   - [Descripcion Mensaje de Entrada](#descripcion-mensaje-de-entrada)
   - [Ejemplo Mensaje de Entrada](#ejemplo-mensaje-de-entrada)
@@ -16,15 +16,16 @@
   - [Ejemplo Mensaje de Respuesta Exitosa](#ejemplo-mensaje-de-respuesta-exitosa)
   - [Ejemplo Mensaje de Respuesta Error de Negocio](#ejemplo-mensaje-de-respuesta-error-de-negocio)
   - [Codigos IFX de respuesta y error](#codigos-ifx-de-respuesta-y-error)
- 
- 
+
+
 ## Introduccion
- 
+
 ### Informacion General
- 
+
 | Nombre Servicio  | SrvOverdraftLine_ModifyOverdraftLine |
 |---|---|
-| Nombre Tecnico | SrvModifyOverdraftLineFlexcube<br>SrvModifyOverdraftLineSoap_Fcd |
+| Nombre Tecnico | SrvModifyOverdraftLineFlexcube
+SrvModifyOverdraftLineSoap_Fcd |
 | Operaciones del Servicio | ModifyOverdraftLine  |
 | Contexto del Servicio | /prodschnsmngt/SSL/ModifyOverdraftLine |
 | Proyecto  | Lineas de Sobregiro |
@@ -34,16 +35,16 @@
 | Contiene Reverso Automatico | No |
 | Contiene Orquestaciones | No |
 | Tiene mas de un componente simple | No |
- 
+
 ## Descripcion del Servicio
- 
+
 Servicio encargado de Modificacion de las lineas de sobregiro desde el canal Sofia
- 
+
 ### Diagrama de Arquitectura
- 
+
 ```mermaid
 architecture-beta
- 
+
    
     group banco_popular(cloud)[BANCO POPULAR]
     group backends(cloud)[Backend] in banco_popular
@@ -56,25 +57,25 @@ architecture-beta
     service auditoria(database)[BD Auditoria] in integracion
     service wsrr(disk)[WSRR] in integracion
     service backend1(cloud)[Flexcube] in backends
- 
+
     canal1:R --> L:dp_front
     dp_front:B --> T:bus
     bus:L --> R:auditoria
     bus:B --> T:wsrr
     bus:R --> L:backend1
 ```
- 
+
 ### Diagrama de Secuencia
- 
+
 ```mermaid
 sequenceDiagram
     title Secuencia de integracion - Sofia > BUS > Flexcube
- 
+
     actor Sofia
     participant Dp as Datapower Front
     participant Bus as ESB
     participant B1 as Flexcube
- 
+
     Sofia->>Dp: Request
     Dp->>Bus: Request
     Bus->>B1: LSFacilityService_FacilityModify
@@ -82,9 +83,9 @@ sequenceDiagram
     Bus-->>Dp: Response
     Dp-->>Sofia: Response
 ```
- 
+
 ### Diagrama de Componentes
- 
+
 ```mermaid
 graph LR
     Client[Sofia]
@@ -93,25 +94,25 @@ graph LR
     Server -->|SSL| SrvModifyOverdraftLineSoap_Fcd
     SrvModifyOverdraftLineSoap_Fcd -->|MQ| App1[SrvModifyOverdraftLineFlexcube]
     App1 -->|JMS| Flexcube
- 
+
     subgraph ESB
         SrvModifyOverdraftLineSoap_Fcd
         App1
     end
 ```
- 
+
 ### Descripcion del Diagrama de interaccion de Componentes
 | Tipo  | Nombre | Descripcion |
 |---|---|---|
 | Fachada | SrvModifyOverdraftLineSoap_Fcd | Encargada de exponer la Modificacion de las lineas de sobregiro desde el canal Sofia |
 | Atomico | SrvModifyOverdraftLineFlexcube | Encargada de la logica y comunicacion con Flexcube |
- 
- 
+
+
 ## Especificacion Detallada del Servicio
 ### Descripcion Mensaje de Entrada
- 
+
 WSDL: ModifyOverdraftLine.wsdl
- 
+
 ### Tabla de Campos XML
 XPath base: soapenv:Body/v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/
 |  Campo | Tipo (Longitud) | Obligatorio | Opcional | Descripcion |
@@ -140,12 +141,12 @@ XPath base: soapenv:Body/v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/
 | ifx:CurCode | string |  | X | Codigo de Serie de Linea de Sobregiro |
 | ifx:MaxAmt | Decimal |  | X | Monto Limite del Cupo de Sobregiro |
 | ifx:Amt | Decimal |  | X | Monto de Cupo de Sobregiro Aprobado |
- 
- 
+
+
 ### Ejemplo Mensaje de Entrada
 ```xml
-<soapenv:Envelope xmlns:soapenv="[http://schemas.xmlsoap.org/soap/envelope/"](http://schemas.xmlsoap.org/soap/envelope/%22)
-xmlns:v1="urn://grupoaval.com/prodschnsmngt/v1/"
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+xmlns:v1="urn://grupoaval.com/prodschnsmngt/v1/" 
 xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
    <soapenv:Header/>
    <soapenv:Body>
@@ -236,7 +237,7 @@ xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v
    </soapenv:Body>
 </soapenv:Envelope>
 ```
- 
+
 ### Descripcion Mensaje de Salida
 ### Tabla de Campos XML - Respuesta
 XPath base: soapenv:Body/v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs/
@@ -262,13 +263,13 @@ XPath base: soapenv:Body/v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs
 | ifx:MsgRqHdr/v2:Reverse | boolean | X |  | Es un eco del campo Reverse del mensaje de solicitud.(False) |
 | ifx:MsgRqHdr/v2:Language | string | X |  |  Es un eco del campo Language del mensaje de solicitud. |
 | ifx:MsgRqHdr/v2:NextDay | dateTime |  | X | Es un eco del campo NextDay del mensaje de solicitud.  |
-| ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string | X |  | test |
+| ifx:CustId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string | X |  | Es un eco del campo GovIssueIdentType del mensaje de solicitud. |
 | ifx:CustId/ifx:GovIssueIdent/ifx:IdentSerialNum | string | X |  | Es un eco del campo IdentSerialNum del mensaje de solicitud. |
- 
- 
+
+
 ### Ejemplo Mensaje de Respuesta Exitosa
 ```xml
-<soapenv:Envelope xmlns:soapenv="[http://schemas.xmlsoap.org/soap/envelope/"](http://schemas.xmlsoap.org/soap/envelope/%22)>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
    <soapenv:Body>
       <NS1:ModifyOverdraftLineResponse xmlns:NS1="urn://grupoaval.com/prodschnsmngt/v1/">
          <v1:ModifyOverdraftLineRs xmlns:v1="urn://grupoaval.com/prodschnsmngt/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
@@ -358,10 +359,10 @@ XPath base: soapenv:Body/v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs
    </soapenv:Body>
 </soapenv:Envelope>
 ```
- 
+
 ### Ejemplo Mensaje de Respuesta Error de Negocio
 ```xml
-<soapenv:Envelope xmlns:soapenv="[http://schemas.xmlsoap.org/soap/envelope/"](http://schemas.xmlsoap.org/soap/envelope/%22)>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
    <soapenv:Body>
       <NS1:ModifyOverdraftLineResponse xmlns:NS1="urn://grupoaval.com/prodschnsmngt/v1/">
          <v1:ModifyOverdraftLineRs xmlns:v1="urn://grupoaval.com/prodschnsmngt/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
@@ -454,15 +455,15 @@ XPath base: soapenv:Body/v1:ModifyOverdraftLineResponse/v1:ModifyOverdraftLineRs
    </soapenv:Body>
 </soapenv:Envelope>
 ```
- 
+
 ### Codigos IFX de respuesta y error
-| Codigo  | Severidad | Descripcion  |
+| Codigo  | Severidad | Descripcion  | 
 |:-------------:|:-------------:|-------------|
 | 0     | info     | Transaccion Exitosa |
 | 100      | error     | No es posible procesar la transaccion. Comuniquese con la entidad |
- 
+
 ### Codigos HTTP de respuesta:
-| Codigo  | Descripcion  |
+| Codigo  | Descripcion  | 
 |:-------------:|-------------|
 | 200     | Transaccion Exitosa |
-| 500      | Error interno en el servidor |
+| 500    | Error interno en el servidor |
