@@ -33,7 +33,7 @@
 | Contiene Reverso Manual | No |
 | Contiene Reverso Automático | Si |
 | Contiene Orquestaciones | Si |
-| Tiene más de un componente simple | No |
+| Tiene más de un componente simple | Si |
 
 ## Descripción del Servicio
 
