@@ -117,8 +117,8 @@ WSDL: ModifyOverdraftLine.wsdl
 XPath base: soapenv:Body/v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/
 |  Campo | Tipo (Longitud) | Obligatorio | Opcional | Descripcion |
 |-------------|-----------------|-------------|----------|-------------|
-| ifx:RqUID | string | X |  | Identificador unico de la transaccion |
-| ifx:MsgRqHdr/ifx:ClientApp/ifx:Org | string |  | X | Nombre de la Organizacion |
+| ifx:RqUID | string | X | X | Identificador unico de la transaccion |
+| ifx:MsgRqHdr/ifx:ClientApp/ifx:Org | string | X | X | Nombre de la Organizacion |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Name | string |  | X | Nombre del Cliente |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Version | string |  | X | Version del aplicativo |
 | ifx:MsgRqHdr/v2:Channel | string |  | X | Nombre del canal o aplicacion consumidora  |
