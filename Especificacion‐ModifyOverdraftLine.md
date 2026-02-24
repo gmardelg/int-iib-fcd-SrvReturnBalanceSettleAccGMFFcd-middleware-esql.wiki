@@ -117,15 +117,15 @@ WSDL: ModifyOverdraftLine.wsdl
 XPath base: soapenv:Body/v1:ModifyOverdraftLineRequest/v1:ModifyOverdraftLineRq/
 |  Campo | Tipo (Longitud) | Obligatorio | Opcional | Descripcion |
 |-------------|-----------------|-------------|----------|-------------|
-| ifx:RqUID | string | X | X | Identificador unico de la transaccion |
-| ifx:MsgRqHdr/ifx:ClientApp/ifx:Org | string | X | X | Nombre de la Organizacion |
+| ifx:RqUID | string | X |  | Identificador unico de la transaccion |
+| ifx:MsgRqHdr/ifx:ClientApp/ifx:Org | string | X |  | Nombre de la Organizacion |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Name | string |  | X | Nombre del Cliente |
 | ifx:MsgRqHdr/ifx:ClientApp/ifx:Version | string |  | X | Version del aplicativo |
 | ifx:MsgRqHdr/v2:Channel | string |  | X | Nombre del canal o aplicacion consumidora  |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankIdType | string |  | X | Señal que indica la jornada Jornada normal (1), Jornada adicional (2) |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:BankId | string | X |  | Codigo del banco |
 | ifx:MsgRqHdr/ifx:BankInfo/ifx:Name | string |  | X | Nombre del Banco |
-| ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchId | string |  |  | Codigo de la Oficina |
+| ifx:MsgRqHdr/ifx:BankInfo/ifx:BranchId | string | X |  | Codigo de la Oficina |
 | ifx:MsgRqHdr/v2:ClientDt | dateTime |  | X | Fecha en que se realiza la transaccion, con formato timestamp con milisegundos |
 | ifx:MsgRqHdr/v2:IPAddr | string |  | X | IP de donde se consume el servicio |
 | ifx:MsgRqHdr/ifx:UserId/ifx:GovIssueIdent/ifx:GovIssueIdentType | string | X |  | Tipo de documento |
