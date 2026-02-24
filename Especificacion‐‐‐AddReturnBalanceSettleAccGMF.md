@@ -32,8 +32,8 @@
 | Proveedor (Backend) | Flexcube y AST |
 | Contiene Reverso Manual | No |
 | Contiene Reverso Automático | Si |
-| Contiene Orquestaciones | No |
-| Tiene más de un componente simple | Si |
+| Contiene Orquestaciones | Si |
+| Tiene más de un componente simple | No |
 
 ## Descripción del Servicio
 
