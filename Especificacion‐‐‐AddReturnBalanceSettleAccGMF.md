@@ -30,7 +30,7 @@
 | Proyecto  | GMF |
 | Consumidor (Frontend)  | SOFIA |
 | Proveedor (Backend) | Flexcube y AST |
-| Contiene Reverso Manual | No |
+| Contiene Reverso Manual | Si |
 | Contiene Reverso Automático | Si |
 | Contiene Orquestaciones | Si |
 | Tiene más de un componente simple | Si |
