@@ -14,7 +14,7 @@ SrvUpdateContactAccountAST.yaml
 
 JSON/HTTPS
 
-## Repositorios servicios atómicos de la funcionalidad:
+## Repositorios servicios atomicos de la funcionalidad
 
 [iib-srv-SrvUpdateContactAccountAST-middleware-esql/wiki](https://github.com/BancoPopular/iib-srv-SrvUpdateContactAccountAST-middleware-esql/wiki)
 
