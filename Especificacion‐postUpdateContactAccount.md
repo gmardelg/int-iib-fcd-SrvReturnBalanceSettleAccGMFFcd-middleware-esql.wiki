@@ -82,13 +82,13 @@ sequenceDiagram
     participant DP_EXT as DP-EXT-BPOP
     participant BUS as BUS (IIB)
     participant DP_INT as DP-INT-BPOP
-    participant flexcube
+    participant AST
     
     ADL->>DP_EXT: Modificar contacto
     DP_EXT->>BUS: Servicio: SrvUpdateContactAccountAST <br/>Operación: postUpdateContactAccount
     BUS->>DP_INT: updateContact
-    DP_INT->>flexcube: updateContact
-    flexcube-->>DP_INT: return
+    DP_INT->>AST: updateContact
+    AST-->>DP_INT: return
     DP_INT-->>BUS: return
     BUS-->>DP_EXT: return
     DP_EXT-->>ADL: return
