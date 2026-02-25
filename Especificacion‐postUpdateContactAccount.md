@@ -87,8 +87,8 @@ sequenceDiagram
     ADL->>DP_EXT: Modificar contacto
     DP_EXT->>BUS: Servicio: SrvUpdateContactAccountAST <br/>Operación: postUpdateContactAccount
     BUS->>DP_INT: updateContact
-    DP_INT->>AST: updateContact
-    AST-->>DP_INT: return
+    DP_INT->>flexcube: updateContact
+    flexcube-->>DP_INT: return
     DP_INT-->>BUS: return
     BUS-->>DP_EXT: return
     DP_EXT-->>ADL: return
