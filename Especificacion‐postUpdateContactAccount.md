@@ -88,7 +88,7 @@ sequenceDiagram
     DP_EXT->>BUS: Servicio: SrvUpdateContactAccountAST <br/>Operación: postUpdateContactAccount
     BUS->>DP_INT: updateContact
     DP_INT->>flexcube: updateContact
-    felxcube-->>DP_INT: return
+    flexcube-->>DP_INT: return
     DP_INT-->>BUS: return
     BUS-->>DP_EXT: return
     DP_EXT-->>ADL: return
