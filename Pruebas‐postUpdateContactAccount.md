@@ -700,7 +700,7 @@
       <details>
       Traza del Servicio:<br/>
       <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-
+      &lt;Sin Traza&gt;
       </details>
       </td>
     </tr>
