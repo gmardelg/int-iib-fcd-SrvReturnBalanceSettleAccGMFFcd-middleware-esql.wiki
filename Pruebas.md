@@ -10,7 +10,7 @@
     <tr>
       <td colspan="3">
         URL de prueba:
-        https://10.200.157.5:9023/accounts/SSL/ReturnBalanceSettleAccGMF
+         <a href="#">https://10.200.157.5:9023/accounts/SSL/ReturnBalanceSettleAccGMF</a>
       </td>
       <th>ESTADO PRUEBA</th>
       <th>OBSERVACIONES</th>
