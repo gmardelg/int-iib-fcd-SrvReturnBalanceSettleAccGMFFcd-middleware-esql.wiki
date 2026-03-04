@@ -1092,7 +1092,7 @@
                   &lt;ifx:StatusCode&gt;2667&lt;/ifx:StatusCode&gt;
                   &lt;ifx:ServerStatusCode&gt;2667&lt;/ifx:ServerStatusCode&gt;
                   &lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;
-                  &lt;ifx:StatusDesc&gt;Failed to put message :  - co.com.bancopopular.fcd.ReturnBalanceSettleAccGMFFcdWS_REQ.RLGetConfigParams -  - Caught exception and rethrowing -  - co.com.bancopopular.fcd.ReturnBalanceSettleAccGMFFcdWS_REQ.MQOUT.GENERIC.SRV.REQ -  - Single error whilst putting to a queue -  - co.com.bancopopular.fcd.ReturnBalanceSettleAccGMFFcdWS_REQ.MQOUT.GENERIC.SRV.REQ -  - Failed to put message -  - -1 -  - MQW102 -  - 2051 -  - WMBDEVBP -  - MQINP.RTNBALANCESETTLEACC.ORCH.REQ -  - co.com.bancopopular.fcd.ReturnBalanceSettleAccGMFFcdWS_REQ.MQOUT.GENERIC.SRV.REQ -&lt;/ifx:StatusDesc&gt;
+                  &lt;ifx:StatusDesc&gt;Failed to put message :  &lt;/ifx:StatusDesc&gt;
                &lt;/ifx:AdditionalStatus&gt;
             &lt;/ifx:Status&gt;
             &lt;ifx:RqUID&gt;1743631141714&lt;/ifx:RqUID&gt;
