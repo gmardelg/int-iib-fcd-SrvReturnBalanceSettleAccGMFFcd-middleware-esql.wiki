@@ -97,7 +97,7 @@ sequenceDiagram
     participant DPE_BPOP as DATAPOWER EXTERNO
     participant BUS as BUS BPOP
     participant FLEXCUBE
-    participant MONITOR
+
     participant RDM 
 
     CANAL->>DPE_BPOP: Servicio: SrvFundsTransferSPIOnUs <br> Operación: postTransfersSPIOnUs <br><br> Inicio Transacción 
@@ -108,13 +108,13 @@ sequenceDiagram
     FLEXCUBE-->>BUS: Si Tx es Success
     BUS-->>DPE_BPOP: Respuesta hacia el canal
     DPE_BPOP-->>CANAL: Respuesta hacia el canal
-    BUS->>MONITOR: Reporte a Monitor
+
 
     alt Tx es != Success
         FLEXCUBE-->>BUS: Si Tx es != Success
         BUS-->>DPE_BPOP: Respuesta hacia el canal
         DPE_BPOP-->>CANAL: Respuesta hacia el canal
-        BUS->>MONITOR: Reporte a Monitor        
+     
     end 
     
     alt Tx es Time Out
@@ -123,7 +123,7 @@ sequenceDiagram
         FLEXCUBE-->>BUS: Respuesta ReverseTransaction
         BUS-->>DPE_BPOP: Respuesta hacia el canal
         DPE_BPOP-->>CANAL: Respuesta hacia el canal
-        BUS->>MONITOR: Reporte a Monitor        
+      
     end
 ```
 
