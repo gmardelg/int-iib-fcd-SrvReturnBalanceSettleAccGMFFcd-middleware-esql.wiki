@@ -72,7 +72,6 @@ architecture-beta
     service rdm_back(database)[RDM] in backends
     service fc_back(server)[Flexcube] in backends
     service mon_back(server)[Monitor] in backends
-    service ast_back(server)[AST] in backends
     
     
     canal1:R <--> L:api_connect 
@@ -86,7 +85,7 @@ architecture-beta
     bus:R <--> L:rdm_back
     bus:R <--> L:fc_back
     bus:R <--> L:mon_back
-    bus:R <--> L:ast_back
+
 ```
 ---
 
