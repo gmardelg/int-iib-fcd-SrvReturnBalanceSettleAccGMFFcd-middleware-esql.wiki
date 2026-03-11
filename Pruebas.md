@@ -1,1149 +1,807 @@
-## CP01 - EXITOSO SE
-
+## CP01 - EXITOSO
+ 
 <table border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th rowspan="2">ID<br>CasoPrueba</th>
-      <th colspan="3">Caso de Prueba – Exitoso</th>
-      <th colspan="2">Fecha de Ejecución : 02/04/2025</th>
-    </tr>
-    <tr>
-      <td colspan="3">
+<thead>
+<tr>
+<th rowspan="2">ID<br>CasoPrueba</th>
+<th colspan="3">Caso de Prueba – Exitoso</th>
+<th colspan="2">Fecha de Ejecución : 06/03/2026</th>
+</tr>
+<tr>
+<td colspan="3">
         URL de prueba:
-         <a href="#">https://10.200.157.5:9023/accounts/SSL/ReturnBalanceSettleAccGMF</a>
-      </td>
-      <th>ESTADO PRUEBA</th>
-      <th>OBSERVACIONES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="2">1</td>
-      <td rowspan="2">
-      <details>
+<a href="#">[https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact</a>](https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact%3C/a%3E)
+</td>
+<th>ESTADO PRUEBA</th>
+<th>OBSERVACIONES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="2">1</td>
+<td rowspan="2">
+<details>
         Mensaje inyectado por SoapUI:<br/>
-        <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-   &lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-      &lt;soapenv:Header/&gt;
-      &lt;soapenv:Body&gt;
-         &lt;v1:addRtnBcSettleAccGMFRequest&gt;
-            &lt;v1:RtnBcSettleAccGMFRq&gt;
-            &lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;202504021589640&lt;/ifx:RqUID&gt;
-            &lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-               &lt;ifx:ClientApp&gt;
-                  &lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-                  &lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-                  &lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-               &lt;/ifx:ClientApp&gt;
-               &lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;
-               &lt;ifx:BankInfo&gt;
-                  &lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-                  &lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-                  &lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-               &lt;/ifx:BankInfo&gt;
-               &lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-               &lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;
-               &lt;ifx:UserId&gt;
-                  &lt;ifx:GovIssueIdent&gt;
-                     &lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-                     &lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-                  &lt;/ifx:GovIssueIdent&gt;
-               &lt;/ifx:UserId&gt;
-               &lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;
-               &lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;
-               &lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-            &lt;/ifx:MsgRqHdr&gt;
-            &lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-               &lt;ifx:GovIssueIdent&gt;
-                  &lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-                  &lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-               &lt;/ifx:GovIssueIdent&gt;
-            &lt;/ifx:CustId&gt;
-               &lt;ifx:ProductId&gt;
-                  &lt;ifx:Concept&gt;SE&lt;/ifx:Concept&gt;
-                  &lt;ifx:AccountNumber&gt;500800124811&lt;/ifx:AccountNumber&gt;
-                  
-                  &lt;ifx:Amt&gt;1000&lt;/ifx:Amt&gt;
-               &lt;/ifx:ProductId&gt;
-            &lt;/v1:RtnBcSettleAccGMFRq&gt;
-         &lt;/v1:addRtnBcSettleAccGMFRequest&gt;
-      &lt;/soapenv:Body&gt;
-   &lt;/soapenv:Envelope&gt;
-        </pre>
-        </details>
-      </td>
-      <td>Mensaje de Respuesta</td>
-      <td>
-      <details>
-      Mensaje de Respuesta por SOAPUI: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"&gt;
-   &lt;soapenv:Body&gt;
-      &lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
-         &lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-            &lt;ifx:Status&gt;
-               &lt;ifx:StatusCode&gt;0&lt;/ifx:StatusCode&gt;
-               &lt;ifx:Severity&gt;Info&lt;/ifx:Severity&gt;
-               &lt;ifx:StatusDesc&gt;Transaccion Exitosa&lt;/ifx:StatusDesc&gt;
-               &lt;ifx:AdditionalStatus&gt;
-                  &lt;ifx:StatusCode&gt;03&lt;/ifx:StatusCode&gt;
-                  &lt;ifx:StatusDesc&gt;GW-SAV-03::La transacción ha finalizado correctamente&lt;/ifx:StatusDesc&gt;
-               &lt;/ifx:AdditionalStatus&gt;
-            &lt;/ifx:Status&gt;
-            &lt;ifx:RqUID&gt;202504021589640&lt;/ifx:RqUID&gt;
-            &lt;ifx:MsgRqHdr&gt;
-               &lt;ifx:ClientApp&gt;
-                  &lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-                  &lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-                  &lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-               &lt;/ifx:ClientApp&gt;
-               &lt;v2:Channel&gt;CANALES&lt;/v2:Channel&gt;
-               &lt;ifx:BankInfo&gt;
-                  &lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-                  &lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-                  &lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-               &lt;/ifx:BankInfo&gt;
-               &lt;v2:ClientDt&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-               &lt;v2:IPAddr&gt;1&lt;/v2:IPAddr&gt;
-               &lt;ifx:UserId&gt;
-                  &lt;ifx:GovIssueIdent&gt;
-                     &lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-                     &lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-                  &lt;/ifx:GovIssueIdent&gt;
-               &lt;/ifx:UserId&gt;
-               &lt;v2:Reverse&gt;false&lt;/v2:Reverse&gt;
-               &lt;v2:Language&gt;ES&lt;/v2:Language&gt;
-               &lt;v2:NextDay&gt;2025-04-15T09:48:27.868004-05:00&lt;/v2:NextDay&gt;
-            &lt;/ifx:MsgRqHdr&gt;
-            &lt;ifx:MsgRsHdr&gt;
-               &lt;ifx:TxCostAmt&gt;
-                  &lt;ifx:CurAmt&gt;
-                     &lt;ifx:Amt&gt;0&lt;/ifx:Amt&gt;
-                     &lt;ifx:CurCode&gt;COP&lt;/ifx:CurCode&gt;
-                  &lt;/ifx:CurAmt&gt;
-               &lt;/ifx:TxCostAmt&gt;
-               &lt;ifx:EffDt&gt;2025-04-15T09:48:27.868004-05:00&lt;/ifx:EffDt&gt;
-               &lt;ifx:RemainRec&gt;false&lt;/ifx:RemainRec&gt;
-            &lt;/ifx:MsgRsHdr&gt;
-            &lt;ifx:CustId&gt;
-               &lt;ifx:GovIssueIdent&gt;
-                  &lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-                  &lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-               &lt;/ifx:GovIssueIdent&gt;
-            &lt;/ifx:CustId&gt;
-            &lt;ifx:ProductId&gt;
-               &lt;ifx:CommisionValue&gt;0&lt;/ifx:CommisionValue&gt;
-            &lt;/ifx:ProductId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRs&gt;
-      &lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;"><code class="language-http">
+ 
+POST https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact HTTP/1.1
+Accept-Encoding: gzip,deflate
+X-RqUID: 1772809807574
+X-Channel: BM
+X-CompanyId: 0002
+X-IdentSerialNum: 1029309203
+X-IPAddr: 10.2.3.4
+X-BankId: 0002
+X-BankIdType: 1
+X-BranchId: 001
+X-ClientDt: 2026-03-06T16:19:00
+X-NextDay: 2026-03-06T16:19:00
+X-Reverse: false
+X-Language: es_CO
+Content-Type: application/json
+Content-Length: 435
+Host: 10.200.157.5:7859
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.5 (Java/17.0.12)
+ 
+ 
+{
+  "ContactInfo": {
+    "ContactId": 54,
+    "ContactName": "Alexander",
+    "NickName": "AlexG",	
+    "GovIssueIdent": {
+      "GovIssueIdentType": "CC",
+      "IdentSerialNum": "1040735986"
+    },
+    "DepAcctIdTo": {
+      "DepAcctId": {
+        "AcctId": "500217098555",
+        "AcctType": "AHO",
+        "BankInfo": {
+          "BankId": "2",
+          "Name": "BANCO POPULAR"
+        }
+      }
+    },
+    "Favorite": true
+  }
+}
+</code></pre>
 </details>
 </td>
-      <td rowspan="2">Funciona</td>
-      <td rowspan="2"></td>
-    </tr>
-    <tr>
-      <td>Trazabilidad</td>
-      <td>
-      <details>
-      Traza del Servicio: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-   &lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;NS1:RtnBcSettleAccGMFRq&gt;&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;202504021589640&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS2:Concept&gt;SE&lt;/NS2:Concept&gt;&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;&lt;/NS2:ProductId&gt;&lt;/NS1:RtnBcSettleAccGMFRq&gt;&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;202504021589640&lt;/MSGID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;202504021589640&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;202504021589640&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;202504021589640&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc830&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;202504021589640&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;202504021589640&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;202504021589640&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc830&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6251050008751928&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;NEW&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;202504021589640&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;202504021589640&lt;/XREF&gt;&lt;FCCREF&gt;025A2BEO2R004002&lt;/FCCREF&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D86&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D86&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 09:48:27 AM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 09:48:27 AM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;A&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;ACTAMT&gt;1000&lt;/ACTAMT&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCIÓN SALDO GMF DB CLIENTE&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35229801.58&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100337024.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-SAV-03&lt;/WCODE&gt;&lt;WDESC&gt;La transacción ha finalizado correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;202504021589640&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc830&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6251050008751928&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;NEW&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;202504021589640&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;202504021589640&lt;/XREF&gt;&lt;FCCREF&gt;025A2BEO2R004002&lt;/FCCREF&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D86&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D86&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 09:48:27 AM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 09:48:27 AM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;A&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;ACTAMT&gt;1000&lt;/ACTAMT&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCIÓN SALDO GMF DB CLIENTE&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35229801.58&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100337024.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-SAV-03&lt;/WCODE&gt;&lt;WDESC&gt;La transacción ha finalizado correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;&lt;ifx:Status&gt;&lt;ifx:StatusCode&gt;0&lt;/ifx:StatusCode&gt;&lt;ifx:Severity&gt;Info&lt;/ifx:Severity&gt;&lt;ifx:StatusDesc&gt;Transaccion Exitosa&lt;/ifx:StatusDesc&gt;&lt;ifx:AdditionalStatus&gt;&lt;ifx:StatusCode&gt;03&lt;/ifx:StatusCode&gt;&lt;ifx:StatusDesc&gt;GW-SAV-03::La transacción ha finalizado correctamente&lt;/ifx:StatusDesc&gt;&lt;/ifx:AdditionalStatus&gt;&lt;/ifx:Status&gt;&lt;ifx:RqUID&gt;202504021589640&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2025-04-15T09:48:27.868004-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:MsgRsHdr&gt;&lt;ifx:TxCostAmt&gt;&lt;ifx:CurAmt&gt;&lt;ifx:Amt&gt;0&lt;/ifx:Amt&gt;&lt;ifx:CurCode&gt;COP&lt;/ifx:CurCode&gt;&lt;/ifx:CurAmt&gt;&lt;/ifx:TxCostAmt&gt;&lt;ifx:EffDt&gt;2025-04-15T09:48:27.868004-05:00&lt;/ifx:EffDt&gt;&lt;ifx:RemainRec&gt;false&lt;/ifx:RemainRec&gt;&lt;/ifx:MsgRsHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;ifx:ProductId&gt;&lt;ifx:CommisionValue&gt;0&lt;/ifx:CommisionValue&gt;&lt;/ifx:ProductId&gt;&lt;/v1:RtnBcSettleAccGMFRs&gt;&lt;/NS1:addRtnBcSettleAccGMFResponse&gt;&lt;/XMLNSC&gt;
-      </details>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## CP01 - EXITOSO DD
-
-<table border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th rowspan="2">ID<br>CasoPrueba</th>
-      <th colspan="3">Caso de Prueba – Exitoso</th>
-      <th colspan="2">Fecha de Ejecución : 02/04/2025</th>
-    </tr>
-    <tr>
-      <td colspan="3">
-        URL de prueba:
-        <a href="#">https://10.200.157.5:9023/accounts/SSL/ReturnBalanceSettleAccGMF</a>
-      </td>
-      <th>ESTADO PRUEBA</th>
-      <th>OBSERVACIONES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="2">1</td>
-      <td rowspan="2">
-      <details>
-        Mensaje inyectado por SoapUI:<br/>
-        <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-&lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-   &lt;soapenv:Header/&gt;
-   &lt;soapenv:Body&gt;
-      &lt;v1:addRtnBcSettleAccGMFRequest&gt;
-         &lt;v1:RtnBcSettleAccGMFRq&gt;
-           &lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;${=java.lang.System.currentTimeMillis()}&lt;/ifx:RqUID&gt;
-			&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:ClientApp&gt;
-					&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-					&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-					&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-				&lt;/ifx:ClientApp&gt;
-				&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;
-				&lt;ifx:BankInfo&gt;
-					&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-					&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-					&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-				&lt;/ifx:BankInfo&gt;
-				&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-				&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;
-				&lt;ifx:UserId&gt;
-					&lt;ifx:GovIssueIdent&gt;
-						&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-						&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-					&lt;/ifx:GovIssueIdent&gt;
-				&lt;/ifx:UserId&gt;
-				&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;
-				&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;
-				&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-			&lt;/ifx:MsgRqHdr&gt;
-			&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:GovIssueIdent&gt;
-					&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-					&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-				&lt;/ifx:GovIssueIdent&gt;
-			&lt;/ifx:CustId&gt;
-            &lt;ifx:ProductId&gt;
-               &lt;ifx:Concept&gt;DD&lt;/ifx:Concept&gt;
-               &lt;ifx:AccountNumber&gt;500800124811&lt;/ifx:AccountNumber&gt;               
-               &lt;ifx:Amt&gt;1000&lt;/ifx:Amt&gt;
-            &lt;/ifx:ProductId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRq&gt;
-      &lt;/v1:addRtnBcSettleAccGMFRequest&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
-        </pre>
-        </details>
-      </td>
-      <td>Mensaje de Respuesta</td>
-      <td>
-      <details>
+<td>Mensaje de Respuesta</td>
+<td>
+<details>
       Mensaje de Respuesta por SOAPUI: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"&gt;
-   &lt;soapenv:Body&gt;
-      &lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
-         &lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-            &lt;ifx:Status&gt;
-               &lt;ifx:StatusCode&gt;0&lt;/ifx:StatusCode&gt;
-               &lt;ifx:Severity&gt;Info&lt;/ifx:Severity&gt;
-               &lt;ifx:StatusDesc&gt;Transaccion Exitosa&lt;/ifx:StatusDesc&gt;
-               &lt;ifx:AdditionalStatus&gt;
-                  &lt;ifx:StatusCode&gt;01&lt;/ifx:StatusCode&gt;
-                  &lt;ifx:StatusDesc&gt;GW-REV-01::La transacción se ha revertido correctamente&lt;/ifx:StatusDesc&gt;
-               &lt;/ifx:AdditionalStatus&gt;
-            &lt;/ifx:Status&gt;
-            &lt;ifx:RqUID&gt;1743628057674&lt;/ifx:RqUID&gt;
-            &lt;ifx:MsgRqHdr&gt;
-               &lt;ifx:ClientApp&gt;
-                  &lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-                  &lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-                  &lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-               &lt;/ifx:ClientApp&gt;
-               &lt;v2:Channel&gt;CANALES&lt;/v2:Channel&gt;
-               &lt;ifx:BankInfo&gt;
-                  &lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-                  &lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-                  &lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-               &lt;/ifx:BankInfo&gt;
-               &lt;v2:ClientDt&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-               &lt;v2:IPAddr&gt;1&lt;/v2:IPAddr&gt;
-               &lt;ifx:UserId&gt;
-                  &lt;ifx:GovIssueIdent&gt;
-                     &lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-                     &lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-                  &lt;/ifx:GovIssueIdent&gt;
-               &lt;/ifx:UserId&gt;
-               &lt;v2:Reverse&gt;false&lt;/v2:Reverse&gt;
-               &lt;v2:Language&gt;ES&lt;/v2:Language&gt;
-               &lt;v2:NextDay&gt;2025-04-02T16:07:39.644639-05:00&lt;/v2:NextDay&gt;
-            &lt;/ifx:MsgRqHdr&gt;
-            &lt;ifx:CustId&gt;
-               &lt;ifx:GovIssueIdent&gt;
-                  &lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-                  &lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-               &lt;/ifx:GovIssueIdent&gt;
-            &lt;/ifx:CustId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRs&gt;
-      &lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;"><code class="language-http">
+ 
+HTTP/1.1 201 Created
+X-Original-HTTP-Status-Code: 201
+X-IBM-ACE-Message-Id: (0001ABB6-69AAEE50-00000003)
+X-RqUID: 1772809807574
+X-ApprovalId: 0
+Content-Type: application/json;charset=utf-8
+Server: IBM App Connect Enterprise
+Date: Fri, 06 Mar 2026 15:10:08 GMT
+Strict-Transport-Security: max-age=31536000
+Content-Length: 554
+ 
+{
+   "MsgRsHdr": {"Status":    {
+      "StatusCode": "0",
+      "ServerStatusCode": "0",
+      "Severity": "Info",
+      "StatusDesc": "Transaccion Exitosa",
+      "AdditionalStatus":       {
+         "StatusCode": "0",
+         "ServerStatusCode": "0",
+         "Severity": "Info",
+         "StatusDesc": "Transaccion Exitosa"
+      },
+      "EndDt": "2026-03-06 10:10:08.424516"
+   }},
+   "ContactInfo":    {
+      "ContactId": 54,
+      "ContactName": "Alexander",
+      "NickName": "AlexG",
+      "GovIssueIdent":       {
+         "GovIssueIdentType": "CC",
+         "IdentSerialNum": "1040735986"
+      },
+      "DepAcctIdTo": {"DepAcctId":       {
+         "AcctId": "500217098555",
+         "AcctType": "AHO",
+         "BankInfo":          {
+            "BankId": "2",
+            "Name": "BANCO POPULAR"
+         }
+      }},
+      "Favorite": true
+   }
+}
+</code></pre>
 </details>
 </td>
-      <td rowspan="2">No Funciona</td>
-      <td rowspan="2"></td>
-    </tr>
-    <tr>
-      <td>Trazabilidad</td>
-      <td>
-      <details>
-      Traza del Servicio: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;NS1:RtnBcSettleAccGMFRq&gt;&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;1743628057674&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS2:Concept&gt;DD&lt;/NS2:Concept&gt;&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;&lt;/NS2:ProductId&gt;&lt;/NS1:RtnBcSettleAccGMFRq&gt;&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743628057674&lt;/MSGID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743628057674&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc80f&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743628057674&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc80f&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6250920008746257&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;NEW&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;FCCREF&gt;025A2BDO2R002038&lt;/FCCREF&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D85&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D85&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 16:07:38 PM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 16:07:38 PM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;A&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;ACTAMT&gt;1000&lt;/ACTAMT&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCION SALDOS GMF EFECTIVO&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35244970.14&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100352164.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-SAV-03&lt;/WCODE&gt;&lt;WDESC&gt;La transacción ha finalizado correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743628057674&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc80f&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6250920008746257&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;NEW&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;FCCREF&gt;025A2BDO2R002038&lt;/FCCREF&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D85&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D85&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 16:07:38 PM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 16:07:38 PM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;A&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;ACTAMT&gt;1000&lt;/ACTAMT&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCION SALDOS GMF EFECTIVO&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35244970.14&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100352164.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-SAV-03&lt;/WCODE&gt;&lt;WDESC&gt;La transacción ha finalizado correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;{"body":{"codOficina":"025","idRegistro":"1743628057674","nomOficina":"BPOP","usuario":"79641609B"},"trace":{"branchId":"025","channel":"CNL","ipAddr":"1","reverse":false,"rqUID":"1743628057674","userId":"79641609B","workingDay":"20240308 100000"}} {"ResponseFault":{"faultcode":"env:Server","errorCode":"0x02130008","errorMessage":"404 or , Invalid JSON format Response."}}&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;74362805767439254280&lt;/MSGID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;ReverseTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;ReverseTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;74362805767439254280&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc60e&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;ReverseTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;ReverseTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;74362805767439254280&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc60e&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;ReverseTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6250920008746258&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;REVERSE&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;FCCREF&gt;025A2BDO2R002038&lt;/FCCREF&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D85&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D85&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 16:07:39 PM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 16:07:39 PM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;V&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCION SALDOS GMF EFECTIVO&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35245970.14&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100353164.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-REV-01&lt;/WCODE&gt;&lt;WDESC&gt;La transacción se ha revertido correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;74362805767439254280&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc60e&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;ReverseTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6250920008746258&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;REVERSE&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;FCCREF&gt;025A2BDO2R002038&lt;/FCCREF&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;500800124811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D85&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D85&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 16:07:39 PM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 16:07:39 PM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;V&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCION SALDOS GMF EFECTIVO&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35245970.14&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100353164.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-REV-01&lt;/WCODE&gt;&lt;WDESC&gt;La transacción se ha revertido correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;&lt;ifx:Status&gt;&lt;ifx:StatusCode&gt;0&lt;/ifx:StatusCode&gt;&lt;ifx:Severity&gt;Info&lt;/ifx:Severity&gt;&lt;ifx:StatusDesc&gt;Transaccion Exitosa&lt;/ifx:StatusDesc&gt;&lt;ifx:AdditionalStatus&gt;&lt;ifx:StatusCode&gt;01&lt;/ifx:StatusCode&gt;&lt;ifx:StatusDesc&gt;GW-REV-01::La transacción se ha revertido correctamente&lt;/ifx:StatusDesc&gt;&lt;/ifx:AdditionalStatus&gt;&lt;/ifx:Status&gt;&lt;ifx:RqUID&gt;1743628057674&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2025-04-02T16:07:39.644639-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;/v1:RtnBcSettleAccGMFRs&gt;&lt;/NS1:addRtnBcSettleAccGMFResponse&gt;&lt;/XMLNSC&gt;
-      </details>
-      </td>
-    </tr>
-  </tbody>
+<td rowspan="2">Funciona</td>
+<td rowspan="2">Resultado esperado</td>
+</tr>
+<tr>
+<td>Trazabilidad</td>
+<td>
+<details>
+<summary>Detalles</summary>
+		Traza del Servicio:
+<table border="1" style="width:100%;"><tr><th>Log</th><th>IDE_EVT_TX</th><th>IDE_TX</th><th>IDE_EMS</th><th>IDE_PROVIDER</th><th>DATE_EVT_TX</th><th>VAL_NAM_NODE_MSG_TX</th><th>COD_TYPE_EVT_TX</th><th>TRX_TYPE_INVOCATION</th><th>IDE_SERVICE</th><th>OPERATION_NAME</th><th>VAL_MSG_EVT_TX</th><th>VAL_DESC_EVT_TX</th></tr>
+ 
+ 
+<tr><td>1</td><td>3609269110</td><td>1772809807574</td><td>BM</td><td>IBUS</td><td>20260306101007601</td><td>1</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountASTFcdRest</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;ContactInfo&quot;:{&quot;ContactId&quot;:54,&quot;ContactName&quot;:&quot;Alexander&quot;,&quot;NickName&quot;:&quot;AlexG&quot;,&quot;GovIssueIdent&quot;:{&quot;GovIssueIdentType&quot;:&quot;CC&quot;,&quot;IdentSerialNum&quot;:&quot;******5986&quot;},&quot;DepAcctIdTo&quot;:{&quot;DepAcctId&quot;:{&quot;AcctId&quot;:&quot;********8555&quot;,&quot;AcctType&quot;:&quot;AHO&quot;,&quot;BankInfo&quot;:{&quot;BankId&quot;:&quot;2&quot;,&quot;Name&quot;:&quot;BANCO POPULAR&quot;}}},&quot;Favorite&quot;:true}}</pre></details></td><td></td></tr>
+<tr><td>2</td><td>3609269111</td><td>1772809807574</td><td>BM</td><td>AST</td><td>20260306101007611</td><td>2</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountAST</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;contact&quot;:{&quot;contact_info&quot;:{&quot;id_type&quot;:&quot;CC&quot;,&quot;id_number&quot;:&quot;******5986&quot;,&quot;name&quot;:&quot;Alexander&quot;,&quot;nickname&quot;:&quot;AlexG&quot;},&quot;bank&quot;:{&quot;bank_code&quot;:&quot;2&quot;,&quot;bank_name&quot;:&quot;BANCO POPULAR&quot;},&quot;account&quot;:{&quot;account_type&quot;:&quot;AHO&quot;,&quot;account_number&quot;:&quot;********8555&quot;},&quot;favorite&quot;:true}}</pre></details></td><td></td></tr>
+<tr><td>3</td><td>3609269112</td><td>1772809807574</td><td>BM</td><td>AST</td><td>20260306101008424</td><td>3</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountAST</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;contact_id&quot;:54,&quot;contact&quot;:{&quot;contact_info&quot;:{&quot;id_type&quot;:&quot;CC&quot;,&quot;id_number&quot;:&quot;******5986&quot;,&quot;name&quot;:&quot;Alexander&quot;,&quot;nickname&quot;:&quot;AlexG&quot;},&quot;bank&quot;:{&quot;bank_code&quot;:&quot;2&quot;,&quot;bank_name&quot;:&quot;BANCO POPULAR&quot;},&quot;account&quot;:{&quot;account_type&quot;:&quot;AHO&quot;,&quot;account_number&quot;:&quot;********8555&quot;},&quot;favorite&quot;:true}}</pre></details></td><td></td></tr>
+<tr><td>4</td><td>3609269113</td><td>1772809807574</td><td>BM</td><td>IBUS</td><td>20260306101008428</td><td>4</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountASTFcdRest</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;MsgRsHdr&quot;:{&quot;Status&quot;:{&quot;StatusCode&quot;:&quot;0&quot;,&quot;ServerStatusCode&quot;:&quot;0&quot;,&quot;Severity&quot;:&quot;Info&quot;,&quot;StatusDesc&quot;:&quot;Transaccion Exitosa&quot;,&quot;AdditionalStatus&quot;:{&quot;StatusCode&quot;:&quot;0&quot;,&quot;ServerStatusCode&quot;:&quot;0&quot;,&quot;Severity&quot;:&quot;Info&quot;,&quot;StatusDesc&quot;:&quot;Transaccion Exitosa&quot;},&quot;EndDt&quot;:&quot;2026-03-06 10:10:08.424516&quot;}},&quot;ContactInfo&quot;:{&quot;ContactId&quot;:54,&quot;ContactName&quot;:&quot;Alexander&quot;,&quot;NickName&quot;:&quot;AlexG&quot;,&quot;GovIssueIdent&quot;:{&quot;GovIssueIdentType&quot;:&quot;CC&quot;,&quot;IdentSerialNum&quot;:&quot;******5986&quot;},&quot;DepAcctIdTo&quot;:{&quot;DepAcctId&quot;:{&quot;AcctId&quot;:&quot;********8555&quot;,&quot;AcctType&quot;:&quot;AHO&quot;,&quot;BankInfo&quot;:{&quot;BankId&quot;:&quot;2&quot;,&quot;Name&quot;:&quot;BANCO POPULAR&quot;}}},&quot;Favorite&quot;:true}}</pre></details></td><td>Transaccion Exitosa</td></tr>
+ 
+ 
 </table>
-
-## CP01 - EXITOSO REVERSO DD
-
-<table border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th rowspan="2">ID<br>CasoPrueba</th>
-      <th colspan="3">Caso de Prueba – Reverso Exitoso</th>
-      <th colspan="2">Fecha de Ejecución : 02/04/2025</th>
-    </tr>
-    <tr>
-      <td colspan="3">
-        URL de prueba:
-        <a href="#">https://10.200.157.5:9023/accounts/SSL/ReturnBalanceSettleAccGMF</a>
-      </td>
-      <th>ESTADO PRUEBA</th>
-      <th>OBSERVACIONES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="2">1</td>
-      <td rowspan="2">
-      <details>
-        Mensaje inyectado por SoapUI:<br/>
-        <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-&lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-   &lt;soapenv:Header/&gt;
-   &lt;soapenv:Body&gt;
-      &lt;v1:addRtnBcSettleAccGMFRequest&gt;
-         &lt;v1:RtnBcSettleAccGMFRq&gt;
-           &lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;${=java.lang.System.currentTimeMillis()}&lt;/ifx:RqUID&gt;
-			&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:ClientApp&gt;
-					&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-					&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-					&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-				&lt;/ifx:ClientApp&gt;
-				&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;
-				&lt;ifx:BankInfo&gt;
-					&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-					&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-					&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-				&lt;/ifx:BankInfo&gt;
-				&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-				&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;
-				&lt;ifx:UserId&gt;
-					&lt;ifx:GovIssueIdent&gt;
-						&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-						&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-					&lt;/ifx:GovIssueIdent&gt;
-				&lt;/ifx:UserId&gt;
-				&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;
-				&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;
-				&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-			&lt;/ifx:MsgRqHdr&gt;
-			&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:GovIssueIdent&gt;
-					&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-					&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-				&lt;/ifx:GovIssueIdent&gt;
-			&lt;/ifx:CustId&gt;
-            &lt;ifx:ProductId&gt;
-               &lt;ifx:Concept&gt;DD&lt;/ifx:Concept&gt;
-               &lt;ifx:AccountNumber&gt;500800124811&lt;/ifx:AccountNumber&gt;               
-               &lt;ifx:Amt&gt;1000&lt;/ifx:Amt&gt;
-            &lt;/ifx:ProductId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRq&gt;
-      &lt;/v1:addRtnBcSettleAccGMFRequest&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
-        </pre>
-        </details>
-      </td>
-      <td>Mensaje de Respuesta</td>
-      <td>
-      <details>
-      Mensaje de Respuesta por SOAPUI: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"&gt;
-   &lt;soapenv:Body&gt;
-      &lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
-         &lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-            &lt;ifx:Status&gt;
-               &lt;ifx:StatusCode&gt;0&lt;/ifx:StatusCode&gt;
-               &lt;ifx:Severity&gt;Info&lt;/ifx:Severity&gt;
-               &lt;ifx:StatusDesc&gt;Transaccion Exitosa&lt;/ifx:StatusDesc&gt;
-               &lt;ifx:AdditionalStatus&gt;
-                  &lt;ifx:StatusCode&gt;01&lt;/ifx:StatusCode&gt;
-                  &lt;ifx:StatusDesc&gt;GW-REV-01::La transacción se ha revertido correctamente&lt;/ifx:StatusDesc&gt;
-               &lt;/ifx:AdditionalStatus&gt;
-            &lt;/ifx:Status&gt;
-            &lt;ifx:RqUID&gt;1743628057674&lt;/ifx:RqUID&gt;
-            &lt;ifx:MsgRqHdr&gt;
-               &lt;ifx:ClientApp&gt;
-                  &lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-                  &lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-                  &lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-               &lt;/ifx:ClientApp&gt;
-               &lt;v2:Channel&gt;CANALES&lt;/v2:Channel&gt;
-               &lt;ifx:BankInfo&gt;
-                  &lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-                  &lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-                  &lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-               &lt;/ifx:BankInfo&gt;
-               &lt;v2:ClientDt&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-               &lt;v2:IPAddr&gt;1&lt;/v2:IPAddr&gt;
-               &lt;ifx:UserId&gt;
-                  &lt;ifx:GovIssueIdent&gt;
-                     &lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-                     &lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-                  &lt;/ifx:GovIssueIdent&gt;
-               &lt;/ifx:UserId&gt;
-               &lt;v2:Reverse&gt;false&lt;/v2:Reverse&gt;
-               &lt;v2:Language&gt;ES&lt;/v2:Language&gt;
-               &lt;v2:NextDay&gt;2025-04-02T16:07:39.644639-05:00&lt;/v2:NextDay&gt;
-            &lt;/ifx:MsgRqHdr&gt;
-            &lt;ifx:CustId&gt;
-               &lt;ifx:GovIssueIdent&gt;
-                  &lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-                  &lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-               &lt;/ifx:GovIssueIdent&gt;
-            &lt;/ifx:CustId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRs&gt;
-      &lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
 </details>
 </td>
-      <td rowspan="2">No Funciona</td>
-      <td rowspan="2">Falla peticion contra AST y se ejecuta reverso</td>
-    </tr>
-    <tr>
-      <td>Trazabilidad</td>
-      <td>
-      <details>
-      Traza del Servicio: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;NS1:RtnBcSettleAccGMFRq&gt;&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;1743628057674&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;NS2:Pr oductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS2:Concept&gt;DD&lt;/NS2:Concept&gt;&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;&lt;/NS2:ProductId&gt;&lt;/NS1:RtnBcSettleAccGMFRq&gt;&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743628057674&lt;/MSGID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743628057674&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc80f&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743628057674&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc80f&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6250920008746257&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;NEW&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;FCCREF&gt;025A2BDO2R002038&lt;/FCCREF&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D85&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D85&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 16:07:38 PM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 16:07:38 PM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;A&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;ACTAMT&gt;1000&lt;/ACTAMT&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCION SALDOS GMF EFECTIVO&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35244970.14&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100352164.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-SAV-03&lt;/WCODE&gt;&lt;WDESC&gt;La transacción ha finalizado correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743628057674&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc80f&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6250920008746257&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;NEW&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;FCCREF&gt;025A2BDO2R002038&lt;/FCCREF&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D85&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D85&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 16:07:38 PM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 16:07:38 PM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;A&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;ACTAMT&gt;1000&lt;/ACTAMT&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCION SALDOS GMF EFECTIVO&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35244970.14&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100352164.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-SAV-03&lt;/WCODE&gt;&lt;WDESC&gt;La transacción ha finalizado correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;{"body":{"codOficina":"025","idRegistro":"1743628057674","nomOficina":"BPOP","usuario":"79641609B"},"trace":{"branchId":"025","channel":"CNL","ipAddr":"1","reverse":false,"rqUID":"1743628057674","userId":"79641609B","workingDay":"20240308 100000"}} {"ResponseFault":{"faultcode":"env:Server","errorCode":"0x02130008","errorMessage":"404 or , Invalid JSON format Response."}}&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;74362805767439254280&lt;/MSGID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;ReverseTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;ReverseTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;74362805767439254280&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc60e&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;ReverseTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;ReverseTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;XREF&gt;1743628057674&lt;/XREF&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;74362805767439254280&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc60e&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;ReverseTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6250920008746258&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;REVERSE&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;FCCREF&gt;025A2BDO2R002038&lt;/FCCREF&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D85&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D85&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 16:07:39 PM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 16:07:39 PM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;V&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCION SALDOS GMF EFECTIVO&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35245970.14&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100353164.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-REV-01&lt;/WCODE&gt;&lt;WDESC&gt;La transacción se ha revertido correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;74362805767439254280&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc60e&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;ReverseTransaction&lt;/OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MUltITRIPID&gt;6250920008746258&lt;/MUltITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;REVERSE&lt;/ACTION&gt;&lt;MSGSTAT&gt;SUCCESS&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743628057674&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;FCCREF&gt;025A2BDO2R002038&lt;/FCCREF&gt;&lt;PRD&gt;A2BD&lt;/PRD&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;TXNBRN&gt;025&lt;/TXNBRN&gt;&lt;TXNACC&gt;500800124811&lt;/TXNACC&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNTRN&gt;D85&lt;/TXNTRN&gt;&lt;OFFSETBRN&gt;025&lt;/OFFSETBRN&gt;&lt;OFFSETACC&gt;110505001&lt;/OFFSETACC&gt;&lt;OFFSETCCY&gt;COP&lt;/OFFSETCCY&gt;&lt;OFFSETAMT&gt;1000&lt;/OFFSETAMT&gt;&lt;OFFSETTRN&gt;D85&lt;/OFFSETTRN&gt;&lt;XRATE&gt;1&lt;/XRATE&gt;&lt;LCYAMT&gt;1000&lt;/LCYAMT&gt;&lt;TXNDATE&gt;2025-03-28&lt;/TXNDATE&gt;&lt;VALDATE&gt;2025-03-28&lt;/VALDATE&gt;&lt;RELCUST&gt;000069946&lt;/RELCUST&gt;&lt;TCYTOTCHGAMT&gt;0&lt;/TCYTOTCHGAMT&gt;&lt;MAKERID&gt;CHNLUSER1&lt;/MAKERID&gt;&lt;MAKERSTAMP&gt;2025-03-28 16:07:39 PM&lt;/MAKERSTAMP&gt;&lt;CHECKERID&gt;CHNLUSER1&lt;/CHECKERID&gt;&lt;CHECKERSTAMP&gt;2025-03-28 16:07:39 PM&lt;/CHECKERSTAMP&gt;&lt;RECSTAT&gt;V&lt;/RECSTAT&gt;&lt;AUTHSTAT&gt;A&lt;/AUTHSTAT&gt;&lt;DRACC&gt;TXN&lt;/DRACC&gt;&lt;TXNDRCR&gt;D&lt;/TXNDRCR&gt;&lt;BOOKDATE&gt;2025-03-28&lt;/BOOKDATE&gt;&lt;FT&gt;N&lt;/FT&gt;&lt;LCYTOTCHGAMT&gt;0&lt;/LCYTOTCHGAMT&gt;&lt;DENMCCY1&gt;COP&lt;/DENMCCY1&gt;&lt;DENMAMT1&gt;1000&lt;/DENMAMT1&gt;&lt;DENMAMT2&gt;0&lt;/DENMAMT2&gt;&lt;ACCTITLE1&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE1&gt;&lt;ACCTITLE2&gt;EFECTIVO&lt;/ACCTITLE2&gt;&lt;CUSTNAME&gt;SEBASTIAN&lt;/CUSTNAME&gt;&lt;ACCTITLE23&gt;PAOLO  GUERRERO TIRADO&lt;/ACCTITLE23&gt;&lt;INSTR_TYPE&gt;DEVOLUCION SALDOS GMF EFECTIVO&lt;/INSTR_TYPE&gt;&lt;PRDDESC&gt;SEBASTIAN&lt;/PRDDESC&gt;&lt;CIFNAME&gt;80748977&lt;/CIFNAME&gt;&lt;ACCDESC&gt;PAOLO  GUERRERO TIRADO&lt;/ACCDESC&gt;&lt;ACCLASS&gt;582&lt;/ACCLASS&gt;&lt;ACYAVLBAL&gt;35245970.14&lt;/ACYAVLBAL&gt;&lt;ACYTOTBAL&gt;100353164.8&lt;/ACYTOTBAL&gt;&lt;ACYUNCOLLECTED&gt;0&lt;/ACYUNCOLLECTED&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_WARNING_RESP&gt;&lt;WARNING&gt;&lt;WCODE&gt;ST-ACC-BRN&lt;/WCODE&gt;&lt;WDESC&gt;025&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;WARNING&gt;&lt;WCODE&gt;GW-REV-01&lt;/WCODE&gt;&lt;WDESC&gt;La transacción se ha revertido correctamente&lt;/WDESC&gt;&lt;/WARNING&gt;&lt;/FCUBS_WARNING_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;&lt;ifx:Status&gt;&lt;ifx:StatusCode&gt;0&lt;/ifx:StatusCode&gt;&lt;ifx:Severity&gt;Info&lt;/ifx:Severity&gt;&lt;ifx:StatusDesc&gt;Transaccion Exitosa&lt;/ifx:StatusDesc&gt;&lt;ifx:AdditionalStatus&gt;&lt;ifx:StatusCode&gt;01&lt;/ifx:StatusCode&gt;&lt;ifx:StatusDesc&gt;GW-REV-01::La transacción se ha revertido correctamente&lt;/ifx:StatusDesc&gt;&lt;/ifx:AdditionalStatus&gt;&lt;/ifx:Status&gt;&lt;ifx:RqUID&gt;1743628057674&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2025-04-02T16:07:39.644639-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;/v1:RtnBcSettleAccGMFRs&gt;&lt;/NS1:addRtnBcSettleAccGMFResponse&gt;&lt;/XMLNSC&gt;
-      </details>
-      </td>
-    </tr>
-  </tbody>
+</tr>
+</tbody>
 </table>
-
+ 
+ 
 ## CP02 - ERROR NEGOCIO
-
+ 
 <table border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th rowspan="2">ID<br>CasoPrueba</th>
-      <th colspan="3">Caso de Prueba – Error de Negocio</th>
-      <th colspan="2">Fecha de Ejecución : 02/04/2025</th>
-    </tr>
-    <tr>
-      <td colspan="3">
+<thead>
+<tr>
+<th rowspan="2">ID<br>CasoPrueba</th>
+<th colspan="3">Caso de Prueba – Error de Negocio</th>
+<th colspan="2">Fecha de Ejecución : 06/03/2026</th>
+</tr>
+<tr>
+<td colspan="3">
         URL de prueba:
-        <a href="#">https://10.200.157.5:9023/accounts/SSL/Ret</a>
-      </td>
-      <th>ESTADO PRUEBA</th>
-      <th>OBSERVACIONES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="2">1</td>
-      <td rowspan="2">
-      <details>
+<a href="#">[https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact</a>](https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact%3C/a%3E)
+</td>
+<th>ESTADO PRUEBA</th>
+<th>OBSERVACIONES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="2">1</td>
+<td rowspan="2">
+<details>
         Mensaje inyectado por SoapUI: <br/>
-        <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-&lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-   &lt;soapenv:Header/&gt;
-   &lt;soapenv:Body&gt;
-      &lt;v1:addRtnBcSettleAccGMFRequest&gt;
-         &lt;v1:RtnBcSettleAccGMFRq&gt;
-            &lt;ifx:RqUID&gt;${=java.lang.System.currentTimeMillis()}&lt;/ifx:RqUID&gt;
-            &lt;ifx:MsgRqHdr&gt;
-               &lt;ifx:ClientApp&gt;
-                  &lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-                  &lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-                  &lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-               &lt;/ifx:ClientApp&gt;
-               &lt;v2:Channel&gt;CANALES&lt;/v2:Channel&gt;
-               &lt;ifx:BankInfo&gt;
-                  &lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-                  &lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-                  &lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-               &lt;/ifx:BankInfo&gt;
-               &lt;v2:ClientDt&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-               &lt;v2:IPAddr&gt;1&lt;/v2:IPAddr&gt;
-               &lt;ifx:UserId&gt;
-                  &lt;ifx:GovIssueIdent&gt;
-                     &lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-                     &lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-                  &lt;/ifx:GovIssueIdent&gt;
-               &lt;/ifx:UserId&gt;
-               &lt;v2:Reverse&gt;false&lt;/v2:Reverse&gt;
-               &lt;v2:Language&gt;ES&lt;/v2:Language&gt;
-               &lt;v2:NextDay&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-            &lt;/ifx:MsgRqHdr&gt;
-            &lt;ifx:CustId&gt;
-               &lt;ifx:GovIssueIdent&gt;
-                  &lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-                  &lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-               &lt;/ifx:GovIssueIdent&gt;
-            &lt;/ifx:CustId&gt;
-            &lt;ifx:ProductId&gt;
-               &lt;ifx:Concept&gt;SE&lt;/ifx:Concept&gt;
-               &lt;ifx:AccountNumber&gt;500a800124811&lt;/ifx:AccountNumber&gt;
-               &lt;ifx:Amt&gt;1000&lt;/ifx:Amt&gt;
-            &lt;/ifx:ProductId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRq&gt;
-      &lt;/v1:addRtnBcSettleAccGMFRequest&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
-        </pre>
-        </details>
-      </td>
-      <td>Mensaje de Respuesta</td>
-      <td>
-      <details>
-      Mensaje de Respuesta por SOAPUI: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"&gt;
-   &lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"&gt;
-   &lt;soapenv:Body&gt;
-      &lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
-         &lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-            &lt;ifx:Status&gt;
-               &lt;ifx:StatusCode&gt;2323&lt;/ifx:StatusCode&gt;
-               &lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;
-               &lt;ifx:StatusDesc&gt;Error al validar numero de cuenta.&lt;/ifx:StatusDesc&gt;
-               &lt;ifx:AdditionalStatus&gt;
-                  &lt;ifx:StatusCode&gt;18&lt;/ifx:StatusCode&gt;
-                  &lt;ifx:StatusDesc&gt;ST-ACC-318::Error al validar número de cuenta.&lt;/ifx:StatusDesc&gt;
-               &lt;/ifx:AdditionalStatus&gt;
-            &lt;/ifx:Status&gt;
-            &lt;ifx:RqUID&gt;1743540767439&lt;/ifx:RqUID&gt;
-            &lt;NS3:MsgRqHdr xmlns:NS3="urn://grupoaval.com/xsd/ifx/"&gt;
-               &lt;NS3:ClientApp&gt;
-                  &lt;NS3:Org&gt;BPOP&lt;/NS3:Org&gt;
-                  &lt;NS3:Name&gt;CANALES&lt;/NS3:Name&gt;
-                  &lt;NS3:Version&gt;1&lt;/NS3:Version&gt;
-               &lt;/NS3:ClientApp&gt;
-               &lt;NS4:Channel xmlns:NS4="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/NS4:Channel&gt;
-               &lt;NS3:BankInfo&gt;
-                  &lt;NS3:BankId&gt;0002&lt;/NS3:BankId&gt;
-                  &lt;NS3:Name&gt;BPOP&lt;/NS3:Name&gt;
-                  &lt;NS3:BranchId&gt;025&lt;/NS3:BranchId&gt;
-               &lt;/NS3:BankInfo&gt;
-               &lt;NS5:ClientDt xmlns:NS5="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/NS5:ClientDt&gt;
-               &lt;NS6:IPAddr xmlns:NS6="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/NS6:IPAddr&gt;
-               &lt;NS3:UserId&gt;
-                  &lt;NS3:GovIssueIdent&gt;
-                     &lt;NS3:GovIssueIdentType&gt;CC&lt;/NS3:GovIssueIdentType&gt;
-                     &lt;NS3:IdentSerialNum&gt;79641609B&lt;/NS3:IdentSerialNum&gt;
-                  &lt;/NS3:GovIssueIdent&gt;
-               &lt;/NS3:UserId&gt;
-               &lt;NS7:Reverse xmlns:NS7="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/NS7:Reverse&gt;
-               &lt;NS8:Language xmlns:NS8="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/NS8:Language&gt;
-               &lt;NS9:NextDay xmlns:NS9="urn://grupoaval.com/xsd/ifx/v2/"&gt;2025-04-01T15:52:47.817512-05:00&lt;/NS9:NextDay&gt;
-            &lt;/NS3:MsgRqHdr&gt;
-            &lt;ifx:MsgRsHdr&gt;
-               &lt;ifx:TxCostAmt&gt;
-                  &lt;ifx:CurAmt&gt;
-                     &lt;ifx:Amt&gt;0&lt;/ifx:Amt&gt;
-                     &lt;ifx:CurCode&gt;COP&lt;/ifx:CurCode&gt;
-                  &lt;/ifx:CurAmt&gt;
-               &lt;/ifx:TxCostAmt&gt;
-               &lt;ifx:EffDt&gt;2025-04-01T15:52:47.817512-05:00&lt;/ifx:EffDt&gt;
-               &lt;ifx:RemainRec&gt;false&lt;/ifx:RemainRec&gt;
-            &lt;/ifx:MsgRsHdr&gt;
-            &lt;NS10:CustId xmlns:NS10="urn://grupoaval.com/xsd/ifx/"&gt;
-               &lt;NS10:GovIssueIdent&gt;
-                  &lt;NS10:GovIssueIdentType&gt;1&lt;/NS10:GovIssueIdentType&gt;
-                  &lt;NS10:IdentSerialNum&gt;79641609&lt;/NS10:IdentSerialNum&gt;
-               &lt;/NS10:GovIssueIdent&gt;
-            &lt;/NS10:CustId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRs&gt;
-      &lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+<code class="language-http">
+ 
+POST https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact HTTP/1.1
+Accept-Encoding: gzip,deflate
+X-RqUID: 1772810098191
+X-Channel: BM
+X-CompanyId: 0002
+X-IdentSerialNum: 1029309203
+X-IPAddr: 10.2.3.4
+X-BankId: 0002
+X-BankIdType: 1
+X-BranchId: 001
+X-ClientDt: 2026-03-06T16:19:00
+X-NextDay: 2026-03-06T16:19:00
+X-Reverse: false
+X-Language: es_CO
+Content-Type: application/json
+Content-Length: 435
+Host: 10.200.157.5:7859
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.5 (Java/17.0.12)
+ 
+ 
+{
+  "ContactInfo": {
+    "ContactId": 12,
+    "ContactName": "Alexander",
+    "NickName": "AlexG",	
+    "GovIssueIdent": {
+      "GovIssueIdentType": "CC",
+      "IdentSerialNum": "1040735986"
+    },
+    "DepAcctIdTo": {
+      "DepAcctId": {
+        "AcctId": "500217098554",
+        "AcctType": "AHO",
+        "BankInfo": {
+          "BankId": "2",
+          "Name": "BANCO POPULAR"
+        }
+      }
+    },
+    "Favorite": true
+  }
+}
+ 
+ 
+</code></pre>
 </details>
 </td>
-      <td rowspan="2">Funciona</td>
-      <td rowspan="2">Se envia numero de cuenta incorrecto</td>
-    </tr>
-    <tr>
-      <td>Trazabilidad</td>
-      <td>
-      <details>
-      Traza del Servicio:<br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
- &lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;NS1:RtnBcSettleAccGMFRq&gt;&lt;NS2:RqUID xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;1743540767439&lt;/NS2:RqUID&gt;&lt;NS3:MsgRqHdr xmlns:NS3="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS3:ClientApp&gt;&lt;NS3:Org&gt;BPOP&lt;/NS3:Org&gt;&lt;NS3:Name&gt;CANALES&lt;/NS3:Name&gt;&lt;NS3:Version&gt;1&lt;/NS3:Version&gt;&lt;/NS3:ClientApp&gt;&lt;NS4:Channel xmlns:NS4="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/NS4:Channel&gt;&lt;NS3:BankInfo&gt;&lt;NS3:BankId&gt;0002&lt;/NS3:BankId&gt;&lt;NS3:Name&gt;BPOP&lt;/NS3:Name&gt;&lt;NS3:BranchId&gt;025&lt;/NS3:BranchId&gt;&lt;/NS3:BankInfo&gt;&lt;NS5:ClientDt xmlns:NS5="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/NS5:ClientDt&gt;&lt;NS6:IPAddr xmlns:NS6="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/NS6:IPAddr&gt;&lt;NS3:UserId&gt;&lt;NS3:GovIssueIdent&gt;&lt;NS3:GovIssueIdentType&gt;CC&lt;/NS3:GovIssueIdentType&gt;&lt;NS3:IdentSerialNum&gt;79641609B&lt;/NS3:IdentSerialNum&gt;&lt;/NS3:GovIssueIdent&gt;&lt;/NS3:UserId&gt;&lt;NS7:Reverse xmlns:NS7="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/NS7:Reverse&gt;&lt;NS8:Language xmlns:NS8="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/NS8:Language&gt;&lt;NS9:NextDay xmlns:NS9="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/NS9:NextDay&gt;&lt;/NS3:MsgRqHdr&gt;&lt;NS10:CustId xmlns:NS10="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS10:GovIssueIdent&gt;&lt;NS10:GovIssueIdentType&gt;1&lt;/NS10:GovIssueIdentType&gt;&lt;NS10:IdentSerialNum&gt;79641609&lt;/NS10:IdentSerialNum&gt;&lt;/NS10:GovIssueIdent&gt;&lt;/NS10:CustId&gt;&lt;NS11:ProductId xmlns:NS11="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS11:Concept&gt;SE&lt;/NS11:Concept&gt;&lt;NS11:AccountNumber&gt;*********4811&lt;/NS11:AccountNumber&gt;&lt;NS11:Amt&gt;1000&lt;/NS11:Amt&gt;&lt;/NS11:ProductId&gt;&lt;/NS1:RtnBcSettleAccGMFRq&gt;&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743540767439&lt;/MSGID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743540767439&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;*********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743540767439&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743540767439&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12ce77c03&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743540767439&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;*********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743540767439&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;9250910009488449&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12ce77c03&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;MODULEID/&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MULTITRIPID&gt;6250910008746183&lt;/MULTITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;NEW&lt;/ACTION&gt;&lt;MSGSTAT&gt;FAILURE&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743540767439&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;*********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743540767439&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_ERROR_RESP&gt;&lt;ERROR&gt;&lt;ECODE&gt;&lt;![CDATA[ST-ACC-318]]&gt;&lt;/ECODE&gt;&lt;EDESC&gt;&lt;![CDATA[Error al validar número de cuenta.]]&gt;&lt;/EDESC&gt;&lt;/ERROR&gt;&lt;/FCUBS_ERROR_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;FLEXCUBE&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;9250910009488449&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12ce77c03&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;MODULEID/&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;DESTINATION&gt;CNL&lt;/DESTINATION&gt;&lt;MULTITRIPID&gt;6250910008746183&lt;/MULTITRIPID&gt;&lt;FUNCTIONID&gt;DEGRTTLR&lt;/FUNCTIONID&gt;&lt;ACTION&gt;NEW&lt;/ACTION&gt;&lt;MSGSTAT&gt;FAILURE&lt;/MSGSTAT&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SERVERSTAT&lt;/NAME&gt;&lt;VALUE&gt;HOST&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743540767439&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;*********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743540767439&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_ERROR_RESP&gt;&lt;ERROR&gt;&lt;ECODE&gt;&lt;![CDATA[ST-ACC-318]]&gt;&lt;/ECODE&gt;&lt;EDESC&gt;&lt;![CDATA[Error al validar número de cuenta.]]&gt;&lt;/EDESC&gt;&lt;/ERROR&gt;&lt;/FCUBS_ERROR_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;&lt;ifx:Status&gt;&lt;ifx:StatusCode&gt;2323&lt;/ifx:StatusCode&gt;&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;&lt;ifx:StatusDesc&gt;Error al validar numero de cuenta.&lt;/ifx:StatusDesc&gt;&lt;ifx:AdditionalStatus&gt;&lt;ifx:StatusCode&gt;18&lt;/ifx:StatusCode&gt;&lt;ifx:StatusDesc&gt;ST-ACC-318::Error al validar número de cuenta.&lt;/ifx:StatusDesc&gt;&lt;/ifx:AdditionalStatus&gt;&lt;/ifx:Status&gt;&lt;ifx:RqUID&gt;1743540767439&lt;/ifx:RqUID&gt;&lt;NS3:MsgRqHdr xmlns:NS3="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS3:ClientApp&gt;&lt;NS3:Org&gt;BPOP&lt;/NS3:Org&gt;&lt;NS3:Name&gt;CANALES&lt;/NS3:Name&gt;&lt;NS3:Version&gt;1&lt;/NS3:Version&gt;&lt;/NS3:ClientApp&gt;&lt;NS4:Channel xmlns:NS4="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/NS4:Channel&gt;&lt;NS3:BankInfo&gt;&lt;NS3:BankId&gt;0002&lt;/NS3:BankId&gt;&lt;NS3:Name&gt;BPOP&lt;/NS3:Name&gt;&lt;NS3:BranchId&gt;025&lt;/NS3:BranchId&gt;&lt;/NS3:BankInfo&gt;&lt;NS5:ClientDt xmlns:NS5="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/NS5:ClientDt&gt;&lt;NS6:IPAddr xmlns:NS6="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/NS6:IPAddr&gt;&lt;NS3:UserId&gt;&lt;NS3:GovIssueIdent&gt;&lt;NS3:GovIssueIdentType&gt;CC&lt;/NS3:GovIssueIdentType&gt;&lt;NS3:IdentSerialNum&gt;79641609B&lt;/NS3:IdentSerialNum&gt;&lt;/NS3:GovIssueIdent&gt;&lt;/NS3:UserId&gt;&lt;NS7:Reverse xmlns:NS7="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/NS7:Reverse&gt;&lt;NS8:Language xmlns:NS8="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/NS8:Language&gt;&lt;NS9:NextDay xmlns:NS9="urn://grupoaval.com/xsd/ifx/v2/"&gt;2025-04-01T15:52:47.817512-05:00&lt;/NS9:NextDay&gt;&lt;/NS3:MsgRqHdr&gt;&lt;ifx:MsgRsHdr&gt;&lt;ifx:TxCostAmt&gt;&lt;ifx:CurAmt&gt;&lt;ifx:Amt&gt;0&lt;/ifx:Amt&gt;&lt;ifx:CurCode&gt;COP&lt;/ifx:CurCode&gt;&lt;/ifx:CurAmt&gt;&lt;/ifx:TxCostAmt&gt;&lt;ifx:EffDt&gt;2025-04-01T15:52:47.817512-05:00&lt;/ifx:EffDt&gt;&lt;ifx:RemainRec&gt;false&lt;/ifx:RemainRec&gt;&lt;/ifx:MsgRsHdr&gt;&lt;NS10:CustId xmlns:NS10="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS10:GovIssueIdent&gt;&lt;NS10:GovIssueIdentType&gt;1&lt;/NS10:GovIssueIdentType&gt;&lt;NS10:IdentSerialNum&gt;79641609&lt;/NS10:IdentSerialNum&gt;&lt;/NS10:GovIssueIdent&gt;&lt;/NS10:CustId&gt;&lt;/v1:RtnBcSettleAccGMFRs&gt;&lt;/NS1:addRtnBcSettleAccGMFResponse&gt;&lt;/XMLNSC&gt;
-      </details>
-      </td>
-    </tr>
-  </tbody>
+<td>Mensaje de Respuesta</td>
+<td>
+<details>
+      Mensaje de Respuesta por SOAPUI: <br/>
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+<code class="language-http">
+ 
+HTTP/1.1 206 Partial Content
+X-Original-HTTP-Status-Code: 206
+X-IBM-ACE-Message-Id: (0001ABB6-69AAEF72-00000004)
+X-RqUID: 1772810098191
+X-ApprovalId: 0
+Content-Type: application/json;charset=utf-8
+Server: IBM App Connect Enterprise
+Date: Fri, 06 Mar 2026 15:14:58 GMT
+Strict-Transport-Security: max-age=31536000
+Content-Length: 349
+ 
+ 
+{"MsgRsHdr": {"Status": {
+   "StatusCode": "100",
+   "ServerStatusCode": "404",
+   "Severity": "Error",
+   "StatusDesc": "No es posible procesar la transacción. Comuníquese con la Entidad.",
+   "AdditionalStatus":    {
+      "StatusCode": "100",
+      "ServerStatusCode": "404",
+      "Severity": "Error",
+      "StatusDesc": "El contacto con id: 12 no fue encontrado"
+   },
+   "EndDt": "2026-03-06 10:14:58.474884"
+}}}
+ 
+</code>
+</details>
+</td>
+<td rowspan="2">Funciona</td>
+<td rowspan="2">Se envia un contacto inexistente</td>
+</tr>
+<tr>
+<td>Trazabilidad</td>
+<td>
+<details>
+<summary>Detalles</summary>
+		Traza del Servicio:
+<table border="1" style="width:100%;"><tr><th>Log</th><th>IDE_EVT_TX</th><th>IDE_TX</th><th>IDE_EMS</th><th>IDE_PROVIDER</th><th>DATE_EVT_TX</th><th>VAL_NAM_NODE_MSG_TX</th><th>COD_TYPE_EVT_TX</th><th>TRX_TYPE_INVOCATION</th><th>IDE_SERVICE</th><th>OPERATION_NAME</th><th>VAL_MSG_EVT_TX</th><th>VAL_DESC_EVT_TX</th></tr>
+ 
+ 
+<tr><td>1</td><td>3609269135</td><td>1772810098191</td><td>BM</td><td>IBUS</td><td>20260306101458330</td><td>1</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountASTFcdRest</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;ContactInfo&quot;:{&quot;ContactId&quot;:12,&quot;ContactName&quot;:&quot;Alexander&quot;,&quot;NickName&quot;:&quot;AlexG&quot;,&quot;GovIssueIdent&quot;:{&quot;GovIssueIdentType&quot;:&quot;CC&quot;,&quot;IdentSerialNum&quot;:&quot;******5986&quot;},&quot;DepAcctIdTo&quot;:{&quot;DepAcctId&quot;:{&quot;AcctId&quot;:&quot;********8554&quot;,&quot;AcctType&quot;:&quot;AHO&quot;,&quot;BankInfo&quot;:{&quot;BankId&quot;:&quot;2&quot;,&quot;Name&quot;:&quot;BANCO POPULAR&quot;}}},&quot;Favorite&quot;:true}}</pre></details></td><td></td></tr>
+<tr><td>2</td><td>3609269136</td><td>1772810098191</td><td>BM</td><td>AST</td><td>20260306101458340</td><td>2</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountAST</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;contact&quot;:{&quot;contact_info&quot;:{&quot;id_type&quot;:&quot;CC&quot;,&quot;id_number&quot;:&quot;******5986&quot;,&quot;name&quot;:&quot;Alexander&quot;,&quot;nickname&quot;:&quot;AlexG&quot;},&quot;bank&quot;:{&quot;bank_code&quot;:&quot;2&quot;,&quot;bank_name&quot;:&quot;BANCO POPULAR&quot;},&quot;account&quot;:{&quot;account_type&quot;:&quot;AHO&quot;,&quot;account_number&quot;:&quot;********8554&quot;},&quot;favorite&quot;:true}}</pre></details></td><td></td></tr>
+<tr><td>3</td><td>3609269137</td><td>1772810098191</td><td>BM</td><td>AST</td><td>20260306101458474</td><td>3</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountAST</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;timestamp&quot;:&quot;2026-03-06T10:14:58&quot;,&quot;status&quot;:404,&quot;error&quot;:&quot;Not Found&quot;,&quot;message&quot;:&quot;El contacto con id: 12 no fue encontrado&quot;,&quot;path&quot;:&quot;\/cad\/api\/v1\/contact\/12&quot;}</pre></details></td><td></td></tr>
+<tr><td>4</td><td>3609269138</td><td>1772810098191</td><td>BM</td><td>IBUS</td><td>20260306101458491</td><td>4</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountASTFcdRest</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;MsgRsHdr&quot;:{&quot;Status&quot;:{&quot;StatusCode&quot;:&quot;100&quot;,&quot;ServerStatusCode&quot;:&quot;404&quot;,&quot;Severity&quot;:&quot;Error&quot;,&quot;StatusDesc&quot;:&quot;No es posible procesar la transacción. Comuníquese con la Entidad.&quot;,&quot;AdditionalStatus&quot;:{&quot;StatusCode&quot;:&quot;100&quot;,&quot;ServerStatusCode&quot;:&quot;404&quot;,&quot;Severity&quot;:&quot;Error&quot;,&quot;StatusDesc&quot;:&quot;El contacto con id: 12 no fue encontrado&quot;},&quot;EndDt&quot;:&quot;2026-03-06 10:14:58.474884&quot;}}}</pre></details></td><td>No es posible procesar la transacción. Comuníquese con la Entidad.</td></tr>
+ 
 </table>
-
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+ 
 ## CP03 - ERROR VALIDACION ESTRUCTURA
-
+ 
 <table border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th rowspan="2">ID<br>CasoPrueba</th>
-      <th colspan="3">Caso de Prueba – Error Validacion De Estructura</th>
-      <th colspan="2">Fecha de Ejecución : 02/04/2025</th>
-    </tr>
-    <tr>
-      <td colspan="3">
+<thead>
+<tr>
+<th rowspan="2">ID<br>CasoPrueba</th>
+<th colspan="3">Caso de Prueba – Error Validacion De Estructura</th>
+<th colspan="2">Fecha de Ejecución : 06/03/2026</th>
+</tr>
+<tr>
+<td colspan="3">
         URL de prueba:
-        <a href="#">https://10.213.130.25:55544/services/fiduciaria</a>
-      </td>
-      <th>ESTADO PRUEBA</th>
-      <th>OBSERVACIONES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="2">1</td>
-      <td rowspan="2">
-      <details>
+<a href="#">[https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact</a>](https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact%3C/a%3E)
+</td>
+<th>ESTADO PRUEBA</th>
+<th>OBSERVACIONES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="2">1</td>
+<td rowspan="2">
+<details>
         Mensaje inyectado por SoapUI:<br/>
-        <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-&lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-   &lt;soapenv:Header/&gt;
-   &lt;soapenv:Body&gt;
-      &lt;v1:addRtnBcSettleAccGMFRequest&gt;
-         &lt;v1:RtnBcSettleAccGMFRq&gt;
-               &lt;ifx:MsgRqHdr&gt;
-               &lt;ifx:ClientApp&gt;
-                  &lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-                  &lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-                  &lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-               &lt;/ifx:ClientApp&gt;
-               &lt;v2:Channel&gt;CANALES&lt;/v2:Channel&gt;
-               &lt;ifx:BankInfo&gt;
-                  &lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-                  &lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-                  &lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-               &lt;/ifx:BankInfo&gt;
-               &lt;v2:ClientDt&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-               &lt;v2:IPAddr&gt;1&lt;/v2:IPAddr&gt;
-               &lt;ifx:UserId&gt;
-                  &lt;ifx:GovIssueIdent&gt;
-                     &lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-                     &lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-                  &lt;/ifx:GovIssueIdent&gt;
-               &lt;/ifx:UserId&gt;
-               &lt;v2:Reverse&gt;false&lt;/v2:Reverse&gt;
-               &lt;v2:Language&gt;ES&lt;/v2:Language&gt;
-               &lt;v2:NextDay&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-            &lt;/ifx:MsgRqHdr&gt;
-            &lt;ifx:CustId&gt;
-               &lt;ifx:GovIssueIdent&gt;
-                  &lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-                  &lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-               &lt;/ifx:GovIssueIdent&gt;
-            &lt;/ifx:CustId&gt;
-            &lt;ifx:ProductId&gt;
-               &lt;ifx:Concept&gt;SE&lt;/ifx:Concept&gt;
-               &lt;ifx:AccountNumber&gt;500a800124811&lt;/ifx:AccountNumber&gt;
-               &lt;ifx:Amt&gt;1000&lt;/ifx:Amt&gt;
-            &lt;/ifx:ProductId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRq&gt;
-      &lt;/v1:addRtnBcSettleAccGMFRequest&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
-        </pre>
-        </details>
-      </td>
-      <td>Mensaje de Respuesta</td>
-      <td>
-      <details>
-      Mensaje de Respuesta por SOAPUI:<br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;env:Envelope xmlns:mgmt="http://www.datapower.com/schemas/management" xmlns:date="http://exslt.org/dates-and-times" xmlns:dpquery="http://www.datapower.com/param/query" xmlns:env="http://schemas.xmlsoap.org/soap/envelope/"&gt;
-   &lt;env:Body&gt;
-      &lt;env:Fault&gt;
-         &lt;faultcode&gt;env:Server&lt;/faultcode&gt;
-         &lt;faultstring&gt;0x00230001: https://10.213.130.25:55544/services/fiduciaria: cvc-particle 3.1: in element {urn://grupoaval.com/inquiries/v1/}RtnBcSettleAccGMFRq of type {urn://grupoaval.com/accounts/v1/}RtnBcSettleAccGMFRq_Type, found &lt;ifx:MsgRqHdr&gt; (in namespace urn://grupoaval.com/xsd/ifx/), but next item should be {urn://grupoaval.com/xsd/ifx/}RqUID&lt;/faultstring&gt;
-         &lt;detail&gt;
-            &lt;errorCode&gt;0x00230001&lt;/errorCode&gt;
-            &lt;errorMessage&gt;https://10.213.130.25:55544/services/fiduciaria: cvc-particle 3.1: in element {urn://grupoaval.com/inquiries/v1/}RtnBcSettleAccGMFRq of type {urn://grupoaval.com/accounts/v1/}RtnBcSettleAccGMFRq_Type, found &lt;ifx:MsgRqHdr&gt; (in namespace urn://grupoaval.com/xsd/ifx/), but next item should be {urn://grupoaval.com/xsd/ifx/}RqUID&lt;/errorMessage&gt;
-            &lt;RqUID/&gt;
-         &lt;/detail&gt;
-      &lt;/env:Fault&gt;
-   &lt;/env:Body&gt;
-&lt;/env:Envelope&gt;
-  </details>
-  </td>
-      <td rowspan="2">No Funciona, puesto que no deja trazabilidad</td>
-      <td rowspan="2">Se elimiina campo obligatorio</td>
-    </tr>
-    <tr>
-      <td>Trazabilidad</td>
-      <td>
-      <details>
-      Traza del Servicio:<br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;Sin Traza&gt;
-      </details>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## CP04 - ERROR TIMEOUT BACKEND
-
-<table border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th rowspan="2">ID<br>CasoPrueba</th>
-      <th colspan="3">Caso de Prueba – Error Timeout Backend</th>
-      <th colspan="2">Fecha de Ejecución : 02/04/2025</th>
-    </tr>
-    <tr>
-      <td colspan="3">
-        URL de prueba:
-        <a href="#">https://10.200.157.5:9023/accounts/SSL/ReturnBalanceSettleAccGMF</a>
-      </td>
-      <th>ESTADO PRUEBA</th>
-      <th>OBSERVACIONES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="2">1</td>
-      <td rowspan="2">
-      <details>
-        Mensaje inyectado por SoapUI:<br/>
-        <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-&lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-   &lt;soapenv:Header/&gt;
-   &lt;soapenv:Body&gt;
-      &lt;v1:addRtnBcSettleAccGMFRequest&gt;
-         &lt;v1:RtnBcSettleAccGMFRq&gt;
-           &lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;${=java.lang.System.currentTimeMillis()}&lt;/ifx:RqUID&gt;
-			&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:ClientApp&gt;
-					&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-					&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-					&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-				&lt;/ifx:ClientApp&gt;
-				&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;
-				&lt;ifx:BankInfo&gt;
-					&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-					&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;					
-				&lt;/ifx:BankInfo&gt;
-				&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-				&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;
-				&lt;ifx:UserId&gt;
-					&lt;ifx:GovIssueIdent&gt;
-						&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-						&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-					&lt;/ifx:GovIssueIdent&gt;
-				&lt;/ifx:UserId&gt;
-				&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;
-				&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;
-				&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-			&lt;/ifx:MsgRqHdr&gt;
-			&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:GovIssueIdent&gt;
-					&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-					&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-				&lt;/ifx:GovIssueIdent&gt;
-			&lt;/ifx:CustId&gt;
-            &lt;ifx:ProductId&gt;
-               &lt;ifx:Concept&gt;SE&lt;/ifx:Concept&gt;
-               &lt;ifx:AccountNumber&gt;500800124811&lt;/ifx:AccountNumber&gt;
-               
-               &lt;ifx:Amt&gt;1000&lt;/ifx:Amt&gt;
-            &lt;/ifx:ProductId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRq&gt;
-      &lt;/v1:addRtnBcSettleAccGMFRequest&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
-        </pre>
-        </details>
-      </td>
-      <td>Mensaje de Respuesta</td>
-      <td>
-      <details>
-      Mensaje de Respuesta por SOAPUI: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"&gt;
-   &lt;soapenv:Body&gt;
-      &lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
-         &lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-            &lt;ifx:Status&gt;
-               &lt;ifx:StatusCode&gt;91&lt;/ifx:StatusCode&gt;
-               &lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;
-               &lt;ifx:StatusDesc&gt;TIEMPO RESPUESTA EXPIRADO&lt;/ifx:StatusDesc&gt;
-               &lt;ifx:AdditionalStatus&gt;
-                  &lt;ifx:StatusCode&gt;91&lt;/ifx:StatusCode&gt;
-                  &lt;ifx:StatusDesc&gt;91::Error de Timeout Procesando Mensaje en FlexCube - Srv CORE&lt;/ifx:StatusDesc&gt;
-               &lt;/ifx:AdditionalStatus&gt;
-            &lt;/ifx:Status&gt;
-            &lt;ifx:RqUID&gt;1743629410142&lt;/ifx:RqUID&gt;
-            &lt;ifx:MsgRqHdr&gt;
-               &lt;ifx:ClientApp&gt;
-                  &lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-                  &lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-                  &lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-               &lt;/ifx:ClientApp&gt;
-               &lt;v2:Channel&gt;CANALES&lt;/v2:Channel&gt;
-               &lt;ifx:BankInfo&gt;
-                  &lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-                  &lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-               &lt;/ifx:BankInfo&gt;
-               &lt;v2:ClientDt&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-               &lt;v2:IPAddr&gt;1&lt;/v2:IPAddr&gt;
-               &lt;ifx:UserId&gt;
-                  &lt;ifx:GovIssueIdent&gt;
-                     &lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-                     &lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-                  &lt;/ifx:GovIssueIdent&gt;
-               &lt;/ifx:UserId&gt;
-               &lt;v2:Reverse&gt;false&lt;/v2:Reverse&gt;
-               &lt;v2:Language&gt;ES&lt;/v2:Language&gt;
-               &lt;v2:NextDay&gt;2025-04-02T16:30:16.669278-05:00&lt;/v2:NextDay&gt;
-            &lt;/ifx:MsgRqHdr&gt;
-            &lt;ifx:MsgRsHdr&gt;
-               &lt;ifx:TxCostAmt&gt;
-                  &lt;ifx:CurAmt&gt;
-                     &lt;ifx:Amt&gt;0&lt;/ifx:Amt&gt;
-                     &lt;ifx:CurCode&gt;COP&lt;/ifx:CurCode&gt;
-                  &lt;/ifx:CurAmt&gt;
-               &lt;/ifx:TxCostAmt&gt;
-               &lt;ifx:EffDt&gt;2025-04-02T16:30:16.669278-05:00&lt;/ifx:EffDt&gt;
-               &lt;ifx:RemainRec&gt;false&lt;/ifx:RemainRec&gt;
-            &lt;/ifx:MsgRsHdr&gt;
-            &lt;ifx:CustId&gt;
-               &lt;ifx:GovIssueIdent&gt;
-                  &lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-                  &lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-               &lt;/ifx:GovIssueIdent&gt;
-            &lt;/ifx:CustId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRs&gt;
-      &lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
-  </details>
-  </td>
-      <td rowspan="2">Funciona</td>
-      <td rowspan="2"> Se elimina el campo de oficina</td>
-    </tr>
-    <tr>
-      <td>Trazabilidad</td>
-      <td>
-      <details>
-      Traza del Servicio: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-    &lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;NS1:RtnBcSettleAccGMFRq&gt;&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;1743629410142&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS2:Concept&gt;SE&lt;/NS2:Concept&gt;&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;&lt;/NS2:ProductId&gt;&lt;/NS1:RtnBcSettleAccGMFRq&gt;&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743629410142&lt;/MSGID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743629410142&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743629410142&lt;/XREF&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743629410142&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc813&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743629410142&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743629410142&lt;/XREF&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743629410142&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc813&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743629410142&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;MSGSTAT&gt;FAILURE&lt;/MSGSTAT&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743629410142&lt;/XREF&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_ERROR_RESP&gt;&lt;ERROR&gt;&lt;ECODE&gt;91&lt;/ECODE&gt;&lt;EDESC&gt;Error de Timeout Procesando Mensaje en FlexCube - Srv CORE&lt;/EDESC&gt;&lt;/ERROR&gt;&lt;/FCUBS_ERROR_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_RES_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743629410142&lt;/MSGID&gt;&lt;CORRELID&gt;414d5120574d4244455642502020202067a98be12d0cc813&lt;/CORRELID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743629410142&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;MSGSTAT&gt;FAILURE&lt;/MSGSTAT&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743629410142&lt;/XREF&gt;&lt;/Transaction-Details&gt;&lt;FCUBS_ERROR_RESP&gt;&lt;ERROR&gt;&lt;ECODE&gt;91&lt;/ECODE&gt;&lt;EDESC&gt;Error de Timeout Procesando Mensaje en FlexCube - Srv CORE&lt;/EDESC&gt;&lt;/ERROR&gt;&lt;/FCUBS_ERROR_RESP&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_RES_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;&lt;ifx:Status&gt;&lt;ifx:StatusCode&gt;91&lt;/ifx:StatusCode&gt;&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;&lt;ifx:StatusDesc&gt;TIEMPO RESPUESTA EXPIRADO&lt;/ifx:StatusDesc&gt;&lt;ifx:AdditionalStatus&gt;&lt;ifx:StatusCode&gt;91&lt;/ifx:StatusCode&gt;&lt;ifx:StatusDesc&gt;91::Error de Timeout Procesando Mensaje en FlexCube - Srv CORE&lt;/ifx:StatusDesc&gt;&lt;/ifx:AdditionalStatus&gt;&lt;/ifx:Status&gt;&lt;ifx:RqUID&gt;1743629410142&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2025-04-02T16:30:16.669278-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:MsgRsHdr&gt;&lt;ifx:TxCostAmt&gt;&lt;ifx:CurAmt&gt;&lt;ifx:Amt&gt;0&lt;/ifx:Amt&gt;&lt;ifx:CurCode&gt;COP&lt;/ifx:CurCode&gt;&lt;/ifx:CurAmt&gt;&lt;/ifx:TxCostAmt&gt;&lt;ifx:EffDt&gt;2025-04-02T16:30:16.669278-05:00&lt;/ifx:EffDt&gt;&lt;ifx:RemainRec&gt;false&lt;/ifx:RemainRec&gt;&lt;/ifx:MsgRsHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;/v1:RtnBcSettleAccGMFRs&gt;&lt;/NS1:addRtnBcSettleAccGMFResponse&gt;&lt;/XMLNSC&gt;
-      </details>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## CP05 - ERROR CONEXION
-
-<table border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th rowspan="2">ID<br>CasoPrueba</th>
-      <th colspan="3">Caso de Prueba – Error de Conexion</th>
-      <th colspan="2">Fecha de Ejecución : 02/04/2025</th>
-    </tr>
-    <tr>
-      <td colspan="3">
-        URL de prueba:
-        <a href="#">https://10.200.157.5:9023/accounts/SSL/ReturnBalanceSettleAccGMF</a>
-      </td>
-      <th>ESTADO PRUEBA</th>
-      <th>OBSERVACIONES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="2">1</td>
-      <td rowspan="2">
-      <details>
-        Mensaje inyectado por SoapUI:<br/>
-        <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-&lt;XMLNSC&gt;
-	&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
-		&lt;NS1:RtnBcSettleAccGMFRq&gt;
-			&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;1743630430592&lt;/ifx:RqUID&gt;
-			&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:ClientApp&gt;
-					&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-					&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-					&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-				&lt;/ifx:ClientApp&gt;
-				&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;
-				&lt;ifx:BankInfo&gt;
-					&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-					&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-					&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-				&lt;/ifx:BankInfo&gt;
-				&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-				&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;
-				&lt;ifx:UserId&gt;
-					&lt;ifx:GovIssueIdent&gt;
-						&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-						&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-					&lt;/ifx:GovIssueIdent&gt;
-				&lt;/ifx:UserId&gt;
-				&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;
-				&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;
-				&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-			&lt;/ifx:MsgRqHdr&gt;
-			&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:GovIssueIdent&gt;
-					&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-					&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-				&lt;/ifx:GovIssueIdent&gt;
-			&lt;/ifx:CustId&gt;
-			&lt;NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;NS2:Concept&gt;SE&lt;/NS2:Concept&gt;
-				&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;
-				&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;
-			&lt;/NS2:ProductId&gt;
-		&lt;/NS1:RtnBcSettleAccGMFRq&gt;
-	&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;
-&lt;/XMLNSC&gt;
-        </pre>
-        </details>
-      </td>
-      <td>Mensaje de Respuesta</td>
-      <td>
-      <details>
-      Mensaje de Respuesta por SOAPUI: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;XMLNSC&gt;
-	&lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
-		&lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-			&lt;ifx:Status&gt;
-				&lt;ifx:StatusCode&gt;300&lt;/ifx:StatusCode&gt;
-				&lt;ifx:ServerStatusCode&gt;300&lt;/ifx:ServerStatusCode&gt;
-				&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;
-				&lt;ifx:StatusDesc&gt;No es posible procesar la transaccion - Problemas tecnicos. Por favor intente mas tarde.&lt;/ifx:StatusDesc&gt;
-				&lt;ifx:ServerStatusDesc&gt;ERROR&lt;/ifx:ServerStatusDesc&gt;
-				&lt;ifx:AdditionalStatus&gt;
-					&lt;ifx:StatusCode&gt;91&lt;/ifx:StatusCode&gt;
-					&lt;ifx:ServerStatusCode&gt;91&lt;/ifx:ServerStatusCode&gt;
-					&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;
-					&lt;ifx:StatusDesc&gt;User exception thrown by throw node :  - FCUBSRTService_CreateTransaction FC - TimeOut recibiendo mensaje de respuesta de Adaptador de Integracion. - &lt;/ifx:StatusDesc&gt;
-				&lt;/ifx:AdditionalStatus&gt;
-			&lt;/ifx:Status&gt;
-			&lt;ifx:RqUID&gt;1743630430592&lt;/ifx:RqUID&gt;
-			&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:ClientApp&gt;
-					&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-					&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-					&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-				&lt;/ifx:ClientApp&gt;
-				&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;
-				&lt;ifx:BankInfo&gt;
-					&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-					&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-					&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-				&lt;/ifx:BankInfo&gt;
-				&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-				&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;
-				&lt;ifx:UserId&gt;
-					&lt;ifx:GovIssueIdent&gt;
-						&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-						&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-					&lt;/ifx:GovIssueIdent&gt;
-				&lt;/ifx:UserId&gt;
-				&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;
-				&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;
-				&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-			&lt;/ifx:MsgRqHdr&gt;
-			&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:GovIssueIdent&gt;
-					&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-					&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-				&lt;/ifx:GovIssueIdent&gt;
-			&lt;/ifx:CustId&gt;
-		&lt;/v1:RtnBcSettleAccGMFRs&gt;
-	&lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
-&lt;/XMLNSC&gt;
-  </details>
-  </td>
-      <td rowspan="2">Funciona</td>
-      <td rowspan="2"> Se inhabilita el adaptador de FC</td>
-    </tr>
-    <tr>
-      <td>Trazabilidad</td>
-      <td>
-      <details>
-      Traza del Servicio: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;NS1:RtnBcSettleAccGMFRq&gt;&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;1743630430592&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS2:Concept&gt;SE&lt;/NS2:Concept&gt;&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;&lt;/NS2:ProductId&gt;&lt;/NS1:RtnBcSettleAccGMFRq&gt;&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;FCUBS_REQ_ENV xmlns="http://fcubs.ofss.com/service/FCUBSRTService"&gt;&lt;FCUBS_HEADER&gt;&lt;SOURCE&gt;CNL&lt;/SOURCE&gt;&lt;UBSCOMP&gt;FCUBS&lt;/UBSCOMP&gt;&lt;MSGID&gt;1743630430592&lt;/MSGID&gt;&lt;USERID&gt;CHNLUSER1&lt;/USERID&gt;&lt;BRANCH&gt;025&lt;/BRANCH&gt;&lt;SERVICE&gt;FCUBSRTService&lt;/SERVICE&gt;&lt;OPERATION&gt;CreateTransaction&lt;/OPERATION&gt;&lt;SOURCE_OPERATION&gt;CreateTransaction&lt;/SOURCE_OPERATION&gt;&lt;SOURCE_USERID&gt;79641609B&lt;/SOURCE_USERID&gt;&lt;ADDL&gt;&lt;PARAM&gt;&lt;NAME&gt;CUTOFFSTAT&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;SSUPERVISION&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;TERMINAL&lt;/NAME&gt;&lt;VALUE&gt;1&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;PARAM&gt;&lt;NAME&gt;XREF&lt;/NAME&gt;&lt;VALUE&gt;1743630430592&lt;/VALUE&gt;&lt;/PARAM&gt;&lt;/ADDL&gt;&lt;/FCUBS_HEADER&gt;&lt;FCUBS_BODY&gt;&lt;Transaction-Details&gt;&lt;TXNACC&gt;********4811&lt;/TXNACC&gt;&lt;PRD&gt;A2BE&lt;/PRD&gt;&lt;TXNAMT&gt;1000&lt;/TXNAMT&gt;&lt;TXNCCY&gt;COP&lt;/TXNCCY&gt;&lt;XREF&gt;1743630430592&lt;/XREF&gt;&lt;BRN&gt;025&lt;/BRN&gt;&lt;/Transaction-Details&gt;&lt;/FCUBS_BODY&gt;&lt;/FCUBS_REQ_ENV&gt;&lt;/XMLNSC&gt;&lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;&lt;ifx:Status&gt;&lt;ifx:StatusCode&gt;300&lt;/ifx:StatusCode&gt;&lt;ifx:ServerStatusCode&gt;300&lt;/ifx:ServerStatusCode&gt;&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;&lt;ifx:StatusDesc&gt;No es posible procesar la transaccion - Problemas tecnicos. Por favor intente mas tarde.&lt;/ifx:StatusDesc&gt;&lt;ifx:ServerStatusDesc&gt;ERROR&lt;/ifx:ServerStatusDesc&gt;&lt;ifx:AdditionalStatus&gt;&lt;ifx:StatusCode&gt;91&lt;/ifx:StatusCode&gt;&lt;ifx:ServerStatusCode&gt;91&lt;/ifx:ServerStatusCode&gt;&lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;&lt;ifx:StatusDesc&gt;User exception thrown by throw node :  - FCUBSRTService_CreateTransaction FC - TimeOut recibiendo mensaje de respuesta de Adaptador de Integracion. - &lt;/ifx:StatusDesc&gt;&lt;/ifx:AdditionalStatus&gt;&lt;/ifx:Status&gt;&lt;ifx:RqUID&gt;1743630430592&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;/v1:RtnBcSettleAccGMFRs&gt;&lt;/NS1:addRtnBcSettleAccGMFResponse&gt;&lt;/XMLNSC&gt;
-      </details>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## CP06 - ERROR APLICACION
-
-<table border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th rowspan="2">ID<br>CasoPrueba</th>
-      <th colspan="3">Caso de Prueba – Error Aplicacion</th>
-      <th colspan="2">Fecha de Ejecución : 02/04/2025</th>
-    </tr>
-    <tr>
-      <td colspan="3">
-        URL de prueba:
-        <a href="#">https://10.200.157.5:9023/accounts/SSL/ReturnBalanceSettleAccGMF</a>
-      </td>
-      <th>ESTADO PRUEBA</th>
-      <th>OBSERVACIONES</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="2">1</td>
-      <td rowspan="2">
-      <details>
-        Mensaje inyectado por SoapUI:<br />
-        <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-&lt;XMLNSC&gt;
-	&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
-		&lt;NS1:RtnBcSettleAccGMFRq&gt;
-			&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;1743630430592&lt;/ifx:RqUID&gt;
-			&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:ClientApp&gt;
-					&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-					&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-					&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-				&lt;/ifx:ClientApp&gt;
-				&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;
-				&lt;ifx:BankInfo&gt;
-					&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-					&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-					&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-				&lt;/ifx:BankInfo&gt;
-				&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-				&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;
-				&lt;ifx:UserId&gt;
-					&lt;ifx:GovIssueIdent&gt;
-						&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-						&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-					&lt;/ifx:GovIssueIdent&gt;
-				&lt;/ifx:UserId&gt;
-				&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;
-				&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;
-				&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-			&lt;/ifx:MsgRqHdr&gt;
-			&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;ifx:GovIssueIdent&gt;
-					&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-					&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-				&lt;/ifx:GovIssueIdent&gt;
-			&lt;/ifx:CustId&gt;
-			&lt;NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;
-				&lt;NS2:Concept&gt;SE&lt;/NS2:Concept&gt;
-				&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;
-				&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;
-			&lt;/NS2:ProductId&gt;
-		&lt;/NS1:RtnBcSettleAccGMFRq&gt;
-	&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;
-&lt;/XMLNSC&gt;
-        </pre>
-        </details>
-      </td>
-      <td>Mensaje de Respuesta</td>
-      <td>
-      <details>
-      Mensaje de Respuesta por SOAPUI: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">     
-   &lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"&gt;
-   &lt;soapenv:Body&gt;
-      &lt;NS1:addRtnBcSettleAccGMFResponse xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;
-         &lt;v1:RtnBcSettleAccGMFRs xmlns:v1="urn://grupoaval.com/accounts/v1/" xmlns:ifx="urn://grupoaval.com/xsd/ifx/" xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;
-            &lt;ifx:Status&gt;
-               &lt;ifx:StatusCode&gt;100&lt;/ifx:StatusCode&gt;
-               &lt;ifx:ServerStatusCode&gt;100&lt;/ifx:ServerStatusCode&gt;
-               &lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;
-               &lt;ifx:StatusDesc&gt;No es posible procesar la transacción. Comuníquese con la Entidad.&lt;/ifx:StatusDesc&gt;
-               &lt;ifx:ServerStatusDesc&gt;ERROR&lt;/ifx:ServerStatusDesc&gt;
-               &lt;ifx:AdditionalStatus&gt;
-                  &lt;ifx:StatusCode&gt;2667&lt;/ifx:StatusCode&gt;
-                  &lt;ifx:ServerStatusCode&gt;2667&lt;/ifx:ServerStatusCode&gt;
-                  &lt;ifx:Severity&gt;Error&lt;/ifx:Severity&gt;
-                  &lt;ifx:StatusDesc&gt;Failed to put message :  &lt;/ifx:StatusDesc&gt;
-               &lt;/ifx:AdditionalStatus&gt;
-            &lt;/ifx:Status&gt;
-            &lt;ifx:RqUID&gt;1743631141714&lt;/ifx:RqUID&gt;
-            &lt;ifx:MsgRqHdr&gt;
-               &lt;ifx:ClientApp&gt;
-                  &lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;
-                  &lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;
-                  &lt;ifx:Version&gt;1&lt;/ifx:Version&gt;
-               &lt;/ifx:ClientApp&gt;
-               &lt;v2:Channel&gt;CANALES&lt;/v2:Channel&gt;
-               &lt;ifx:BankInfo&gt;
-                  &lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;
-                  &lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;
-                  &lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;
-               &lt;/ifx:BankInfo&gt;
-               &lt;v2:ClientDt&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;
-               &lt;v2:IPAddr&gt;1&lt;/v2:IPAddr&gt;
-               &lt;ifx:UserId&gt;
-                  &lt;ifx:GovIssueIdent&gt;
-                     &lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;
-                     &lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;
-                  &lt;/ifx:GovIssueIdent&gt;
-               &lt;/ifx:UserId&gt;
-               &lt;v2:Reverse&gt;false&lt;/v2:Reverse&gt;
-               &lt;v2:Language&gt;ES&lt;/v2:Language&gt;
-               &lt;v2:NextDay&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;
-            &lt;/ifx:MsgRqHdr&gt;
-            &lt;ifx:CustId&gt;
-               &lt;ifx:GovIssueIdent&gt;
-                  &lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;
-                  &lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;
-               &lt;/ifx:GovIssueIdent&gt;
-            &lt;/ifx:CustId&gt;
-         &lt;/v1:RtnBcSettleAccGMFRs&gt;
-      &lt;/NS1:addRtnBcSettleAccGMFResponse&gt;
-   &lt;/soapenv:Body&gt;
-&lt;/soapenv:Envelope&gt;
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+<code>
+ 
+POST https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact HTTP/1.1
+Accept-Encoding: gzip,deflate
+X-RqUID: 1772810457256
+X-Channel: BM
+X-CompanyId: 0002
+X-IdentSerialNum: 1029309203
+X-IPAddr: 10.2.3.4
+X-BankId: 0002
+X-BankIdType: 1
+X-BranchId: 001
+X-ClientDt: 2026-03-06T16:19:00
+X-NextDay: 2026-03-06T16:19:00
+X-Reverse: false
+X-Language: es_CO
+Content-Type: application/json
+Content-Length: 436
+Host: 10.200.157.5:7859
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.5 (Java/17.0.12)
+ 
+{
+  "ContactInfo": {
+    "ContactId": 12,,
+    "ContactName": "Alexander",
+    "NickName": "AlexG",	
+    "GovIssueIdent": {
+      "GovIssueIdentType": "CC",
+      "IdentSerialNum": "1040735986"
+    },
+    "DepAcctIdTo": {
+      "DepAcctId": {
+        "AcctId": "500217098554",
+        "AcctType": "AHO",
+        "BankInfo": {
+          "BankId": "2",
+          "Name": "BANCO POPULAR"
+        }
+      }
+    },
+    "Favorite": true
+  }
+}
+ 
+</code>
+</pre>
 </details>
 </td>
-      <td rowspan="2">Funciona</td>
-      <td rowspan="2">Se inhibe objeto MQ</td>
-    </tr>
-    <tr>
-      <td>Trazabilidad</td>
-      <td>
-      <details>
-      Traza del Servicio: <br/>
-      <pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
-      &lt;XMLNSC&gt;&lt;NS1:addRtnBcSettleAccGMFRequest xmlns:NS1="urn://grupoaval.com/accounts/v1/"&gt;&lt;NS1:RtnBcSettleAccGMFRq&gt;&lt;ifx:RqUID xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;1743631141714&lt;/ifx:RqUID&gt;&lt;ifx:MsgRqHdr xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:ClientApp&gt;&lt;ifx:Org&gt;BPOP&lt;/ifx:Org&gt;&lt;ifx:Name&gt;CANALES&lt;/ifx:Name&gt;&lt;ifx:Version&gt;1&lt;/ifx:Version&gt;&lt;/ifx:ClientApp&gt;&lt;v2:Channel xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;CANALES&lt;/v2:Channel&gt;&lt;ifx:BankInfo&gt;&lt;ifx:BankId&gt;0002&lt;/ifx:BankId&gt;&lt;ifx:Name&gt;BPOP&lt;/ifx:Name&gt;&lt;ifx:BranchId&gt;025&lt;/ifx:BranchId&gt;&lt;/ifx:BankInfo&gt;&lt;v2:ClientDt xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2024-03-08T10:00:00&lt;/v2:ClientDt&gt;&lt;v2:IPAddr xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;1&lt;/v2:IPAddr&gt;&lt;ifx:UserId&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;CC&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609B&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:UserId&gt;&lt;v2:Reverse xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;false&lt;/v2:Reverse&gt;&lt;v2:Language xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;ES&lt;/v2:Language&gt;&lt;v2:NextDay xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/"&gt;2021-07-16T17:14:59.489-05:00&lt;/v2:NextDay&gt;&lt;/ifx:MsgRqHdr&gt;&lt;ifx:CustId xmlns:ifx="urn://grupoaval.com/xsd/ifx/"&gt;&lt;ifx:GovIssueIdent&gt;&lt;ifx:GovIssueIdentType&gt;1&lt;/ifx:GovIssueIdentType&gt;&lt;ifx:IdentSerialNum&gt;79641609&lt;/ifx:IdentSerialNum&gt;&lt;/ifx:GovIssueIdent&gt;&lt;/ifx:CustId&gt;&lt;NS2:ProductId xmlns:NS2="urn://grupoaval.com/xsd/ifx/"&gt;&lt;NS2:Concept&gt;SE&lt;/NS2:Concept&gt;&lt;NS2:AccountNumber&gt;********4811&lt;/NS2:AccountNumber&gt;&lt;NS2:Amt&gt;1000&lt;/NS2:Amt&gt;&lt;/NS2:ProductId&gt;&lt;/NS1:RtnBcSettleAccGMFRq&gt;&lt;/NS1:addRtnBcSettleAccGMFRequest&gt;&lt;/XMLNSC&gt;
-      </details>
-      </td>
-    </tr>
-  </tbody>
+<td>Mensaje de Respuesta</td>
+<td>
+<details>
+      Mensaje de Respuesta por SOAPUI:<br/>
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+<code>
+ 
+HTTP/1.1 500 Internal Server Error
+X-Original-HTTP-Status-Code: 500
+X-IBM-ACE-Message-Id: (0001AAB5-69AAF0D9-00000005)
+X-RqUID: 1772810457256
+X-ApprovalId: 0
+Content-Type: application/json;charset=utf-8
+Server: IBM App Connect Enterprise
+Date: Fri, 06 Mar 2026 15:20:57 GMT
+Strict-Transport-Security: max-age=31536000
+Content-Length: 712
+ 
+ 
+{"MsgRsHdr": {"Status": {
+   "StatusCode": "100",
+   "Severity": "Error",
+   "StatusDesc": "No es posible procesar la transacción. Comuníquese con la Entidad.",
+   "AdditionalStatus":    {
+      "ServerStatusCode": "5701",
+      "Severity": "Error",
+      "StatusDesc": "A JSON parsing error has occurred whilst parsing the JSON document :  - bancopopular.service.fcd.UpdateContactAccountASTFcd_REQ.ReceiveMsg -  - Error detected, rethrowing -  - co.com.bancopopular.common.modules.FacadeProcessMsgReqREST.Main -  - 21.3 -  - SET refOutputRoot = refInputMsg; -  - JSON parsing errors have occurred -  - JSON parsing errors have occurred -  - 3 -  - 17 -  - 0x0000002C -  - 0x00000010 -  - \"key\" -  - #/ContactInfo - "
+   },
+   "EndDt": "2026-03-06T10:20:57.3540"
+}}}
+ 
+</code>
+</details>
+</td>
+<td rowspan="2">Funciona pero no deja trazabilidad
+</td>
+<td rowspan="2">La responsabilidad de validación de estructura recae sobre el Datapower
+</tr>
+<tr>
+<td>Trazabilidad</td>
+<td>
+<details>
+      Traza del Servicio:<br/>
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+&lt;Sin Traza&gt;
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+ 
+## CP04 - ERROR TIMEOUT BACKEND
+ 
+<table border="1" cellspacing="0" cellpadding="5">
+<thead>
+<tr>
+<th rowspan="2">ID<br>CasoPrueba</th>
+<th colspan="3">Caso de Prueba – Error Timeout Backend</th>
+<th colspan="2">Fecha de Ejecución : 06/03/2026</th>
+</tr>
+<tr>
+<td colspan="3">
+        URL de prueba:
+<a href="#">https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact
+</a>
+</td>
+<th>ESTADO PRUEBA</th>
+<th>OBSERVACIONES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="2">1</td>
+<td rowspan="2">
+<details>
+        Mensaje inyectado por SoapUI:<br/>
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+<code>
+ 
+POST https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact HTTP/1.1
+Accept-Encoding: gzip,deflate
+X-RqUID: 1772810577005
+X-Channel: BM
+X-CompanyId: 0002
+X-IdentSerialNum: 1029309203
+X-IPAddr: 10.2.3.4
+X-BankId: 0002
+X-BankIdType: 1
+X-BranchId: 001
+X-ClientDt: 2026-03-06T16:19:00
+X-NextDay: 2026-03-06T16:19:00
+X-Reverse: false
+X-Language: es_CO
+Content-Type: application/json
+Content-Length: 435
+Host: 10.200.157.5:7859
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.5 (Java/17.0.12)
+ 
+{
+  "ContactInfo": {
+    "ContactId": 54,
+    "ContactName": "Alexander",
+    "NickName": "AlexG",	
+    "GovIssueIdent": {
+      "GovIssueIdentType": "CC",
+      "IdentSerialNum": "1040735986"
+    },
+    "DepAcctIdTo": {
+      "DepAcctId": {
+        "AcctId": "500217098555",
+        "AcctType": "AHO",
+        "BankInfo": {
+          "BankId": "2",
+          "Name": "BANCO POPULAR"
+        }
+      }
+    },
+    "Favorite": true
+  }
+}
+ 
+</code>
+</pre>
+</details>
+</td>
+<td>Mensaje de Respuesta</td>
+<td>
+<details>
+      Mensaje de Respuesta por SOAPUI: <br/>
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+<code>
+ 
+HTTP/1.1 500 Internal Server Error
+X-Original-HTTP-Status-Code: 500
+X-IBM-ACE-Message-Id: (0001ABB6-69AAF167-00000005)
+X-RqUID: 1772810577005
+X-ApprovalId: 0
+Content-Type: application/json;charset=utf-8
+Server: IBM App Connect Enterprise
+Date: Fri, 06 Mar 2026 15:23:19 GMT
+Strict-Transport-Security: max-age=31536000
+Content-Length: 877
+ 
+ 
+{"MsgRsHdr": {"Status": {
+   "StatusCode": "100",
+   "Severity": "Error",
+   "StatusDesc": "No es posible procesar la transacción. Comuníquese con la Entidad.",
+   "AdditionalStatus":    {
+      "ServerStatusCode": "3166",
+      "Severity": "Error",
+      "StatusDesc": "A timeout error occurred whilst performing an SSL socket operation :  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - Caught exception and rethrowing -  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - updateContact -  - A Web Service request has detected a SOCKET error whilst invoking a web service located at host &1, on port &2, on path &3. -  - 10.213.42.75 -  - 7003 -  - /cad/api/v1/contact/54 -  - A timeout error occurred whilst performing an SSL socket operation -  - connect -  - 3000 -  - java.net.SocketTimeoutException: Read timed out - "
+   },
+   "EndDt": "2026-03-06T10:23:19.7160"
+}}}
+ 
+</code>
+</details>
+</td>
+<td rowspan="2">Funciona</td>
+<td rowspan="2"> Se simula un timeout en debug
+</td>
+</tr>
+<tr>
+<td>Trazabilidad</td>
+<td>
+<details>
+<summary>Detalles</summary>
+		Traza del Servicio:
+<table border="1" style="width:100%;"><tr><th>Log</th><th>IDE_EVT_TX</th><th>IDE_TX</th><th>IDE_EMS</th><th>IDE_PROVIDER</th><th>DATE_EVT_TX</th><th>VAL_NAM_NODE_MSG_TX</th><th>COD_TYPE_EVT_TX</th><th>TRX_TYPE_INVOCATION</th><th>IDE_SERVICE</th><th>OPERATION_NAME</th><th>VAL_MSG_EVT_TX</th><th>VAL_DESC_EVT_TX</th></tr>
+ 
+<tr><td>1</td><td>3609269193</td><td>1772810577005</td><td>BM</td><td>IBUS</td><td>20260306102257068</td><td>1</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountASTFcdRest</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;ContactInfo&quot;:{&quot;ContactId&quot;:54,&quot;ContactName&quot;:&quot;Alexander&quot;,&quot;NickName&quot;:&quot;AlexG&quot;,&quot;GovIssueIdent&quot;:{&quot;GovIssueIdentType&quot;:&quot;CC&quot;,&quot;IdentSerialNum&quot;:&quot;******5986&quot;},&quot;DepAcctIdTo&quot;:{&quot;DepAcctId&quot;:{&quot;AcctId&quot;:&quot;********8555&quot;,&quot;AcctType&quot;:&quot;AHO&quot;,&quot;BankInfo&quot;:{&quot;BankId&quot;:&quot;2&quot;,&quot;Name&quot;:&quot;BANCO POPULAR&quot;}}},&quot;Favorite&quot;:true}}</pre></details></td><td></td></tr>
+<tr><td>2</td><td>3609269194</td><td>1772810577005</td><td>BM</td><td>AST</td><td>20260306102257085</td><td>2</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountAST</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;contact&quot;:{&quot;contact_info&quot;:{&quot;id_type&quot;:&quot;CC&quot;,&quot;id_number&quot;:&quot;******5986&quot;,&quot;name&quot;:&quot;Alexander&quot;,&quot;nickname&quot;:&quot;AlexG&quot;},&quot;bank&quot;:{&quot;bank_code&quot;:&quot;2&quot;,&quot;bank_name&quot;:&quot;BANCO POPULAR&quot;},&quot;account&quot;:{&quot;account_type&quot;:&quot;AHO&quot;,&quot;account_number&quot;:&quot;********8555&quot;},&quot;favorite&quot;:true}}</pre></details></td><td></td></tr>
+<tr><td>3</td><td>3609269176</td><td>1772810577005</td><td>BM</td><td>IBUS</td><td>20260306102319736</td><td>4</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountASTFcdRest</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;MsgRsHdr&quot;:{&quot;Status&quot;:{&quot;StatusCode&quot;:&quot;100&quot;,&quot;Severity&quot;:&quot;Error&quot;,&quot;StatusDesc&quot;:&quot;No es posible procesar la transacción. Comuníquese con la Entidad.&quot;,&quot;AdditionalStatus&quot;:{&quot;ServerStatusCode&quot;:&quot;3166&quot;,&quot;Severity&quot;:&quot;Error&quot;,&quot;StatusDesc&quot;:&quot;A timeout error occurred whilst performing an SSL socket operation :  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - Caught exception and rethrowing -  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - updateContact -  - A Web Service request has detected a SOCKET error whilst invoking a web service located at host &1, on port &2, on path &3. -  - 10.213.42.75 -  - 7003 -  - \/cad\/api\/v1\/contact\/54 -  - A timeout error occurred whilst performing an SSL socket operation -  - connect -  - 3000 -  - java.net.SocketTimeoutException: Read timed out - &quot;},&quot;EndDt&quot;:&quot;2026-03-06T10:23:19.7160&quot;}}}</pre></details></td><td>No es posible procesar la transacción. Comuníquese con la Entidad.</td></tr>
+<tr><td>4</td><td>3609269195</td><td>1772810577005</td><td>BM</td><td>IBUS</td><td>20260306102320758</td><td>2</td><td></td><td>SMTP</td><td>Email</td><td>SrvUpdateContactAccountAST</td><td><details><summary>Ver Traza</summary><pre>&lt;XMLNSC&gt;&lt;emailReq&gt;&lt;transactionInfoRq&gt;&lt;consumerName&gt;Exception&lt;/consumerName&gt;&lt;/transactionInfoRq&gt;&lt;emailInfo&gt;&lt;to&gt;notificationesb@bancopopular.com.co&lt;/to&gt;&lt;cc&gt;notificationesb@bancopopular.com.co&lt;/cc&gt;&lt;subject&gt;Notificacion por error en servicio SrvUpdateContactAccountAST - Modificación contacto en AST&lt;/subject&gt;&lt;body&gt;&lt;h2&gt;Error en Transaccion SrvUpdateContactAccountAST&lt;/h2&gt;&lt;br&gt;&lt;b&gt;Applicacion&lt;/b&gt;	: SrvUpdateContactAccountASTFcdRest&lt;/br&gt;&lt;br&gt;&lt;b&gt;Servicio&lt;/b&gt;		: SrvUpdateContactAccountAST&lt;/br&gt;&lt;br&gt;&lt;b&gt;MsgID&lt;/b&gt;		: 1772810577005&lt;/br&gt;&lt;br&gt;&lt;b&gt;IdLog&lt;/b&gt;		: 1&lt;/br&gt;&lt;br&gt;&lt;b&gt;Code Error&lt;/b&gt;	: 3166&lt;/br&gt;&lt;br&gt;&lt;b&gt;Desc Error&lt;/b&gt;	: A timeout error occurred whilst performing an SSL socket operation :  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - Caught exception and rethrowing -  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - updateContact -  - A Web Service request has detected a SOCKET error whilst invoking a web service located at host &amp;1, on port &amp;2, on path &amp;3. -  - 10.213.42.75 -  - 7003 -  - /cad/api/v1/contact/54 -  - A timeout error occurred whilst performing an SSL socket operation -  - connect -  - 3000 -  - java.net.SocketTimeoutException: Read timed out - &lt;/br&gt;&lt;/body&gt;&lt;numPerHours&gt;1&lt;/numPerHours&gt;&lt;numEmailSend&gt;0&lt;/numEmailSend&gt;&lt;/emailInfo&gt;&lt;/emailReq&gt;&lt;/XMLNSC&gt;</pre></details></td><td></td></tr>
+ 
+</table>
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+ 
+## CP05 - ERROR CONEXION
+ 
+<table border="1" cellspacing="0" cellpadding="5">
+<thead>
+<tr>
+<th rowspan="2">ID<br>CasoPrueba</th>
+<th colspan="3">Caso de Prueba – Error de Conexion</th>
+<th colspan="2">Fecha de Ejecución : 06/03/2026</th>
+</tr>
+<tr>
+<td colspan="3">
+        URL de prueba:
+<a href="#">https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact
+</a>
+</td>
+<th>ESTADO PRUEBA</th>
+<th>OBSERVACIONES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="2">1</td>
+<td rowspan="2">
+<details>
+        Mensaje inyectado por SoapUI:<br/>
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+<code>
+ 
+POST https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact HTTP/1.1
+Accept-Encoding: gzip,deflate
+X-RqUID: 1772810835337
+X-Channel: BM
+X-CompanyId: 0002
+X-IdentSerialNum: 1029309203
+X-IPAddr: 10.2.3.4
+X-BankId: 0002
+X-BankIdType: 1
+X-BranchId: 001
+X-ClientDt: 2026-03-06T16:19:00
+X-NextDay: 2026-03-06T16:19:00
+X-Reverse: false
+X-Language: es_CO
+Content-Type: application/json
+Content-Length: 435
+Host: 10.200.157.5:7859
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.5 (Java/17.0.12)
+ 
+{
+  "ContactInfo": {
+    "ContactId": 54,
+    "ContactName": "Alexander",
+    "NickName": "AlexG",	
+    "GovIssueIdent": {
+      "GovIssueIdentType": "CC",
+      "IdentSerialNum": "1040735986"
+    },
+    "DepAcctIdTo": {
+      "DepAcctId": {
+        "AcctId": "500217098555",
+        "AcctType": "AHO",
+        "BankInfo": {
+          "BankId": "2",
+          "Name": "BANCO POPULAR"
+        }
+      }
+    },
+    "Favorite": true
+  }
+}
+ 
+</code>
+</pre>
+</details>
+</td>
+<td>Mensaje de Respuesta</td>
+<td>
+<details>
+      Mensaje de Respuesta por SOAPUI: <br/>
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+<code>
+ 
+HTTP/1.1 500 Internal Server Error
+X-Original-HTTP-Status-Code: 500
+X-IBM-ACE-Message-Id: (0001ABB6-69AAF264-00000006)
+X-RqUID: 1772810835337
+X-ApprovalId: 0
+Content-Type: application/json;charset=utf-8
+Server: IBM App Connect Enterprise
+Date: Fri, 06 Mar 2026 15:27:32 GMT
+Strict-Transport-Security: max-age=31536000
+Content-Length: 909
+ 
+{"MsgRsHdr": {"Status": {
+   "StatusCode": "100",
+   "Severity": "Error",
+   "StatusDesc": "No es posible procesar la transacción. Comuníquese con la Entidad.",
+   "AdditionalStatus":    {
+      "ServerStatusCode": "3165",
+      "Severity": "Error",
+      "StatusDesc": "An error occurred whilst performing an SSL socket operation :  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - Caught exception and rethrowing -  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - updateContact -  - A Web Service request has detected a SOCKET error whilst invoking a web service located at host &1, on port &2, on path &3. -  - 10.213.130.26 -  - 55687 -  - /cad/api/v1/contact/54 -  - An error occurred whilst performing an SSL socket operation -  - connect -  - java.net.ConnectException: A remote host refused an attempted connect operation. (Connection refused) - "
+   },
+   "EndDt": "2026-03-06T10:27:32.7022"
+}}}
+ 
+</code>
+</details>
+</td>
+<td rowspan="2">Funciona</td>
+<td rowspan="2"> Resultado esperado cambiando la ip en debugger
+</td>
+</tr>
+<tr>
+<td>Trazabilidad</td>
+<td>
+<details>
+<summary>Detalles</summary>
+		Traza del Servicio:
+<table border="1" style="width:100%;"><tr><th>Log</th><th>IDE_EVT_TX</th><th>IDE_TX</th><th>IDE_EMS</th><th>IDE_PROVIDER</th><th>DATE_EVT_TX</th><th>VAL_NAM_NODE_MSG_TX</th><th>COD_TYPE_EVT_TX</th><th>TRX_TYPE_INVOCATION</th><th>IDE_SERVICE</th><th>OPERATION_NAME</th><th>VAL_MSG_EVT_TX</th><th>VAL_DESC_EVT_TX</th></tr>
+ 
+<tr><td>1</td><td>3609269207</td><td>1772810835337</td><td>BM</td><td>IBUS</td><td>20260306102715410</td><td>1</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountASTFcdRest</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;ContactInfo&quot;:{&quot;ContactId&quot;:54,&quot;ContactName&quot;:&quot;Alexander&quot;,&quot;NickName&quot;:&quot;AlexG&quot;,&quot;GovIssueIdent&quot;:{&quot;GovIssueIdentType&quot;:&quot;CC&quot;,&quot;IdentSerialNum&quot;:&quot;******5986&quot;},&quot;DepAcctIdTo&quot;:{&quot;DepAcctId&quot;:{&quot;AcctId&quot;:&quot;********8555&quot;,&quot;AcctType&quot;:&quot;AHO&quot;,&quot;BankInfo&quot;:{&quot;BankId&quot;:&quot;2&quot;,&quot;Name&quot;:&quot;BANCO POPULAR&quot;}}},&quot;Favorite&quot;:true}}</pre></details></td><td></td></tr>
+<tr><td>2</td><td>3609269202</td><td>1772810835337</td><td>BM</td><td>AST</td><td>20260306102715419</td><td>2</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountAST</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;contact&quot;:{&quot;contact_info&quot;:{&quot;id_type&quot;:&quot;CC&quot;,&quot;id_number&quot;:&quot;******5986&quot;,&quot;name&quot;:&quot;Alexander&quot;,&quot;nickname&quot;:&quot;AlexG&quot;},&quot;bank&quot;:{&quot;bank_code&quot;:&quot;2&quot;,&quot;bank_name&quot;:&quot;BANCO POPULAR&quot;},&quot;account&quot;:{&quot;account_type&quot;:&quot;AHO&quot;,&quot;account_number&quot;:&quot;********8555&quot;},&quot;favorite&quot;:true}}</pre></details></td><td></td></tr>
+<tr><td>3</td><td>3609269208</td><td>1772810835337</td><td>BM</td><td>IBUS</td><td>20260306102732709</td><td>4</td><td></td><td>WS-REST</td><td>SrvUpdateContactAccountASTFcdRest</td><td>postUpdateContactAccount</td><td><details><summary>Ver Traza</summary><pre>{&quot;MsgRsHdr&quot;:{&quot;Status&quot;:{&quot;StatusCode&quot;:&quot;100&quot;,&quot;Severity&quot;:&quot;Error&quot;,&quot;StatusDesc&quot;:&quot;No es posible procesar la transacción. Comuníquese con la Entidad.&quot;,&quot;AdditionalStatus&quot;:{&quot;ServerStatusCode&quot;:&quot;3165&quot;,&quot;Severity&quot;:&quot;Error&quot;,&quot;StatusDesc&quot;:&quot;An error occurred whilst performing an SSL socket operation :  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - Caught exception and rethrowing -  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - updateContact -  - A Web Service request has detected a SOCKET error whilst invoking a web service located at host &1, on port &2, on path &3. -  - 10.213.130.26 -  - 55687 -  - \/cad\/api\/v1\/contact\/54 -  - An error occurred whilst performing an SSL socket operation -  - connect -  - java.net.ConnectException: A remote host refused an attempted connect operation. (Connection refused) - &quot;},&quot;EndDt&quot;:&quot;2026-03-06T10:27:32.7022&quot;}}}</pre></details></td><td>No es posible procesar la transacción. Comuníquese con la Entidad.</td></tr>
+<tr><td>4</td><td>3609269206</td><td>1772810835337</td><td>BM</td><td>IBUS</td><td>20260306102733337</td><td>2</td><td></td><td>SMTP</td><td>Email</td><td>SrvUpdateContactAccountAST</td><td><details><summary>Ver Traza</summary><pre>&lt;XMLNSC&gt;&lt;emailReq&gt;&lt;transactionInfoRq&gt;&lt;consumerName&gt;Exception&lt;/consumerName&gt;&lt;/transactionInfoRq&gt;&lt;emailInfo&gt;&lt;to&gt;notificationesb@bancopopular.com.co&lt;/to&gt;&lt;cc&gt;notificationesb@bancopopular.com.co&lt;/cc&gt;&lt;subject&gt;Notificacion por error en servicio SrvUpdateContactAccountAST - Modificación contacto en AST&lt;/subject&gt;&lt;body&gt;&lt;h2&gt;Error en Transaccion SrvUpdateContactAccountAST&lt;/h2&gt;&lt;br&gt;&lt;b&gt;Applicacion&lt;/b&gt;	: SrvUpdateContactAccountASTFcdRest&lt;/br&gt;&lt;br&gt;&lt;b&gt;Servicio&lt;/b&gt;		: SrvUpdateContactAccountAST&lt;/br&gt;&lt;br&gt;&lt;b&gt;MsgID&lt;/b&gt;		: 1772810835337&lt;/br&gt;&lt;br&gt;&lt;b&gt;IdLog&lt;/b&gt;		: 1&lt;/br&gt;&lt;br&gt;&lt;b&gt;Code Error&lt;/b&gt;	: 3165&lt;/br&gt;&lt;br&gt;&lt;b&gt;Desc Error&lt;/b&gt;	: An error occurred whilst performing an SSL socket operation :  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - Caught exception and rethrowing -  - bancopopular.service.ast.UpdateContactAccountAST_ReqRes.updateContact -  - updateContact -  - A Web Service request has detected a SOCKET error whilst invoking a web service located at host &amp;1, on port &amp;2, on path &amp;3. -  - 10.213.130.26 -  - 55687 -  - /cad/api/v1/contact/54 -  - An error occurred whilst performing an SSL socket operation -  - connect -  - java.net.ConnectException: A remote host refused an attempted connect operation. (Connection refused) - &lt;/br&gt;&lt;/body&gt;&lt;numPerHours&gt;1&lt;/numPerHours&gt;&lt;numEmailSend&gt;0&lt;/numEmailSend&gt;&lt;/emailInfo&gt;&lt;/emailReq&gt;&lt;/XMLNSC&gt;</pre></details></td><td></td></tr>
+ 
+</table>
+</details>
+</td>
+</tr>
+</tbody>
+</table>
+ 
+## CP06 - ERROR APLICACION
+ 
+<table border="1" cellspacing="0" cellpadding="5">
+<thead>
+<tr>
+<th rowspan="2">ID<br>CasoPrueba</th>
+<th colspan="3">Caso de Prueba – Error Aplicacion</th>
+<th colspan="2">Fecha de Ejecución : 06/03/2026</th>
+</tr>
+<tr>
+<td colspan="3">
+        URL de prueba:
+<a href="#">https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact
+</a>
+</td>
+<th>ESTADO PRUEBA</th>
+<th>OBSERVACIONES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="2">1</td>
+<td rowspan="2">
+<details>
+        Mensaje inyectado por SoapUI:<br />
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">
+<code>
+ 
+POST https://10.200.157.5:7859/customerManagement/v1/Affiliation/UpdateContact HTTP/1.1
+Accept-Encoding: gzip,deflate
+X-RqUID: 1772811083919
+X-Channel: BM
+X-CompanyId: 0002
+X-IdentSerialNum: 1029309203
+X-IPAddr: 10.2.3.4
+X-BankId: 0002
+X-BankIdType: 1
+X-BranchId: 001
+X-ClientDt: 2026-03-06T16:19:00
+X-NextDay: 2026-03-06T16:19:00
+X-Reverse: false
+X-Language: es_CO
+Content-Type: application/json
+Content-Length: 435
+Host: 10.200.157.5:7859
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.5 (Java/17.0.12)
+ 
+ 
+{
+  "ContactInfo": {
+    "ContactId": 54,
+    "ContactName": "Alexander",
+    "NickName": "AlexG",	
+    "GovIssueIdent": {
+      "GovIssueIdentType": "CC",
+      "IdentSerialNum": "1040735986"
+    },
+    "DepAcctIdTo": {
+      "DepAcctId": {
+        "AcctId": "500217098555",
+        "AcctType": "AHO",
+        "BankInfo": {
+          "BankId": "2",
+          "Name": "BANCO POPULAR"
+        }
+      }
+    },
+    "Favorite": true
+  }
+}
+ 
+</code>
+</pre>
+</details>
+</td>
+<td>Mensaje de Respuesta</td>
+<td>
+<details>
+      Mensaje de Respuesta por SOAPUI: <br/>
+<pre style="white-space: pre-wrap; word-wrap: break-word; font-size: 11px;">     
+<code>
+ 
+HTTP/1.1 501 Not Implemented
+X-Original-HTTP-Status-Code: 501
+X-IBM-ACE-Message-Id: (0001AAB5-69AAF34B-00000008)
+X-RqUID: 1772811083919
+X-ApprovalId: 0
+Content-Type: application/json;charset=utf-8
+Server: IBM App Connect Enterprise
+Date: Fri, 06 Mar 2026 15:31:38 GMT
+Strict-Transport-Security: max-age=31536000
+Content-Length: 537
+ 
+ 
+{"MsgRsHdr": {"Status": {
+   "StatusCode": "300",
+   "Severity": "Error",
+   "StatusDesc": "No es posible procesar la transaccion - Problemas tecnicos. Por favor intente mas tarde.",
+   "AdditionalStatus":    {
+      "ServerStatusCode": "3",
+      "Severity": "Error",
+      "StatusDesc": "User exception thrown by throw node :  - bancopopular.service.fcd.UpdateContactAccountASTFcd_REQ.RLGetConfigParams -  - User exception thrown by throw node -  - No hay archivo de configuración en WSRR para aplicación SrvUpdateContactAccountASTFcdRest. - "
+   },
+   "EndDt": "2026-03-06T10:31:38.9302"
+}}}
+ 
+ 
+</code>
+</details>
+</td>
+<td rowspan="2">Funciona</td>
+<td rowspan="2">Resultado esperado cambiando el nombre del archivo de WSRR
+</td>
+</tr>
+<tr>
+<td>Trazabilidad</td>
+<td>
+<details>
+<summary>Detalles</summary>
+		Traza del Servicio:
+<table border="1" style="width:100%;"><tr><th>Log</th><th>ID_EXCEPTION</th><th>ID_TRANSACTION</th><th>DATE_REGISTER</th><th>SERVICE_NAME</th><th>OPERATION_NAME</th><th>ID_LOG</th><th>MESSAGE_EXCEPTION</th><th>NUMBER_EMAILS_SENDING</th><th>DATE_LAST_EMAIL_SEND</th><th>MESSAGE_TRX</th></tr>
+ 
+<tr><td>1</td><td>122345277</td><td>1772811083919</td><td>06/03/26 10:31:38,935124000 AM</td><td>SrvUpdateContactAccountASTFcdRest</td><td>SrvUpdateContactAccountASTFcdRest</td><td>1</td><td>3: User exception thrown by throw node :  - bancopopular.service.fcd.UpdateContactAccountASTFcd_REQ.RLGetConfigParams -  - User exception thrown by throw node -  - No hay archivo de configuración en WSRR para aplicación SrvUpdateContactAccountASTFcdRest. - </td><td>0</td><td></td><td></td></tr>
+ 
+</table>
+</details>
+</td>
+</tr>
+</tbody>
 </table>
