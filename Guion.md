@@ -85,7 +85,7 @@ N/A
 
 ## Despliegue de Componente de Configuracion en WSRR
 
-
+N/A
 
 ## Despliegue de los Componentes de la Solución
 
