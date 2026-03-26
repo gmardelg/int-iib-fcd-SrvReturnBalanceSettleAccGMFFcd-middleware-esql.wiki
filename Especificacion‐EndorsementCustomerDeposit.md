@@ -68,19 +68,34 @@ architecture-beta
 
 ```mermaid
 sequenceDiagram
-    title Secuencia de integracion - Sofia > BUS > Flexcube
+    title Transacción de SOFIA PC209 "ABONOATJTACREDAVAL" 
 
     actor Sofia
-    participant Dp as Datapower
-    participant Bus as ESB
-    participant B1 as Flexcube
+    participant Datapower Interno
+    participant BUS
+    participant Fiserv
 
-    Sofia->>Dp: Request
-    Dp->>Bus: Request
-    Bus->>B1: Request
-    B1-->>Bus: Response
-    Bus-->>Dp: Response
-    Dp-->>Sofia: Response
+    %% -------- PRIMERA CONSULTA --------
+    Sofia->>Datapower Interno:Realizar Consultar valores facturados para realizar pago de TDC
+    Datapower Interno->>BUS: Consultar valores facturados para realizar pago de TDC
+    BUS->>Fiserv: Consulta listado de productos del Cliente  CUSTCHANNEL-L8V4
+    Fiserv-->>BUS: Return listado de productos del Cliente
+
+    %% -------- SEGUNDA CONSULTA --------
+    
+    BUS->>Fiserv: Consulta el detalle de la tarjeta de crédito  EMBOSSER-R8V4
+
+    Fiserv-->>BUS: Return detalle de la tarjeta de crédito
+
+     %% -------- TERCERA CONSULTA --------
+    
+    BUS->>Fiserv: Consulta los datos de las cuentas  ACCOUNT-L8VC
+
+    Fiserv-->>BUS: Return datos de las cuentas
+
+    %% -------- RESPUESTA FINAL --------
+    BUS-->>Datapower Interno: Response Consolidado
+    Datapower Interno-->>Sofia: Response
 ```
 
 ### Diagrama de Componentes
