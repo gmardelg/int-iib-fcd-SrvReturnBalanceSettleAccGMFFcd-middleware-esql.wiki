@@ -172,7 +172,7 @@ WSDL:
 | ifx:Autoroll | string |  | X | Determina si se elimina la marcacion de cancelacion automatica |
 
 
-### Ejemplo Mensaje de Entrada
+<!--### Ejemplo Mensaje de Entrada
 
 ```xml
 <soapenv:Envelope 
@@ -226,7 +226,7 @@ xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
       </v1:EndorsementCustomerDepositRequest>
    </soapenv:Body>
 </soapenv:Envelope>
-```
+```-->
 
 ### Descripcion Mensaje de Salida
 
@@ -450,6 +450,28 @@ xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
       </NS1:EndorsementCustomerDepositResponse>
    </soapenv:Body>
 </soapenv:Envelope>
+```
+
+### Ejemplo Mensaje de Entrada
+```json
+X-RqUID: 1772740914957
+X-Channel: BM
+X-CompanyId: 0002
+X-IdentSerialNum: 1029309203
+X-IPAddr: 10.2.3.4
+X-BankId: 0002
+X-BankIdType: 1
+X-BranchId: 001
+X-ClientDt: 2026-03-05T16:19:00
+X-NextDay: 2026-03-05T16:19:00
+X-Reverse: false
+X-Language: es_CO
+
+{
+  "ContactInfo": {
+    "ContactId": 53
+    }
+}
 ```
 
 ### Codigos IFX de respuesta y error
