@@ -172,61 +172,7 @@ WSDL:
 | ifx:Autoroll | string |  | X | Determina si se elimina la marcacion de cancelacion automatica |
 
 
-<!--### Ejemplo Mensaje de Entrada
 
-```xml
-<soapenv:Envelope 
-xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" 
-xmlns:v1="urn://grupoaval.com/accounts/v1/" 
-xmlns:ifx="urn://grupoaval.com/xsd/ifx/" 
-xmlns:v2="urn://grupoaval.com/xsd/ifx/v2/">
-   <soapenv:Header/>
-   <soapenv:Body>
-      <v1:EndorsementCustomerDepositRequest>
-         <v1:EndorsementCustomerDepositRq>
-            <ifx:RqUID>202511060002</ifx:RqUID>
-            <ifx:MsgRqHdr>
-               <ifx:ClientApp>
-                  <ifx:Org>BPOP</ifx:Org>
-                  <ifx:Name>CANALES</ifx:Name>
-                  <ifx:Version>1</ifx:Version>
-               </ifx:ClientApp>
-               <v2:Channel>CANALES</v2:Channel>
-               <ifx:BankInfo>
-                  <ifx:BankIdType>1</ifx:BankIdType>
-                  <ifx:BankId>0002</ifx:BankId>
-                  <ifx:Name>CANALES</ifx:Name>
-                  <ifx:BranchId>040</ifx:BranchId>
-               </ifx:BankInfo>
-               <v2:ClientDt>2025-10-06T09:29:35</v2:ClientDt>
-               <v2:IPAddr>W000735GCC05</v2:IPAddr>
-               <v2:SessKey>2</v2:SessKey>
-               <ifx:UserId>
-                  <ifx:GovIssueIdent>
-                     <ifx:GovIssueIdentType>1</ifx:GovIssueIdentType>
-                     <ifx:IdentSerialNum>1000211100</ifx:IdentSerialNum>
-                  </ifx:GovIssueIdent>
-               </ifx:UserId>
-               <v2:KeyAcctId>2</v2:KeyAcctId>
-               <v2:Reverse>false</v2:Reverse>
-               <v2:Language>ES-CO</v2:Language>
-               <v2:NextDay>20251007 092935</v2:NextDay>
-            </ifx:MsgRqHdr>
-            <ifx:CustId>
-               <ifx:GovIssueIdent>
-                  <ifx:GovIssueIdentType>1</ifx:GovIssueIdentType>
-                  <ifx:IdentSerialNum>1000211100</ifx:IdentSerialNum>
-               </ifx:GovIssueIdent>
-            </ifx:CustId>
-            <ifx:AcctId>600000482840</ifx:AcctId>
-            <ifx:Amt>0</ifx:Amt>
-            <ifx:OptDocType>S</ifx:OptDocType>
-            <ifx:Autoroll>1</ifx:Autoroll>
-         </v1:EndorsementCustomerDepositRq>
-      </v1:EndorsementCustomerDepositRequest>
-   </soapenv:Body>
-</soapenv:Envelope>
-```-->
 
 ### Descripcion Mensaje de Salida
 
