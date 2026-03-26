@@ -72,7 +72,7 @@ sequenceDiagram
 
     actor Sofia
     participant Datapower Interno
-    participant Bus de eventos
+    participant BUS
     participant Fiserv
 
     %% -------- PRIMERA CONSULTA --------
