@@ -73,7 +73,7 @@ sequenceDiagram
     actor Sofia
     participant Datapower Interno
     participant BUS
-    participant Fiserv
+    participant Fiserve
 
     %% -------- PRIMERA CONSULTA --------
     Sofia->>Datapower Interno:Realizar Consultar valores facturados para realizar pago de TDC
