@@ -64,7 +64,7 @@ architecture-beta
     bus:R --> L:backend1
 ```
 
-### Diagrama de Secuencia
+### Diagrama de Secuenci
 
 ```mermaid
 sequenceDiagram
