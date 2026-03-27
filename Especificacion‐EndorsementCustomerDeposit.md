@@ -415,9 +415,7 @@ X-Language: es_CO
 
 {
   "ContactInfo": {
-    "ContactId": 53,
-    "ContactName": "Javier Mendoza",
-    "NickName": "Javier"
+    "ContactId": 53
     }
 }
 ```
