@@ -416,7 +416,7 @@ X-Language: es_CO
 {
   "ContactInfo": {
     "ContactId": 53,
-    "ContactName": "Javier"
+    "ContactName": "Javier",
     "NickName": "Javier"
     }
 }
