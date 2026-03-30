@@ -83,7 +83,7 @@ N/A
 
 
 
-## Despliegue de Componente de Configuracion en WSRR
+## Despliegue de Componente de Configuración en WSRR
 
 Ingresar a WSRRURL con WSRRUSER y cargar el documento XML en la opción de Documentos XML en WSRR (véase siguiente figura).
 
@@ -98,6 +98,14 @@ Cargar o realizar upload de los archivos de configuración ubicados en la ruta /
 Antes de realizar el cargue de Archivo(s) de Configuración de cada servicio/operación, se sugiere validar su contenido -Archivos de Configuración ubicados en la ruta especificada en el numeral 2.1 del presente documento- por si se debe ajustar los valores de los parámetros requeridos para el consumo del respectivo servicio específico de acuerdo con el ambiente (QA y Producción). 
 
 para el caso puntual del archivo de configuración QuerySecureCustomerData.xml habría que ajustar las propiedades.
+
+|Ambiente|Propiedad|
+| - | - |
+|MPG o WSP| mpg.iib.to.ast.gmf.lgy.int |
+|Desarrollo|https://10.213.130.25:5563|
+|QA||
+|PRD||
+
 
 
 
