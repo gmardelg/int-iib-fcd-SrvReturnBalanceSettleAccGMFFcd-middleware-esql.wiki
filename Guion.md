@@ -83,7 +83,7 @@ N/A
 
 
 
-## Despliegue de Componente de Configuración en WSRR
+## Despliegue de Componente de Configuracion en WSRR
 
 Ingresar a WSRRURL con WSRRUSER y cargar el documento XML en la opción de Documentos XML en WSRR (véase siguiente figura).
 
