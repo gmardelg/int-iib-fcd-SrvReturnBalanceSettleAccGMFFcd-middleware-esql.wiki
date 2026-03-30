@@ -166,7 +166,7 @@ WSDL:
 | ifx:AcctIdFC | string |  | X | Cuenta abono rendimientos FC |
 | ifx:AcctIdSFB | string |  | X | Enviar cuenta a cual acreditar intereses SFB Solo enviar si es cuenta abono SFB |
 | ifx:OptDocType | string |  | X | Modo de operacion del CDT. Posibles Valores<br>S- Solo Hay un titular (Si el valor externo es nulo enviar este valor)<br>J- En Conjunto (Usar si se necesitan todas las firmas)<br>E- Cualquiera titular (Usar si se necesitan todas las firmas) |
-| v1:Jointholders-Del[]/ifx:Name | string | X |  | Nombre Titular Adicional Antiguo |
+| v1:Jointholders-Del-Name[]/ifx:Name | string | X |  | Nombre Titular Adicional Antiguo |
 | v1:Jointholders-Del-UidName[]/ifx:GovIssueIdentType | string | X |  | Tipo de identificacion de titular Antiguo |
 | v1:Jointholders-Del-UidVal[]/ifx:IdentSerialNum | string | X |  | Numero de identificacion de titular Antiguo |
 | ifx:Autoroll | string |  | X | Determina si se elimina la marcacion de cancelacion automatica |
