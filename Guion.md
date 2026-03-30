@@ -99,7 +99,7 @@ Antes de realizar el cargue de Archivo(s) de Configuración de cada servicio/ope
 
 para el caso puntual del archivo de configuración QuerySecureCustomerData.xml habría que ajustar las propiedades.
 
-
+N/A
 
 
 
