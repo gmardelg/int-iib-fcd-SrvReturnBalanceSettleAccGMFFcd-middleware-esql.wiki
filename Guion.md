@@ -102,7 +102,7 @@ para el caso puntual del archivo de configuración QuerySecureCustomerData.xml h
 |Ambiente|Propiedad|
 | - | - |
 |MPG o WSP| mpg.iib.to.ast.gmf.lgy.int |
-|Desarrollo|https://10.213.130.25:55639|
+|Desarrollo|https://10.213.130.25:5563|
 |QA||
 |PRD||
 
