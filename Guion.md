@@ -157,7 +157,7 @@ runmqsc QMNAME  < /FOLDERPATH/Verify\_MQ-SrvReturnBalanceSettleAccGMFFcd.mq |tee
 ## Restauración Base de Datos
 N/A
 
-## Restauración de Componente de Configuración en WSRR
+## Restauración de Componente de Configuracion en WSRR
 
 Ingresar a WSRRURL con WSRRUSER y buscar los documentos XML en la opción de Documentos XML en WSRR.
 
