@@ -99,12 +99,7 @@ Antes de realizar el cargue de Archivo(s) de Configuración de cada servicio/ope
 
 para el caso puntual del archivo de configuración QuerySecureCustomerData.xml habría que ajustar las propiedades.
 
-|Ambiente|Propiedad|
-| - | - |
-|MPG o WSP| mpg.iib.to.ast.gmf.lgy.int |
-|Desarrollo|https://10.213.130.25:5563|
-|QA||
-|PRD||
+
 
 
 
